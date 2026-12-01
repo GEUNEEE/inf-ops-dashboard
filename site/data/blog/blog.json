@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:04",
+ "generated_at": "2026-12-01T16:52",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -296,10 +296,10 @@
    "title": "윤미라 '스크럽은 쓰지 않는다', 70대 피부 비결 보고 바꾼 기미크림 루틴",
    "keyword": "기미크림",
    "thumb": "data/blog/thumbs/review_20261105_B2_1.jpg",
-   "read": 18,
+   "read": 19,
    "like": 1,
    "comment": 0,
-   "read_delta": 0,
+   "read_delta": 1,
    "ranks": [
     {
      "kw": "윤미라 피부",
@@ -4733,6 +4733,13 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "잠안올때영양제",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -5466,6 +5473,13 @@
      "t": null,
      "pb": 14,
      "pt": null
+    },
+    {
+     "kw": "흑자",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -5707,6 +5721,20 @@
    "ranks": [
     {
      "kw": "AI 가짜 의사 광고",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "일본기미화장품",
+     "b": 2,
+     "t": 4,
+     "pb": 2,
+     "pt": 4
+    },
+    {
+     "kw": "기미 화장품",
      "b": null,
      "t": null,
      "pb": null,
@@ -9127,10 +9155,10 @@
    "title": "기미 레이저 가격 알아보고 상담 받은 후기, 겨울 집관리까지",
    "keyword": "기미레이저가격",
    "thumb": "data/blog/thumbs/review_20261128_B105_1.jpg",
-   "read": 1,
+   "read": 2,
    "like": 0,
    "comment": 0,
-   "read_delta": 0,
+   "read_delta": 1,
    "ranks": [
     {
      "kw": "기미레이저가격",
@@ -9534,10 +9562,10 @@
    "title": "올리브영 크리스마스 선물 추천, 12월 올영세일 전에 고른 구성",
    "keyword": "올리브영크리스마스선물",
    "thumb": "data/blog/thumbs/review_20261128_B107_1.jpg",
-   "read": 3,
+   "read": 7,
    "like": 0,
    "comment": 0,
-   "read_delta": 3,
+   "read_delta": 7,
    "ranks": [
     {
      "kw": "올리브영크리스마스선물",
@@ -9679,7 +9707,7 @@
    "title": "기미 생기는 이유 3가지, 겨울에 더 진해지는 원인과 관리 순서",
    "keyword": "기미생기는이유",
    "thumb": "data/blog/thumbs/review_20261201_B112_1.jpg",
-   "read": 1,
+   "read": 2,
    "like": 0,
    "comment": 0,
    "read_delta": null,
@@ -9693,6 +9721,13 @@
     },
     {
      "kw": "기미",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "자외선",
      "b": null,
      "t": null,
      "pb": "new",
@@ -9754,6 +9789,13 @@
     },
     {
      "kw": "수면시간",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "7시간",
      "b": null,
      "t": null,
      "pb": "new",
@@ -9943,8 +9985,33 @@
    "title": "기미에 좋은 화장품 고르는 법, 상자에서 확인할 기능성 표시 기준",
    "keyword": "기미에좋은화장품",
    "thumb": "data/blog/thumbs/review_20261201_B114_1.jpg",
-   "read": null,
-   "ranks": null
+   "read": 0,
+   "like": 0,
+   "comment": 0,
+   "read_delta": null,
+   "ranks": [
+    {
+     "kw": "기미에좋은화장품",
+     "b": 2,
+     "t": 1,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "기미",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "기능성",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -9956,7 +10023,29 @@
    "keyword": "올리브오일드레싱",
    "thumb": "data/blog/thumbs/review_20261127d_D65_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "올리브오일드레싱",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "올리브오일 드레싱",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "당근라페",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -9968,7 +10057,29 @@
    "keyword": "꿈많이꾸는이유",
    "thumb": "data/blog/thumbs/review_20261201_S78_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "꿈많이꾸는이유",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "꿈",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "새벽",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -9980,7 +10091,29 @@
    "keyword": "발뒤꿈치각질",
    "thumb": "data/blog/thumbs/review_20261201b_B118_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "발뒤꿈치각질",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "각질",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "보습",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -10503,7 +10636,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-01T12:50",
+  "updated_at": "2026-12-01T16:50",
   "prev_snap": "2026-11-30",
   "accounts": {
    "cnsou1088": {
@@ -10646,10 +10779,21 @@
      },
      {
       "date": "2026-12-01",
-      "cv": 17
+      "cv": 24
      }
     ],
     "posts": [
+     {
+      "log": "224498639856",
+      "blog_id": "cnsou1088",
+      "title": "기미에 좋은 화장품 고르는 법, 상자에서 확인할 기능성 표시 기준",
+      "read": 0,
+      "like": 0,
+      "comment": 0,
+      "added": "2026-12-01T16:00",
+      "delta": null,
+      "url": "https://blog.naver.com/cnsou1088/224498639856"
+     },
      {
       "log": "224498637207",
       "blog_id": "cnsou1088",
@@ -10665,7 +10809,7 @@
       "log": "224498634023",
       "blog_id": "cnsou1088",
       "title": "기미 생기는 이유 3가지, 겨울에 더 진해지는 원인과 관리 순서",
-      "read": 1,
+      "read": 2,
       "like": 0,
       "comment": 0,
       "added": "2026-12-01T09:00",
@@ -10676,11 +10820,11 @@
       "log": "224498315676",
       "blog_id": "cnsou1088",
       "title": "올리브영 크리스마스 선물 추천, 12월 올영세일 전에 고른 구성",
-      "read": 3,
+      "read": 7,
       "like": 0,
       "comment": 0,
       "added": "2026-11-30T21:00",
-      "delta": 3,
+      "delta": 7,
       "url": "https://blog.naver.com/cnsou1088/224498315676"
      },
      {
@@ -10709,11 +10853,11 @@
       "log": "224498124186",
       "blog_id": "cnsou1088",
       "title": "기미 레이저 가격 알아보고 상담 받은 후기, 겨울 집관리까지",
-      "read": 1,
+      "read": 2,
       "like": 0,
       "comment": 0,
       "added": "2026-11-30T16:00",
-      "delta": 0,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224498124186"
      },
      {
@@ -11479,11 +11623,11 @@
       "log": "224465590326",
       "blog_id": "cnsou1088",
       "title": "윤미라 '스크럽은 쓰지 않는다', 70대 피부 비결 보고 바꾼 기미크림 루틴",
-      "read": 18,
+      "read": 19,
       "like": 1,
       "comment": 0,
       "added": "2026-11-05T12:00",
-      "delta": 0,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224465590326"
      },
      {
@@ -11628,17 +11772,6 @@
       "added": "2025-12-23T13:10",
       "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224119069266"
-     },
-     {
-      "log": "224119062301",
-      "blog_id": "cnsou1088",
-      "title": "울산 무거동 피부과 기미 때문에 소개팅도 피했던 내가 달라졌어요",
-      "read": 7,
-      "like": 2,
-      "comment": 0,
-      "added": "2025-12-23T11:50",
-      "delta": 0,
-      "url": "https://blog.naver.com/cnsou1088/224119062301"
      }
     ]
    },
@@ -16981,10 +17114,10 @@
     "224497775703": 2
    },
    "2026-12-01": {
-    "224498315676": 3,
+    "224498315676": 7,
     "224498312160": 0,
     "224498126791": 1,
-    "224498124186": 1,
+    "224498124186": 2,
     "224491962978": 1,
     "224491960157": 6,
     "224491956990": 6,
@@ -17054,7 +17187,7 @@
     "224466986315": 3,
     "224465786496": 1,
     "224465593010": 0,
-    "224465590326": 18,
+    "224465590326": 19,
     "224465598002": 18,
     "224464340859": 5,
     "224464451749": 7,
@@ -17072,7 +17205,8 @@
     "224115838451": 0,
     "224115828056": 3,
     "224498637207": 0,
-    "224498634023": 1
+    "224498634023": 2,
+    "224498639856": 0
    }
   },
   "snap_at": {
@@ -17094,11 +17228,11 @@
    "2026-11-28": "2026-11-28T21:30",
    "2026-11-29": "2026-11-29T21:30",
    "2026-11-30": "2026-11-30T21:31",
-   "2026-12-01": "2026-12-01T12:50"
+   "2026-12-01": "2026-12-01T16:50"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-01T13:04",
+  "updated_at": "2026-12-01T16:52",
   "date": "2026-12-01"
  }
 }
