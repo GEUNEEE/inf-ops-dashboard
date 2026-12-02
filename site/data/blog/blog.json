@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T14:15",
+ "generated_at": "2026-12-02T17:07",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -185,10 +185,10 @@
    "title": "11월에 선크림 끊은 사람, 3월에 기미크림 찾게 되는 이유",
    "keyword": "기미크림",
    "thumb": "data/blog/thumbs/review_20261104_B3_1.jpg",
-   "read": 5,
+   "read": 6,
    "like": 0,
    "comment": 0,
-   "read_delta": 0,
+   "read_delta": 1,
    "ranks": [
     {
      "kw": "겨울 선크림",
@@ -777,10 +777,10 @@
    "title": "다이소기미크림 사러 갔다가 장바구니 앞에서 멈춘 이유, 기미크림 고를 때 본 3가지",
    "keyword": "다이소기미크림",
    "thumb": "data/blog/thumbs/review_20261107_B4_1.jpg",
-   "read": 64,
+   "read": 65,
    "like": 0,
    "comment": 0,
-   "read_delta": 0,
+   "read_delta": 1,
    "ranks": [
     {
      "kw": "다이소기미크림",
@@ -2405,10 +2405,10 @@
    "title": "“피부과 정기권 끊었다” 정승제 말에 내가 2주마다 하게 된 것",
    "keyword": "정승제",
    "thumb": "data/blog/thumbs/review_20261113_B16_1.jpg",
-   "read": 8,
+   "read": 9,
    "like": 0,
    "comment": 0,
-   "read_delta": 0,
+   "read_delta": 1,
    "ranks": [
     {
      "kw": "정승제",
@@ -4644,10 +4644,10 @@
    "title": "40대크리스마스선물 결론은 크림, 55만원 케이크 기사 보고 엄마랑 언니 거 두 통",
    "keyword": "40대크리스마스선물",
    "thumb": "data/blog/thumbs/review_20261119_B34_1.jpg",
-   "read": 10,
+   "read": 11,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 2,
    "ranks": [
     {
      "kw": "40대크리스마스선물",
@@ -4770,6 +4770,13 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "부모님 잠",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -4856,10 +4863,10 @@
    "title": "올리브영기미크림 진열대 앞 20분, 광대에 바를 건 결국 따로 골랐어",
    "keyword": "올리브영기미크림",
    "thumb": "data/blog/thumbs/review_20261120_B35_1.jpg",
-   "read": 35,
+   "read": 36,
    "like": 0,
    "comment": 0,
-   "read_delta": 3,
+   "read_delta": 4,
    "ranks": [
     {
      "kw": "올리브영기미크림",
@@ -6643,6 +6650,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "겨울선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "연말 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -6733,7 +6754,29 @@
    "like": 1,
    "comment": 0,
    "read_delta": 1,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "피부하얘지는법",
+     "b": 4,
+     "t": null,
+     "pb": 4,
+     "pt": null
+    },
+    {
+     "kw": "라벤더 베이스",
+     "b": null,
+     "t": 26,
+     "pb": null,
+     "pt": 25
+    },
+    {
+     "kw": "칙칙한 톤",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -6799,6 +6842,13 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "침실 온도",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -6852,7 +6902,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 1,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "바디톤업크림",
+     "b": 10,
+     "t": null,
+     "pb": 8,
+     "pt": null
+    },
+    {
+     "kw": "팔꿈치 칙칙함",
+     "b": 4,
+     "t": null,
+     "pb": 4,
+     "pt": null
+    },
+    {
+     "kw": "목 뒤",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -6907,6 +6979,20 @@
    "ranks": [
     {
      "kw": "테아닌",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "숙면영양제",
+     "b": 2,
+     "t": null,
+     "pb": 3,
+     "pt": 30
+    },
+    {
+     "kw": "멜라토닌",
      "b": null,
      "t": null,
      "pb": null,
@@ -6971,6 +7057,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "피부미백",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "나이아신아마이드",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -7024,7 +7124,29 @@
    "like": 0,
    "comment": 1,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "잠잘자는법",
+     "b": 21,
+     "t": null,
+     "pb": 22,
+     "pt": null
+    },
+    {
+     "kw": "수면 자세",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "베개 높이",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -7083,6 +7205,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "수면에좋은영양제",
+     "b": 4,
+     "t": null,
+     "pb": 3,
+     "pt": 33
+    },
+    {
+     "kw": "멜라토닌",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -7099,7 +7235,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 0,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "톤업크림추천",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "목 톤",
+     "b": 1,
+     "t": 4,
+     "pb": 1,
+     "pt": 5
+    },
+    {
+     "kw": "백탁",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -7114,7 +7272,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "심진화다이어트",
+     "b": 15,
+     "t": 27,
+     "pb": 16,
+     "pt": 25
+    },
+    {
+     "kw": "심진화 다이어트",
+     "b": 15,
+     "t": 26,
+     "pb": 16,
+     "pt": 25
+    },
+    {
+     "kw": "심진화 20kg 감량",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -7129,7 +7309,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "사타구니착색",
+     "b": 18,
+     "t": null,
+     "pb": 15,
+     "pt": null
+    },
+    {
+     "kw": "사타구니 착색",
+     "b": 18,
+     "t": null,
+     "pb": 15,
+     "pt": null
+    },
+    {
+     "kw": "사타구니 미백",
+     "b": 21,
+     "t": 16,
+     "pb": 18,
+     "pt": 6
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -7144,7 +7346,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 0,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "트라넥삼산효능",
+     "b": 12,
+     "t": null,
+     "pb": 11,
+     "pt": 6
+    },
+    {
+     "kw": "트라넥삼산",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "나이아신아마이드",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -7159,7 +7383,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "코스트코블랙프라이데이",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "코스트코 블랙프라이데이",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "코스트코 블프",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -7181,6 +7427,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "테아닌영양제",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "카페인",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -7197,7 +7457,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "에이블리블랙프라이데이",
+     "b": 18,
+     "t": null,
+     "pb": 19,
+     "pt": null
+    },
+    {
+     "kw": "에이블리 블랙프라이데이",
+     "b": 21,
+     "t": null,
+     "pb": 18,
+     "pt": null
+    },
+    {
+     "kw": "에블프",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -7226,6 +7508,13 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "흑자크림",
+     "b": 8,
+     "t": null,
+     "pb": 10,
+     "pt": 4
     }
    ]
   },
@@ -7242,7 +7531,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "올리브오일하루섭취량",
+     "b": 1,
+     "t": 26,
+     "pb": 1,
+     "pt": 25
+    },
+    {
+     "kw": "올리브오일 하루 섭취량",
+     "b": 1,
+     "t": 26,
+     "pb": 2,
+     "pt": 25
+    },
+    {
+     "kw": "올리브오일 1큰술 칼로리",
+     "b": 5,
+     "t": 15,
+     "pb": 4,
+     "pt": 14
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -7257,7 +7568,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "불면증원인",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "취침 미루기",
+     "b": 20,
+     "t": null,
+     "pb": 19,
+     "pt": null
+    },
+    {
+     "kw": "지루함",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -7272,7 +7605,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "30대여자선물",
+     "b": 4,
+     "t": 35,
+     "pb": 4,
+     "pt": 30
+    },
+    {
+     "kw": "30대 여자 선물",
+     "b": 4,
+     "t": null,
+     "pb": 4,
+     "pt": 30
+    },
+    {
+     "kw": "30대 여자 생일선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": 3
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -7294,6 +7649,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "연말선물추천",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "크리스마스",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -7310,7 +7679,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "부모님건강선물",
+     "b": null,
+     "t": 36,
+     "pb": null,
+     "pt": 9
+    },
+    {
+     "kw": "부모님 건강선물",
+     "b": null,
+     "t": 37,
+     "pb": null,
+     "pt": 8
+    },
+    {
+     "kw": "부모님 연말선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -7325,7 +7716,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "잠잘오는음식",
+     "b": 12,
+     "t": null,
+     "pb": 13,
+     "pt": null
+    },
+    {
+     "kw": "야식",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "저녁 시간",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -7343,6 +7756,20 @@
    "ranks": [
     {
      "kw": "여드름 자국",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "여드름자국",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "턱 여드름",
      "b": null,
      "t": null,
      "pb": null,
@@ -7366,6 +7793,20 @@
    "ranks": [
     {
      "kw": "여드름 자국",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "색소침착연고",
+     "b": null,
+     "t": null,
+     "pb": 23,
+     "pt": null
+    },
+    {
+     "kw": "갈색 자국",
      "b": null,
      "t": null,
      "pb": null,
@@ -7400,6 +7841,13 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "겨울 수분크림",
+     "b": null,
+     "t": 31,
+     "pb": 11,
+     "pt": null
     }
    ]
   },
@@ -7416,7 +7864,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 1,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "남자톤업크림",
+     "b": 11,
+     "t": 7,
+     "pb": 8,
+     "pt": 7
+    },
+    {
+     "kw": "남편 피부",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "톤 보정",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -7431,7 +7901,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 0,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "나이아신아마이드효능",
+     "b": 11,
+     "t": 37,
+     "pb": 13,
+     "pt": 33
+    },
+    {
+     "kw": "나이아신아마이드",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "농도",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -7460,6 +7952,13 @@
      "t": 29,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "다이소 화장품",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -7476,7 +7975,15 @@
    "like": 1,
    "comment": 1,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "식단",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -7505,6 +8012,13 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "크리스마스선물추천",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -7521,7 +8035,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "수면유도제효과",
+     "b": 7,
+     "t": null,
+     "pb": 7,
+     "pt": null
+    },
+    {
+     "kw": "약국 수면유도제",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "다음 날 졸림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -7536,7 +8072,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "50대여성선물",
+     "b": 1,
+     "t": 6,
+     "pb": 1,
+     "pt": 5
+    },
+    {
+     "kw": "50대 여성 선물",
+     "b": 1,
+     "t": 6,
+     "pb": 1,
+     "pt": 5
+    },
+    {
+     "kw": "50대 생일선물",
+     "b": null,
+     "t": 23,
+     "pb": null,
+     "pt": 25
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -7551,7 +8109,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "잠잘오는방법",
+     "b": 9,
+     "t": null,
+     "pb": 10,
+     "pt": null
+    },
+    {
+     "kw": "과각성",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "침실 환경",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -7566,7 +8146,22 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "각질제거",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "각질 제거",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -7581,7 +8176,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "갱년기수면장애",
+     "b": 6,
+     "t": null,
+     "pb": 4,
+     "pt": null
+    },
+    {
+     "kw": "갱년기",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "새벽 각성",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -7596,7 +8213,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "수면영양제추천",
+     "b": 18,
+     "t": null,
+     "pb": 14,
+     "pt": null
+    },
+    {
+     "kw": "멜라토닌",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "성분표",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -7618,6 +8257,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "기미연고",
+     "b": 19,
+     "t": null,
+     "pb": 16,
+     "pt": null
+    },
+    {
+     "kw": "일반의약품",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -7634,7 +8287,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "손등주름",
+     "b": 5,
+     "t": null,
+     "pb": 4,
+     "pt": 27
+    },
+    {
+     "kw": "손등 주름",
+     "b": 5,
+     "t": null,
+     "pb": 5,
+     "pt": 29
+    },
+    {
+     "kw": "손 노화",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -7649,7 +8324,29 @@
    "like": 1,
    "comment": 0,
    "read_delta": 1,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "바르고자는톤업크림",
+     "b": 11,
+     "t": 13,
+     "pb": 13,
+     "pt": 12
+    },
+    {
+     "kw": "밤 루틴",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "보습",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -7671,6 +8368,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "불면증에좋은차",
+     "b": 7,
+     "t": 34,
+     "pb": 7,
+     "pt": 31
+    },
+    {
+     "kw": "캐모마일",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -7687,7 +8398,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "엉덩이착색",
+     "b": 3,
+     "t": 26,
+     "pb": 2,
+     "pt": 24
+    },
+    {
+     "kw": "엉덩이 착색",
+     "b": 3,
+     "t": 24,
+     "pb": 2,
+     "pt": 23
+    },
+    {
+     "kw": "엉덩이 색소침착",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -7716,6 +8449,13 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "기미화장품",
+     "b": 11,
+     "t": null,
+     "pb": 10,
+     "pt": 22
     }
    ]
   },
@@ -7735,6 +8475,20 @@
    "ranks": [
     {
      "kw": "테아닌",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "L테아닌효능",
+     "b": 18,
+     "t": null,
+     "pb": 15,
+     "pt": null
+    },
+    {
+     "kw": "디카페인",
      "b": null,
      "t": null,
      "pb": null,
@@ -7762,6 +8516,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "팔자 주름",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "팔자주름 관리",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -7778,7 +8546,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 0,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "화이트닝크림",
+     "b": 11,
+     "t": 2,
+     "pb": 11,
+     "pt": 4
+    },
+    {
+     "kw": "목 관리",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "각질층",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -7793,7 +8583,29 @@
    "like": 1,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "잠이안와요",
+     "b": null,
+     "t": 27,
+     "pb": null,
+     "pt": 11
+    },
+    {
+     "kw": "전자책",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "멜라토닌",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -7808,7 +8620,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "잡티제거",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "잡티 제거",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "얼굴 잡티",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -7823,7 +8657,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "커피마시고잠잘자는법",
+     "b": 2,
+     "t": 12,
+     "pb": 2,
+     "pt": 9
+    },
+    {
+     "kw": "디카페인",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "커피",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -7845,6 +8701,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "눈밑기미",
+     "b": 2,
+     "t": 25,
+     "pb": 2,
+     "pt": 25
+    },
+    {
+     "kw": "컨실러",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -7861,7 +8731,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "이마주름",
+     "b": null,
+     "t": 24,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "이마 주름",
+     "b": null,
+     "t": 24,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "이마 가로주름",
+     "b": 13,
+     "t": 31,
+     "pb": 12,
+     "pt": 30
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -7876,7 +8768,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 1,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "미백화장품",
+     "b": 16,
+     "t": 8,
+     "pb": 16,
+     "pt": 7
+    },
+    {
+     "kw": "기능성",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "필링",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -7898,6 +8812,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "깊은잠",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "귀마개",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -7914,7 +8842,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "바디미백크림",
+     "b": 13,
+     "t": null,
+     "pb": 16,
+     "pt": 26
+    },
+    {
+     "kw": "바디 미백크림",
+     "b": 13,
+     "t": null,
+     "pb": 16,
+     "pt": 26
+    },
+    {
+     "kw": "바디크림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -7929,7 +8879,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 0,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "여자친구연말선물",
+     "b": 4,
+     "t": 28,
+     "pb": 4,
+     "pt": 33
+    },
+    {
+     "kw": "연말선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "핸드크림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -7944,7 +8916,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "수면질높이는방법",
+     "b": 15,
+     "t": 29,
+     "pb": 12,
+     "pt": null
+    },
+    {
+     "kw": "침실 온도",
+     "b": null,
+     "t": null,
+     "pb": 22,
+     "pt": null
+    },
+    {
+     "kw": "온습도계",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -7959,7 +8953,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "넥크림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "넥 크림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "목 관리",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -7974,7 +8990,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 0,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "하얀피부",
+     "b": 9,
+     "t": 30,
+     "pb": 8,
+     "pt": 26
+    },
+    {
+     "kw": "선크림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "피부암",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -7989,7 +9027,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "수면에좋은향",
+     "b": 2,
+     "t": 30,
+     "pb": 2,
+     "pt": 31
+    },
+    {
+     "kw": "필로우 미스트",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "라벤더",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -8004,7 +9064,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "팔뚝착색",
+     "b": 1,
+     "t": 2,
+     "pb": 1,
+     "pt": 1
+    },
+    {
+     "kw": "팔뚝 착색",
+     "b": 1,
+     "t": 2,
+     "pb": 1,
+     "pt": 2
+    },
+    {
+     "kw": "팔 착색",
+     "b": 19,
+     "t": 19,
+     "pb": 19,
+     "pt": 19
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -8019,7 +9101,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "김지영다이어트",
+     "b": 28,
+     "t": 2,
+     "pb": 27,
+     "pt": 2
+    },
+    {
+     "kw": "김지영 다이어트",
+     "b": 28,
+     "t": 2,
+     "pb": 28,
+     "pt": 2
+    },
+    {
+     "kw": "하트시그널4 김지영",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -8041,6 +9145,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "기미레이저가격",
+     "b": 12,
+     "t": 30,
+     "pb": 13,
+     "pt": 29
+    },
+    {
+     "kw": "레이저 토닝",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -8057,7 +9175,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "올레오칸탈",
+     "b": 17,
+     "t": 7,
+     "pb": 20,
+     "pt": 16
+    },
+    {
+     "kw": "올레오칸탈 맛",
+     "b": 2,
+     "t": 2,
+     "pb": 3,
+     "pt": 1
+    },
+    {
+     "kw": "올리브오일 쓴맛",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -8072,7 +9212,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "자다가깨는이유",
+     "b": 20,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "새벽",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "시계",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -8087,7 +9249,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "손등기미",
+     "b": 2,
+     "t": 23,
+     "pb": 2,
+     "pt": 23
+    },
+    {
+     "kw": "손등 기미",
+     "b": 2,
+     "t": 23,
+     "pb": 2,
+     "pt": 24
+    },
+    {
+     "kw": "손등 잡티",
+     "b": null,
+     "t": 25,
+     "pb": null,
+     "pt": 5
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -8102,7 +9286,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 0,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "알부틴",
+     "b": null,
+     "t": 26,
+     "pb": null,
+     "pt": 7
+    },
+    {
+     "kw": "미백",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "성분",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -8117,7 +9323,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "겨울다이어트",
+     "b": 16,
+     "t": 32,
+     "pb": 14,
+     "pt": 31
+    },
+    {
+     "kw": "겨울 다이어트",
+     "b": 16,
+     "t": 32,
+     "pb": 14,
+     "pt": 31
+    },
+    {
+     "kw": "겨울 러닝",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -8139,6 +9367,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "수면위생",
+     "b": 12,
+     "t": 24,
+     "pb": 14,
+     "pt": 25
+    },
+    {
+     "kw": "낮잠",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -8155,7 +9397,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "목착색",
+     "b": 2,
+     "t": 23,
+     "pb": 6,
+     "pt": 23
+    },
+    {
+     "kw": "목 착색",
+     "b": 1,
+     "t": 22,
+     "pb": 1,
+     "pt": 23
+    },
+    {
+     "kw": "목 색소침착",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -8177,6 +9441,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "기미제거크림",
+     "b": 7,
+     "t": 7,
+     "pb": 5,
+     "pt": 7
+    },
+    {
+     "kw": "기능성",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -8193,7 +9471,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "술마시고자면",
+     "b": 3,
+     "t": 9,
+     "pb": 2,
+     "pt": 7
+    },
+    {
+     "kw": "회식",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "음주",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -8208,7 +9508,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "종아리착색",
+     "b": 1,
+     "t": 3,
+     "pb": 1,
+     "pt": 1
+    },
+    {
+     "kw": "종아리 착색",
+     "b": 1,
+     "t": 3,
+     "pb": 1,
+     "pt": 3
+    },
+    {
+     "kw": "다리 착색",
+     "b": 6,
+     "t": 10,
+     "pb": 3,
+     "pt": 10
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -8219,11 +9541,33 @@
    "title": "올리브영 크리스마스 선물 추천, 12월 올영세일 전에 고른 구성",
    "keyword": "올리브영크리스마스선물",
    "thumb": "data/blog/thumbs/review_20261128_B107_1.jpg",
-   "read": 29,
+   "read": 33,
    "like": 0,
    "comment": 0,
-   "read_delta": 16,
-   "ranks": []
+   "read_delta": 20,
+   "ranks": [
+    {
+     "kw": "올리브영크리스마스선물",
+     "b": 3,
+     "t": 4,
+     "pb": 13,
+     "pt": 2
+    },
+    {
+     "kw": "크리스마스선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "핸드크림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -8238,7 +9582,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "홍진경다이어트",
+     "b": 25,
+     "t": 26,
+     "pb": null,
+     "pt": 20
+    },
+    {
+     "kw": "홍진경 다이어트",
+     "b": 26,
+     "t": 25,
+     "pb": null,
+     "pt": 20
+    },
+    {
+     "kw": "홍진경 선식단",
+     "b": 2,
+     "t": 5,
+     "pb": 2,
+     "pt": 5
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -8253,7 +9619,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "멜라토닌부작용",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "멜라토닌",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "성분표",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -8265,7 +9653,29 @@
    "keyword": "친구크리스마스선물",
    "thumb": "data/blog/thumbs/review_20261128b_B111_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "친구크리스마스선물",
+     "b": 13,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "친구 크리스마스 선물",
+     "b": 13,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "크리스마스 선물 교환",
+     "b": 2,
+     "t": 7,
+     "pb": 7,
+     "pt": 24
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -8287,6 +9697,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "기미생기는이유",
+     "b": 10,
+     "t": 10,
+     "pb": 19,
+     "pt": 9
+    },
+    {
+     "kw": "자외선",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -8300,7 +9724,29 @@
    "keyword": "김명민다이어트",
    "thumb": "data/blog/thumbs/review_20261127d_D63_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "김명민다이어트",
+     "b": 3,
+     "t": 3,
+     "pb": 9,
+     "pt": 2
+    },
+    {
+     "kw": "김명민 다이어트",
+     "b": 3,
+     "t": 3,
+     "pb": 9,
+     "pt": 2
+    },
+    {
+     "kw": "김명민 8kg 감량",
+     "b": 11,
+     "t": null,
+     "pb": 12,
+     "pt": 20
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -8312,7 +9758,29 @@
    "keyword": "적정수면시간",
    "thumb": "data/blog/thumbs/review_20261201_S76_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "적정수면시간",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "수면시간",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "7시간",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -8324,7 +9792,29 @@
    "keyword": "미간주름",
    "thumb": "data/blog/thumbs/review_20261201b_B116_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "미간주름",
+     "b": null,
+     "t": 25,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "주름",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "표정주름",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -8335,11 +9825,33 @@
    "title": "비타민C 세럼 아침 저녁 사용법, 따가움 줄인 순서 2주 후기",
    "keyword": "비타민C세럼",
    "thumb": "data/blog/thumbs/review_20261201_B113_1.jpg",
-   "read": 5,
+   "read": 7,
    "like": 0,
    "comment": 0,
-   "read_delta": 3,
-   "ranks": []
+   "read_delta": 5,
+   "ranks": [
+    {
+     "kw": "비타민C세럼",
+     "b": 11,
+     "t": 4,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "비타민C",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "세럼",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -8351,7 +9863,29 @@
    "keyword": "송년회다이어트",
    "thumb": "data/blog/thumbs/review_20261127d_D64_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "송년회다이어트",
+     "b": null,
+     "t": null,
+     "pb": 11,
+     "pt": 2
+    },
+    {
+     "kw": "송년회 다이어트",
+     "b": null,
+     "t": null,
+     "pb": 11,
+     "pt": 2
+    },
+    {
+     "kw": "연말 다이어트",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -8363,7 +9897,29 @@
    "keyword": "낮잠",
    "thumb": "data/blog/thumbs/review_20261201_S77_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "낮잠",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "낮잠시간",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "주간졸음",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -8375,7 +9931,29 @@
    "keyword": "손주름",
    "thumb": "data/blog/thumbs/review_20261201b_B117_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "손주름",
+     "b": 6,
+     "t": 1,
+     "pb": 12,
+     "pt": 31
+    },
+    {
+     "kw": "손등",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "핸드크림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -8397,6 +9975,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "기미에좋은화장품",
+     "b": 2,
+     "t": 1,
+     "pb": 2,
+     "pt": 1
+    },
+    {
+     "kw": "기능성",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -8410,7 +10002,29 @@
    "keyword": "올리브오일드레싱",
    "thumb": "data/blog/thumbs/review_20261127d_D65_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "올리브오일드레싱",
+     "b": 12,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "올리브오일 드레싱",
+     "b": 12,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "당근라페",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -8422,7 +10036,29 @@
    "keyword": "꿈많이꾸는이유",
    "thumb": "data/blog/thumbs/review_20261201_S78_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "꿈많이꾸는이유",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "꿈",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "새벽",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -8434,7 +10070,29 @@
    "keyword": "발뒤꿈치각질",
    "thumb": "data/blog/thumbs/review_20261201b_B118_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "발뒤꿈치각질",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "각질",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "보습",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -8449,7 +10107,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 2,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "연말선물추천3만원",
+     "b": 8,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "연말선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "3만원대선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -8468,6 +10148,20 @@
      "t": 6,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "다이어트도시락",
+     "b": null,
+     "t": 6,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "닭가슴살 도시락",
+     "b": 11,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -8481,7 +10175,29 @@
    "keyword": "아침에일어나기힘든이유",
    "thumb": "data/blog/thumbs/review_20261201_S79_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "아침에일어나기힘든이유",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "겨울",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "햇빛",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -8493,7 +10209,29 @@
    "keyword": "시어머니선물",
    "thumb": "data/blog/thumbs/review_20261201b_B119_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "시어머니선물",
+     "b": 1,
+     "t": 1,
+     "pb": null,
+     "pt": 2
+    },
+    {
+     "kw": "시어머니",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "생신선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -8504,13 +10242,27 @@
    "title": "흑자화장품 고르기 전 확인할 3가지, 점이랑 구분해 본 한 달 후기",
    "keyword": "흑자화장품",
    "thumb": "data/blog/thumbs/review_20261202_B120_1.jpg",
-   "read": 0,
+   "read": 1,
    "like": 0,
    "comment": 0,
    "read_delta": null,
    "ranks": [
     {
      "kw": "흑자",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "흑자화장품",
+     "b": 1,
+     "t": 2,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "검버섯",
      "b": null,
      "t": null,
      "pb": "new",
@@ -8528,7 +10280,29 @@
    "keyword": "조현아다이어트",
    "thumb": "data/blog/thumbs/review_20261125d_D55_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "조현아다이어트",
+     "b": 29,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "조현아 다이어트",
+     "b": 30,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "조현아 17kg 감량",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -8547,6 +10321,20 @@
      "t": null,
      "pb": "new",
      "pt": "new"
+    },
+    {
+     "kw": "잘때적정온도",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "침실온도",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
     }
    ]
   },
@@ -8560,7 +10348,29 @@
    "keyword": "탄력크림",
    "thumb": "data/blog/thumbs/review_20261202b_B124_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "탄력크림",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "탄력",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "콜라겐",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -8575,7 +10385,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "광대기미",
+     "b": 19,
+     "t": 25,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "기미",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "멜라닌",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -8587,7 +10419,29 @@
    "keyword": "연말다이어트",
    "thumb": "data/blog/thumbs/review_20261125d_D56_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "연말다이어트",
+     "b": null,
+     "t": 9,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "연말 다이어트",
+     "b": null,
+     "t": 9,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "송년회 다이어트",
+     "b": 14,
+     "t": 2,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -8599,7 +10453,29 @@
    "keyword": "잠들기전스트레칭",
    "thumb": "data/blog/thumbs/review_20261202_S81_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "잠들기전스트레칭",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "스트레칭",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "종아리",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -8611,7 +10487,29 @@
    "keyword": "눈가잔주름",
    "thumb": "data/blog/thumbs/review_20261202b_B125_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "눈가잔주름",
+     "b": null,
+     "t": 25,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "눈가",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "잔주름",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -8622,8 +10520,33 @@
    "title": "펩타이드크림 살 때 상자에서 볼 곳, 기능성 표시 2가지 체크법",
    "keyword": "펩타이드크림",
    "thumb": "data/blog/thumbs/review_20261202_B122_1.jpg",
-   "read": null,
-   "ranks": null
+   "read": 0,
+   "like": 0,
+   "comment": 0,
+   "read_delta": null,
+   "ranks": [
+    {
+     "kw": "펩타이드크림",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "펩타이드",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "주름개선",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -8635,7 +10558,29 @@
    "keyword": "올리브오일칼로리",
    "thumb": "data/blog/thumbs/review_20261125d_D57_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "올리브오일칼로리",
+     "b": null,
+     "t": 24,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "올리브오일 칼로리",
+     "b": null,
+     "t": 23,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "올리브오일 1큰술 칼로리",
+     "b": 19,
+     "t": 1,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -8647,7 +10592,29 @@
    "keyword": "만성피로",
    "thumb": "data/blog/thumbs/review_20261202_S82_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "만성피로",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "수면부족",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "코골이",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -8659,7 +10626,29 @@
    "keyword": "다크스팟세럼",
    "thumb": "data/blog/thumbs/review_20261202b_B126_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "다크스팟세럼",
+     "b": null,
+     "t": 1,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "여드름자국",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "색소침착",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -8990,7 +10979,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-02T12:50",
+  "updated_at": "2026-12-02T16:50",
   "prev_snap": "2026-12-01",
   "accounts": {
    "cnsou1088": {
@@ -9137,10 +11126,21 @@
      },
      {
       "date": "2026-12-02",
-      "cv": 25
+      "cv": 38
      }
     ],
     "posts": [
+     {
+      "log": "224498669995",
+      "blog_id": "cnsou1088",
+      "title": "펩타이드크림 살 때 상자에서 볼 곳, 기능성 표시 2가지 체크법",
+      "read": 0,
+      "like": 0,
+      "comment": 0,
+      "added": "2026-12-02T16:00",
+      "delta": null,
+      "url": "https://blog.naver.com/cnsou1088/224498669995"
+     },
      {
       "log": "224498666680",
       "blog_id": "cnsou1088",
@@ -9156,7 +11156,7 @@
       "log": "224498663850",
       "blog_id": "cnsou1088",
       "title": "흑자화장품 고르기 전 확인할 3가지, 점이랑 구분해 본 한 달 후기",
-      "read": 0,
+      "read": 1,
       "like": 0,
       "comment": 0,
       "added": "2026-12-02T09:00",
@@ -9189,11 +11189,11 @@
       "log": "224498637207",
       "blog_id": "cnsou1088",
       "title": "비타민C 세럼 아침 저녁 사용법, 따가움 줄인 순서 2주 후기",
-      "read": 5,
+      "read": 7,
       "like": 0,
       "comment": 0,
       "added": "2026-12-01T12:00",
-      "delta": 3,
+      "delta": 5,
       "url": "https://blog.naver.com/cnsou1088/224498637207"
      },
      {
@@ -9211,11 +11211,11 @@
       "log": "224498315676",
       "blog_id": "cnsou1088",
       "title": "올리브영 크리스마스 선물 추천, 12월 올영세일 전에 고른 구성",
-      "read": 29,
+      "read": 33,
       "like": 0,
       "comment": 0,
       "added": "2026-11-30T21:00",
-      "delta": 16,
+      "delta": 20,
       "url": "https://blog.naver.com/cnsou1088/224498315676"
      },
      {
@@ -9596,22 +11596,22 @@
       "log": "224483160484",
       "blog_id": "cnsou1088",
       "title": "올리브영기미크림 진열대 앞 20분, 광대에 바를 건 결국 따로 골랐어",
-      "read": 35,
+      "read": 36,
       "like": 0,
       "comment": 0,
       "added": "2026-11-20T09:00",
-      "delta": 3,
+      "delta": 4,
       "url": "https://blog.naver.com/cnsou1088/224483160484"
      },
      {
       "log": "224482025396",
       "blog_id": "cnsou1088",
       "title": "40대크리스마스선물 결론은 크림, 55만원 케이크 기사 보고 엄마랑 언니 거 두 통",
-      "read": 10,
+      "read": 11,
       "like": 0,
       "comment": 0,
       "added": "2026-11-19T18:00",
-      "delta": 1,
+      "delta": 2,
       "url": "https://blog.naver.com/cnsou1088/224482025396"
      },
      {
@@ -9805,11 +11805,11 @@
       "log": "224475854894",
       "blog_id": "cnsou1088",
       "title": "“피부과 정기권 끊었다” 정승제 말에 내가 2주마다 하게 된 것",
-      "read": 8,
+      "read": 9,
       "like": 0,
       "comment": 0,
       "added": "2026-11-13T17:00",
-      "delta": 0,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224475854894"
      },
      {
@@ -9970,11 +11970,11 @@
       "log": "224467012383",
       "blog_id": "cnsou1088",
       "title": "다이소기미크림 사러 갔다가 장바구니 앞에서 멈춘 이유, 기미크림 고를 때 본 3가지",
-      "read": 64,
+      "read": 65,
       "like": 0,
       "comment": 0,
       "added": "2026-11-06T18:00",
-      "delta": 0,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224467012383"
      },
      {
@@ -10036,11 +12036,11 @@
       "log": "224464340859",
       "blog_id": "cnsou1088",
       "title": "11월에 선크림 끊은 사람, 3월에 기미크림 찾게 되는 이유",
-      "read": 5,
+      "read": 6,
       "like": 0,
       "comment": 0,
       "added": "2026-11-04T19:50",
-      "delta": 0,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224464340859"
      },
      {
@@ -10119,17 +12119,6 @@
       "added": "2026-01-03T13:00",
       "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224131917603"
-     },
-     {
-      "log": "224131923868",
-      "blog_id": "cnsou1088",
-      "title": "망우동피부과 40~50대 색소 문제 젊을 때랑 달라서 힘들어요",
-      "read": 0,
-      "like": 0,
-      "comment": 0,
-      "added": "2026-01-03T12:20",
-      "delta": 0,
-      "url": "https://blog.naver.com/cnsou1088/224131923868"
      }
     ]
    },
@@ -15570,9 +17559,9 @@
    "2026-12-02": {
     "224498642560": 5,
     "224498639856": 2,
-    "224498637207": 5,
+    "224498637207": 7,
     "224498634023": 4,
-    "224498315676": 29,
+    "224498315676": 33,
     "224498312160": 0,
     "224498126791": 1,
     "224498124186": 2,
@@ -15607,8 +17596,8 @@
     "224483132317": 4,
     "224483128812": 3,
     "224483125518": 2,
-    "224483160484": 35,
-    "224482025396": 10,
+    "224483160484": 36,
+    "224482025396": 11,
     "224482014524": 21,
     "224481634830": 2,
     "224481659589": 13,
@@ -15626,7 +17615,7 @@
     "224478669856": 21,
     "224475862569": 3,
     "224475858901": 7,
-    "224475854894": 8,
+    "224475854894": 9,
     "224473299592": 8,
     "224473296836": 19,
     "224473293484": 1,
@@ -15641,13 +17630,13 @@
     "224467250022": 17,
     "224467033120": 26,
     "224467022061": 3,
-    "224467012383": 64,
+    "224467012383": 65,
     "224466986315": 3,
     "224465786496": 1,
     "224465593010": 0,
     "224465590326": 19,
     "224465598002": 18,
-    "224464340859": 5,
+    "224464340859": 6,
     "224464451749": 7,
     "224463922448": 25,
     "224170403446": 15,
@@ -15659,7 +17648,8 @@
     "224131910728": 1,
     "224119076801": 1,
     "224498666680": 0,
-    "224498663850": 0
+    "224498663850": 1,
+    "224498669995": 0
    }
   },
   "snap_at": {
@@ -15682,11 +17672,11 @@
    "2026-11-29": "2026-11-29T21:30",
    "2026-11-30": "2026-11-30T21:31",
    "2026-12-01": "2026-12-01T21:33",
-   "2026-12-02": "2026-12-02T12:50"
+   "2026-12-02": "2026-12-02T16:50"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-02T14:15",
+  "updated_at": "2026-12-02T17:07",
   "date": "2026-12-02"
  }
 }
