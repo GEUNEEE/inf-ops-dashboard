@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:41:41",
+  "generated_at": "2026-12-03T10:55:14",
   "current_month": "2026-12",
   "products": [
     {
@@ -2715,21 +2715,23 @@
           }
         ],
         "estimate": {
-          "normal": 13.8,
-          "fast": 94.9,
-          "slow": 13.8,
+          "normal": 26.9,
+          "fast": 36.6,
+          "slow": 20.4,
+          "baseline": 15.7,
+          "spike": 11.1,
           "days_of_data": 159,
-          "backtest_mae_week": 358
+          "backtest_mae_week": 265
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2027-03-16",
-          "fast": "2026-12-18",
-          "slow": "2027-03-16"
+          "normal": "2027-01-25",
+          "fast": "2027-01-11",
+          "slow": "2027-02-11"
         },
         "gap": null,
-        "post_incoming_stockout": "2028-03-13",
-        "reorder_by": "2028-01-31",
+        "post_incoming_stockout": "2027-07-30",
+        "reorder_by": "2027-06-18",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2802,15 +2804,17 @@
         "incoming": [],
         "estimate": {
           "normal": 0.1,
-          "fast": 0.6,
+          "fast": 0.1,
           "slow": 0.1,
+          "baseline": 0.0,
+          "spike": 0.0,
           "days_of_data": 34,
           "backtest_mae_week": 2
         },
         "estimate_reason": null,
         "stockout": {
           "normal": "2051-02-15",
-          "fast": "2030-12-15",
+          "fast": "2051-02-15",
           "slow": "2051-02-15"
         },
         "gap": null,

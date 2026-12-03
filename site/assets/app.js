@@ -1367,7 +1367,7 @@
       head = `${stockTxt} · ${d.estimate_reason || '추정 불가'} ${sig[0]} ${sig[1]}`;
     } else {
       const so = d.stockout;
-      head = `${stockTxt} · 하루 ${e.normal}개 · `
+      head = `${stockTxt} · 하루 ${e.normal}개` + (e.spike ? ` (평소 ${e.baseline} + 터진 날 평균 ${e.spike})` : '') + ' · '
         + (so ? `품절 ${invMD(so.normal)} (${invMD(so.fast)}~${invMD(so.slow)})` : '품절중');
       const inc = (d.incoming || [])[0];
       if (inc) {
