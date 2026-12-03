@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T16:55",
+ "generated_at": "2026-12-03T21:37",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -7989,6 +7989,13 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "식단",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -8042,7 +8049,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 0,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "수면유도제효과",
+     "b": 8,
+     "t": null,
+     "pb": 7,
+     "pt": null
+    },
+    {
+     "kw": "약국 수면유도제",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "다음 날 졸림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -11147,7 +11176,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "중계동피부과 기미",
+     "b": 1,
+     "t": 1,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "중계동",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "기미",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -11159,7 +11210,29 @@
    "keyword": "봉담피부과 기미",
    "thumb": "data/blog/thumbs/review_20261203d_D69_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "봉담피부과 기미",
+     "b": 1,
+     "t": 1,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "봉담",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "기미",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -11171,7 +11244,29 @@
    "keyword": "숙면하는법",
    "thumb": "data/blog/thumbs/review_20261203_S86_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "숙면하는법",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "숙면",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "불면",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -11183,7 +11278,29 @@
    "keyword": "화명동피부과 기미",
    "thumb": "data/blog/thumbs/review_20261203b_B134_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "화명동피부과 기미",
+     "b": 1,
+     "t": 1,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "화명동",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "기미",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -11195,7 +11312,29 @@
    "keyword": "볼기미",
    "thumb": "data/blog/thumbs/review_20261203_B131_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "볼기미",
+     "b": null,
+     "t": 4,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "기미",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "자외선",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -11207,7 +11346,29 @@
    "keyword": "올리브오일커피",
    "thumb": "data/blog/thumbs/review_20261203d_D70_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "올리브오일커피",
+     "b": 2,
+     "t": 2,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "올리브오일",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "커피",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -11219,7 +11380,29 @@
    "keyword": "수면양말",
    "thumb": "data/blog/thumbs/review_20261203_S87_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "수면양말",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "전기장판",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "발",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -11231,7 +11414,29 @@
    "keyword": "잡티크림추천",
    "thumb": "data/blog/thumbs/review_20261203b_B135_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "잡티크림추천",
+     "b": null,
+     "t": 5,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "잡티크림",
+     "b": null,
+     "t": 6,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "기능성",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -11538,7 +11743,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-03T16:51",
+  "updated_at": "2026-12-03T21:36",
   "prev_snap": "2026-12-02",
   "accounts": {
    "cnsou1088": {
@@ -18726,11 +18931,11 @@
    "2026-11-30": "2026-11-30T21:31",
    "2026-12-01": "2026-12-01T21:33",
    "2026-12-02": "2026-12-02T21:31",
-   "2026-12-03": "2026-12-03T16:51"
+   "2026-12-03": "2026-12-03T21:36"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-03T16:55",
+  "updated_at": "2026-12-03T21:37",
   "date": "2026-12-03"
  }
 }
