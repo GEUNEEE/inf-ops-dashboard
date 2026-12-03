@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "generated_at": "2026-12-01T10:07:36",
+  "generated_at": "2026-12-03T10:19:56",
   "gross_revenue": 2490000,
   "net_profit": 1590000,
   "order_count": 17,
@@ -88,10 +88,10 @@
   },
   "by_product": {
     "화장품": {
-      "qty": 1745,
-      "order_count": 1372,
-      "gross_revenue": 63544830,
-      "net_profit": 49084245,
+      "qty": 1744,
+      "order_count": 1371,
+      "gross_revenue": 64326480,
+      "net_profit": 49613860,
       "repeat": {
         "buyers": 5,
         "orders": 5
@@ -118,10 +118,10 @@
       }
     },
     "올리브오일캡슐": {
-      "qty": 35,
-      "order_count": 19,
-      "gross_revenue": 1170000,
-      "net_profit": 819900,
+      "qty": 36,
+      "order_count": 20,
+      "gross_revenue": 1243000,
+      "net_profit": 881710,
       "repeat": {
         "buyers": 1,
         "orders": 1
@@ -143,8 +143,8 @@
   "cosmetics_breakdown": {
     "by_option": {
       "단품": {
-        "orders": 1224,
-        "units": 1381
+        "orders": 1223,
+        "units": 1380
       },
       "1+1": {
         "orders": 119,
@@ -161,9 +161,9 @@
     },
     "by_channel": {
       "네이버": {
-        "orders": 1200,
-        "units": 1511,
-        "gross": 54774830
+        "orders": 1199,
+        "units": 1510,
+        "gross": 55556480
       },
       "자사몰": {
         "orders": 132,
