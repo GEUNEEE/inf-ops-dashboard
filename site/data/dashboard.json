@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:02:21",
+  "generated_at": "2026-12-06T10:01:49",
   "current_month": "2026-12",
   "products": [
     {
@@ -1744,20 +1744,20 @@
       },
       "2026-12": {
         "화장품": {
-          "qty": 31,
-          "order_count": 29,
-          "gross_revenue": 1251000,
-          "net_profit": 975822,
+          "qty": 35,
+          "order_count": 32,
+          "gross_revenue": 1406000,
+          "net_profit": 1095656,
           "repeat": {
-            "buyers": 2,
-            "orders": 2
+            "buyers": 3,
+            "orders": 3
           }
         },
         "수면영양제": {
-          "qty": 7,
-          "order_count": 5,
-          "gross_revenue": 341000,
-          "net_profit": 223474
+          "qty": 10,
+          "order_count": 9,
+          "gross_revenue": 510000,
+          "net_profit": 332936
         }
       }
     },
@@ -2297,8 +2297,8 @@
   "cosmetics_breakdown": {
     "by_option": {
       "단품": {
-        "orders": 1487,
-        "units": 1647
+        "orders": 1490,
+        "units": 1651
       },
       "1+1": {
         "orders": 183,
@@ -2315,9 +2315,9 @@
     },
     "by_channel": {
       "네이버": {
-        "orders": 1490,
-        "units": 1883,
-        "gross": 68718340
+        "orders": 1493,
+        "units": 1887,
+        "gross": 68873340
       },
       "쿠팡": {
         "orders": 51,
@@ -2596,8 +2596,8 @@
     "2026-12": {
       "by_option": {
         "단품": {
-          "orders": 29,
-          "units": 31
+          "orders": 32,
+          "units": 35
         }
       },
       "by_channel": {
@@ -2607,9 +2607,9 @@
           "gross": 176000
         },
         "네이버": {
-          "orders": 20,
-          "units": 22,
-          "gross": 859000
+          "orders": 23,
+          "units": 26,
+          "gross": 1014000
         },
         "자사몰": {
           "orders": 4,
@@ -2686,8 +2686,8 @@
     }
   ],
   "inventory": {
-    "as_of": "2026-12-05",
-    "data_as_of": "2026-12-05T07:59",
+    "as_of": "2026-12-06",
+    "data_as_of": "2026-12-06T07:35",
     "lead_days": 35,
     "buffer_days": 7,
     "alert_days": 28,
@@ -2698,16 +2698,16 @@
         "base_date": "2026-10-31",
         "base_stock": 3021,
         "deductions": {
-          "orders": 1600,
+          "orders": 1604,
           "other": 0,
           "reserved": 0
         },
         "other_out": [],
         "reserved": [],
-        "stock": 1421,
+        "stock": 1417,
         "sold": {
-          "count": 1285,
-          "units": 1600
+          "count": 1288,
+          "units": 1604
         },
         "preorders": {
           "count": 0,
@@ -2721,23 +2721,23 @@
           }
         ],
         "estimate": {
-          "normal": 21.8,
-          "fast": 30.2,
-          "slow": 16.3,
-          "baseline": 11.2,
-          "spike": 10.6,
-          "days_of_data": 161,
-          "backtest_mae_week": 278
+          "normal": 20.3,
+          "fast": 27.8,
+          "slow": 14.9,
+          "baseline": 10.0,
+          "spike": 10.3,
+          "days_of_data": 162,
+          "backtest_mae_week": 279
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2027-02-08",
-          "fast": "2027-01-21",
-          "slow": "2027-03-02"
+          "normal": "2027-02-13",
+          "fast": "2027-01-26",
+          "slow": "2027-03-11"
         },
         "gap": null,
-        "post_incoming_stockout": "2027-09-25",
-        "reorder_by": "2027-08-14",
+        "post_incoming_stockout": "2027-10-18",
+        "reorder_by": "2027-09-06",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2765,22 +2765,22 @@
             "month": "2026-12",
             "opening": 1452,
             "incoming": 0,
-            "sales": 31,
+            "sales": 35,
             "trial": 0,
             "other": 0,
-            "closing": 1421,
+            "closing": 1417,
             "current": true,
             "preorder_units": 0
           }
         ],
-        "remaining_today_share": 0.789
+        "remaining_today_share": 0.816
       },
       "수면영양제": {
         "vendor": "택배마스터",
         "base_date": "2026-11-03",
         "base_stock": 904,
         "deductions": {
-          "orders": 15,
+          "orders": 18,
           "other": 12,
           "reserved": 0
         },
@@ -2797,10 +2797,10 @@
           }
         ],
         "reserved": [],
-        "stock": 877,
+        "stock": 874,
         "sold": {
-          "count": 10,
-          "units": 15
+          "count": 14,
+          "units": 18
         },
         "preorders": {
           "count": 0,
@@ -2809,23 +2809,23 @@
         },
         "incoming": [],
         "estimate": {
-          "normal": 0.7,
-          "fast": 0.7,
+          "normal": 1.2,
+          "fast": 1.2,
           "slow": 0.1,
-          "baseline": 0.6,
-          "spike": 0.0,
-          "days_of_data": 36,
-          "backtest_mae_week": 2
+          "baseline": 1.1,
+          "spike": 0.1,
+          "days_of_data": 37,
+          "backtest_mae_week": 3
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2030-05-11",
-          "fast": "2030-05-11",
-          "slow": "2050-12-09"
+          "normal": "2028-12-03",
+          "fast": "2028-12-03",
+          "slow": "2050-11-10"
         },
         "gap": null,
-        "post_incoming_stockout": "2030-05-11",
-        "reorder_by": "2030-03-30",
+        "post_incoming_stockout": "2028-12-03",
+        "reorder_by": "2028-10-22",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2843,15 +2843,15 @@
             "month": "2026-12",
             "opening": 884,
             "incoming": 0,
-            "sales": 7,
+            "sales": 10,
             "trial": 0,
             "other": 0,
-            "closing": 877,
+            "closing": 874,
             "current": true,
             "preorder_units": 0
           }
         ],
-        "remaining_today_share": 0.667
+        "remaining_today_share": 0.684
       }
     }
   },
