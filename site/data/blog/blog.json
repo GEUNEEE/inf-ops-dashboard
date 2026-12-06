@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:35",
+ "generated_at": "2026-12-06T13:06",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -2975,15 +2975,7 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": [
-    {
-     "kw": "사타구니착색",
-     "b": 15,
-     "t": null,
-     "pb": "new",
-     "pt": "new"
-    }
-   ]
+   "ranks": []
   },
   {
    "blog_id": "cnsou1088",
@@ -4882,7 +4874,7 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": null
+   "ranks": []
   },
   {
    "blog_id": "cnsou1088",
@@ -12869,7 +12861,7 @@
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-06T12:35",
+  "updated_at": "2026-12-06T13:06",
   "date": "2026-12-06"
  }
 }
