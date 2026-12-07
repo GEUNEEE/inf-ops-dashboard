@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-07T10:02:11",
+  "generated_at": "2026-12-07T11:54:33",
   "gross_revenue": 0,
   "net_profit": 0,
   "order_count": 0,
@@ -53,10 +53,10 @@
       }
     },
     "수면영양제": {
-      "qty": 13,
-      "order_count": 11,
-      "gross_revenue": 660900,
-      "net_profit": 436815
+      "qty": 16,
+      "order_count": 12,
+      "gross_revenue": 786900,
+      "net_profit": 521415
     }
   },
   "cosmetics_breakdown": {

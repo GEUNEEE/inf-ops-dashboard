@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:02:12",
+  "generated_at": "2026-12-07T11:54:34",
   "current_month": "2026-12",
   "products": [
     {
@@ -1754,10 +1754,10 @@
           }
         },
         "수면영양제": {
-          "qty": 13,
-          "order_count": 11,
-          "gross_revenue": 660900,
-          "net_profit": 436815
+          "qty": 16,
+          "order_count": 12,
+          "gross_revenue": 786900,
+          "net_profit": 521415
         }
       }
     },
@@ -2780,7 +2780,7 @@
         "base_date": "2026-11-03",
         "base_stock": 904,
         "deductions": {
-          "orders": 21,
+          "orders": 24,
           "other": 12,
           "reserved": 0
         },
@@ -2797,10 +2797,10 @@
           }
         ],
         "reserved": [],
-        "stock": 871,
+        "stock": 868,
         "sold": {
-          "count": 16,
-          "units": 21
+          "count": 17,
+          "units": 24
         },
         "preorders": {
           "count": 0,
@@ -2809,23 +2809,23 @@
         },
         "incoming": [],
         "estimate": {
-          "normal": 1.5,
-          "fast": 1.5,
+          "normal": 1.6,
+          "fast": 1.6,
           "slow": 0.1,
           "baseline": 1.3,
-          "spike": 0.2,
+          "spike": 0.3,
           "days_of_data": 38,
-          "backtest_mae_week": 3
+          "backtest_mae_week": 4
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2028-07-09",
-          "fast": "2028-07-09",
-          "slow": "2050-10-12"
+          "normal": "2028-06-01",
+          "fast": "2028-06-01",
+          "slow": "2050-09-12"
         },
         "gap": null,
-        "post_incoming_stockout": "2028-07-09",
-        "reorder_by": "2028-05-28",
+        "post_incoming_stockout": "2028-06-01",
+        "reorder_by": "2028-04-20",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2843,10 +2843,10 @@
             "month": "2026-12",
             "opening": 884,
             "incoming": 0,
-            "sales": 13,
+            "sales": 16,
             "trial": 0,
             "other": 0,
-            "closing": 871,
+            "closing": 868,
             "current": true,
             "preorder_units": 0
           }
