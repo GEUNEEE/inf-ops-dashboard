@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:07",
+ "generated_at": "2026-12-08T04:02",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -70,7 +70,7 @@
    "read": 48,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": null
   },
   {
@@ -85,7 +85,7 @@
    "read": 38,
    "like": 1,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": null
   },
   {
@@ -130,7 +130,7 @@
    "read": 30,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": null
   },
   {
@@ -160,7 +160,7 @@
    "read": 18,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": null
   },
   {
@@ -205,7 +205,7 @@
    "read": 36,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": null
   },
   {
@@ -265,7 +265,7 @@
    "read": 1,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": null
   },
   {
@@ -310,7 +310,7 @@
    "read": 7,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": null
   },
   {
@@ -355,7 +355,7 @@
    "read": 11,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": null
   },
   {
@@ -386,7 +386,7 @@
    "like": 0,
    "comment": 0,
    "read_delta": 0,
-   "ranks": []
+   "ranks": null
   },
   {
    "blog_id": "qxcoik9423",
@@ -400,8 +400,8 @@
    "read": 10,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
-   "ranks": []
+   "read_delta": 0,
+   "ranks": null
   },
   {
    "blog_id": "haherin",
@@ -416,7 +416,7 @@
    "like": 1,
    "comment": 2,
    "read_delta": null,
-   "ranks": []
+   "ranks": null
   },
   {
    "blog_id": "cnsou1088",
@@ -427,11 +427,11 @@
    "title": "신민아·김유정 글로우 메이크업, 잡티 보일 때 내 기미크림추천 기준",
    "keyword": "기미크림추천",
    "thumb": "data/blog/thumbs/review_20261106_B3_1.jpg",
-   "read": 28,
+   "read": 29,
    "like": 3,
    "comment": 2,
-   "read_delta": 0,
-   "ranks": []
+   "read_delta": 1,
+   "ranks": null
   },
   {
    "blog_id": "qxcoik9423",
@@ -445,8 +445,8 @@
    "read": 19,
    "like": 1,
    "comment": 1,
-   "read_delta": null,
-   "ranks": []
+   "read_delta": 0,
+   "ranks": null
   },
   {
    "blog_id": "haherin",
@@ -461,7 +461,7 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": null
   },
   {
    "blog_id": "cnsou1088",
@@ -490,7 +490,7 @@
    "read": 7,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -520,7 +520,7 @@
    "read": 2,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -565,7 +565,7 @@
    "read": 71,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -610,7 +610,7 @@
    "read": 0,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -655,7 +655,7 @@
    "read": 9,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -700,7 +700,7 @@
    "read": 14,
    "like": 1,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -745,7 +745,7 @@
    "read": 1,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -790,7 +790,7 @@
    "read": 16,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -835,7 +835,7 @@
    "read": 29,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -895,7 +895,7 @@
    "read": 12,
    "like": 1,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -925,7 +925,7 @@
    "read": 19,
    "like": 1,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -970,7 +970,7 @@
    "read": 23,
    "like": 0,
    "comment": 1,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1015,7 +1015,7 @@
    "read": 8,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1057,10 +1057,10 @@
    "title": "올리브오일추천, 9천 원이랑 4만 원이 둘 다 엑스트라버진이면 뭘 사?",
    "keyword": "올리브오일추천",
    "thumb": "data/blog/thumbs/review_20261113_D17_1.jpg",
-   "read": 75,
+   "read": 76,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -1105,7 +1105,7 @@
    "read": 3,
    "like": 1,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1150,7 +1150,7 @@
    "read": 203,
    "like": 4,
    "comment": 1,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1195,7 +1195,7 @@
    "read": 2,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1237,10 +1237,10 @@
    "title": "올리브유효능 챙기려면 김치전은 다른 기름으로 부쳐야 했어",
    "keyword": "올리브유효능",
    "thumb": "data/blog/thumbs/review_20261116_D21_1.jpg",
-   "read": 22,
+   "read": 23,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -1285,7 +1285,7 @@
    "read": 2,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1327,10 +1327,10 @@
    "title": "11kg 뺀 신봉선 다이어트, 요즘 밥상에 올린다는 '이것'",
    "keyword": "신봉선 다이어트",
    "thumb": "data/blog/thumbs/review_20261117_D23_1.jpg",
-   "read": 53,
+   "read": 55,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 2,
    "ranks": []
   },
   {
@@ -1375,7 +1375,7 @@
    "read": 25,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1417,10 +1417,10 @@
    "title": "올리브유고르는법, 색깔 말고 내가 보는 4가지",
    "keyword": "올리브유고르는법",
    "thumb": "data/blog/thumbs/review_20261117_D25_1.jpg",
-   "read": 19,
+   "read": 20,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -1465,7 +1465,7 @@
    "read": 16,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1495,7 +1495,7 @@
    "read": 20,
    "like": 0,
    "comment": 0,
-   "read_delta": 4,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1510,7 +1510,7 @@
    "read": 9,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1555,7 +1555,7 @@
    "read": 14,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1639,7 +1639,7 @@
    "read": 47,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1696,7 +1696,7 @@
    "read": 3,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1753,7 +1753,7 @@
    "read": 8,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1825,7 +1825,7 @@
    "read": 23,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1840,7 +1840,7 @@
    "read": 150,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1912,7 +1912,7 @@
    "read": 46,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -1999,7 +1999,7 @@
    "read": 6,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2044,7 +2044,7 @@
    "read": 14,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2089,7 +2089,7 @@
    "read": 7,
    "like": 1,
    "comment": 1,
-   "read_delta": 1,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2101,10 +2101,10 @@
    "title": "코스트코올리브오일추천 보다가 멈칫, 큰 병 석 달 안에 다 쓸 수 있어?",
    "keyword": "코스트코올리브오일추천",
    "thumb": "data/blog/thumbs/review_20261120_D37_1.jpg",
-   "read": 24,
+   "read": 25,
    "like": 1,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -2164,7 +2164,7 @@
    "read": 4,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2239,7 +2239,7 @@
    "read": 23,
    "like": 1,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2266,10 +2266,10 @@
    "title": "지성톤업크림 찾다가 본 이지아 영상, 나도 목까지 바르기 시작했어",
    "keyword": "지성톤업크림",
    "thumb": "data/blog/thumbs/review_20261121_B49_1.jpg",
-   "read": 12,
+   "read": 13,
    "like": 1,
    "comment": 0,
-   "read_delta": 0,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -2284,7 +2284,7 @@
    "read": 15,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2329,7 +2329,7 @@
    "read": 18,
    "like": 0,
    "comment": 1,
-   "read_delta": 1,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2344,7 +2344,7 @@
    "read": 1,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2401,10 +2401,10 @@
    "title": "올리브유레몬즙효능, 결론은 빈속 원샷 말고 저녁 샐러드 접시였어",
    "keyword": "올리브유레몬즙효능",
    "thumb": "data/blog/thumbs/review_20261119_D33_1.jpg",
-   "read": 19,
+   "read": 20,
    "like": 1,
    "comment": 1,
-   "read_delta": null,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -2479,7 +2479,7 @@
    "read": 32,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2524,7 +2524,7 @@
    "read": 13,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2569,7 +2569,7 @@
    "read": 23,
    "like": 0,
    "comment": 0,
-   "read_delta": 3,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2584,7 +2584,7 @@
    "read": 5,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2644,7 +2644,7 @@
    "read": 40,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2719,7 +2719,7 @@
    "read": 2,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2749,7 +2749,7 @@
    "read": 8,
    "like": 1,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2764,7 +2764,7 @@
    "read": 41,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2821,10 +2821,10 @@
    "title": "쿠팡올리브오일 후기 순으로 샀다가 라벨 보는 법을 배웠어",
    "keyword": "쿠팡올리브오일",
    "thumb": "data/blog/thumbs/review_20261123d_D49_1.jpg",
-   "read": 50,
+   "read": 51,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -2884,7 +2884,7 @@
    "read": 5,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -2959,7 +2959,7 @@
    "read": 3,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -3004,7 +3004,7 @@
    "read": 6,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -3046,10 +3046,10 @@
    "title": "흑자크림 찾기 전에 피부과부터 간 이유, 기미랑 다르다는 걸 알고",
    "keyword": "흑자크림",
    "thumb": "data/blog/thumbs/review_20261124_B74_1.jpg",
-   "read": 22,
+   "read": 23,
    "like": 0,
    "comment": 0,
-   "read_delta": 2,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -3064,7 +3064,7 @@
    "read": 31,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -3124,7 +3124,7 @@
    "read": 3,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -3140,15 +3140,7 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": [
-    {
-     "kw": "야식",
-     "b": null,
-     "t": null,
-     "pb": "new",
-     "pt": "new"
-    }
-   ]
+   "ranks": []
   },
   {
    "blog_id": "cakkee9",
@@ -3204,10 +3196,10 @@
    "title": "남자톤업크림 사달라는 남편, 덮는 것보다 먼저 챙긴 게 있었어",
    "keyword": "남자톤업크림",
    "thumb": "data/blog/thumbs/review_20261125_B83_1.jpg",
-   "read": 3,
+   "read": 4,
    "like": 0,
    "comment": 0,
-   "read_delta": 0,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -3399,10 +3391,10 @@
    "title": "바르고자는톤업크림 찾다가, 밤엔 순서부터 바꿨어",
    "keyword": "바르고자는톤업크림",
    "thumb": "data/blog/thumbs/review_20261126_B89_1.jpg",
-   "read": 14,
+   "read": 15,
    "like": 1,
    "comment": 0,
-   "read_delta": 0,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -3552,7 +3544,7 @@
    "read": 9,
    "like": 0,
    "comment": 0,
-   "read_delta": 2,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -3627,7 +3619,7 @@
    "read": 9,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -3714,10 +3706,10 @@
    "title": "김지영다이어트 수프 보고 둘째 낳고 굶기만 했던 그해가 생각났어",
    "keyword": "김지영다이어트",
    "thumb": "data/blog/thumbs/review_20261126d_D59_1.jpg",
-   "read": 9,
+   "read": 10,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -3732,7 +3724,7 @@
    "read": 4,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -3747,7 +3739,7 @@
    "read": 6,
    "like": 1,
    "comment": 1,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -3807,7 +3799,7 @@
    "read": 8,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -3894,10 +3886,10 @@
    "title": "올리브영 크리스마스 선물 추천, 12월 올영세일 전에 고른 구성",
    "keyword": "올리브영크리스마스선물",
    "thumb": "data/blog/thumbs/review_20261128_B107_1.jpg",
-   "read": 107,
+   "read": 108,
    "like": 1,
    "comment": 0,
-   "read_delta": 7,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -3909,10 +3901,10 @@
    "title": "홍진경다이어트 먼저 먹기, 저녁 차리며 집어먹던 버릇이 줄었어",
    "keyword": "홍진경다이어트",
    "thumb": "data/blog/thumbs/review_20261126d_D62_1.jpg",
-   "read": 8,
+   "read": 9,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -3969,10 +3961,10 @@
    "title": "“굶는 게 답” 김명민다이어트 기사 보고 작년 2주 굶기가 떠올랐어",
    "keyword": "김명민다이어트",
    "thumb": "data/blog/thumbs/review_20261127d_D63_1.jpg",
-   "read": 26,
+   "read": 27,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -4014,8 +4006,8 @@
    "title": "비타민C 세럼 아침 저녁 사용법, 따가움 줄인 순서 2주 후기",
    "keyword": "비타민C세럼",
    "thumb": "data/blog/thumbs/review_20261201_B113_1.jpg",
-   "read": 19,
-   "like": 0,
+   "read": 20,
+   "like": 1,
    "comment": 0,
    "read_delta": 1,
    "ranks": []
@@ -4032,7 +4024,7 @@
    "read": 0,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4074,7 +4066,7 @@
    "title": "기미에 좋은 화장품 고르는 법, 상자에서 확인할 기능성 표시 기준",
    "keyword": "기미에좋은화장품",
    "thumb": "data/blog/thumbs/review_20261201_B114_1.jpg",
-   "read": 14,
+   "read": 16,
    "like": 0,
    "comment": 0,
    "read_delta": 2,
@@ -4092,7 +4084,7 @@
    "read": 6,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4134,10 +4126,10 @@
    "title": "연말 선물 추천 3만원 실속 리스트 5가지, 해외직구 가품 피하는 법까지",
    "keyword": "연말선물추천3만원",
    "thumb": "data/blog/thumbs/review_20261201_B115_1.jpg",
-   "read": 14,
+   "read": 15,
    "like": 0,
    "comment": 0,
-   "read_delta": 4,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -4149,10 +4141,10 @@
    "title": "다이어트도시락 닭가슴살만 싸던 때, 오후 3시마다 배가 더부룩했어",
    "keyword": "다이어트도시락",
    "thumb": "data/blog/thumbs/review_20261127d_D66_1.jpg",
-   "read": 11,
+   "read": 12,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -4209,10 +4201,10 @@
    "title": "조현아 다이어트 식단, 저녁 6시 금식 따라 해 본 2주 후기",
    "keyword": "조현아다이어트",
    "thumb": "data/blog/thumbs/review_20261125d_D55_1.jpg",
-   "read": 75,
+   "read": 78,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 3,
    "ranks": []
   },
   {
@@ -4272,7 +4264,7 @@
    "read": 1,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4329,10 +4321,10 @@
    "title": "올리브오일 칼로리, 한 큰술이 몇 kcal인지 계량해 본 후기",
    "keyword": "올리브오일칼로리",
    "thumb": "data/blog/thumbs/review_20261125d_D57_1.jpg",
-   "read": 4,
+   "read": 5,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -4389,10 +4381,10 @@
    "title": "남편 크리스마스 선물 추천, 회식 많은 겨울에 고른 두 가지",
    "keyword": "남편크리스마스선물",
    "thumb": "data/blog/thumbs/review_20261125d_D58_1.jpg",
-   "read": 26,
+   "read": 27,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -4452,7 +4444,7 @@
    "read": 8,
    "like": 1,
    "comment": 1,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4491,7 +4483,7 @@
    "read": 13,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4503,10 +4495,10 @@
    "title": "노브랜드올리브오일 고르는 법, 마트 매대에서 라벨 볼 3곳",
    "keyword": "노브랜드올리브오일",
    "thumb": "data/blog/thumbs/review_20261203d_D68_1.jpg",
-   "read": 69,
+   "read": 72,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 3,
    "ranks": []
   },
   {
@@ -4545,7 +4537,7 @@
    "read": 5,
    "like": 0,
    "comment": 0,
-   "read_delta": 3,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4557,10 +4549,10 @@
    "title": "봉담피부과 기미 상담 전 정리, 시술 전후 식단은 이렇게 챙겼어",
    "keyword": "봉담피부과 기미",
    "thumb": "data/blog/thumbs/review_20261203d_D69_1.jpg",
-   "read": 1,
+   "read": 2,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 1,
    "ranks": []
   },
   {
@@ -4614,7 +4606,7 @@
    "read": 2,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4668,7 +4660,7 @@
    "read": 6,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4707,7 +4699,7 @@
    "read": 6,
    "like": 1,
    "comment": 1,
-   "read_delta": 1,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4722,7 +4714,7 @@
    "read": 10,
    "like": 1,
    "comment": 1,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4773,10 +4765,10 @@
    "title": "다이소올리브오일 작은 병 들고 뒷면 산도부터 찾아본 날, 캡슐이랑 나눠 쓰는 법",
    "keyword": "다이소올리브오일",
    "thumb": "data/blog/thumbs/review_20261204d_D73_1.jpg",
-   "read": 12,
+   "read": 14,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 2,
    "ranks": []
   },
   {
@@ -4803,7 +4795,7 @@
    "read": 12,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4818,7 +4810,7 @@
    "read": 18,
    "like": 1,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4845,7 +4837,7 @@
    "read": 7,
    "like": 0,
    "comment": 0,
-   "read_delta": 4,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4857,10 +4849,10 @@
    "title": "나이아신아마이드크림 올영 큰 통이랑 다이소 튜브 나란히 놓고, 용량 차이 이유부터 찾아봤어",
    "keyword": "나이아신아마이드크림",
    "thumb": "data/blog/thumbs/review_20261205_B145_1.jpg",
-   "read": 8,
+   "read": 11,
    "like": 0,
    "comment": 0,
-   "read_delta": 2,
+   "read_delta": 3,
    "ranks": []
   },
   {
@@ -4890,7 +4882,7 @@
    "read": 1,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4920,7 +4912,7 @@
    "read": 11,
    "like": 1,
    "comment": 0,
-   "read_delta": 9,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4935,7 +4927,7 @@
    "read": 3,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4950,7 +4942,7 @@
    "read": 1,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4965,7 +4957,7 @@
    "read": 0,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 0,
    "ranks": []
   },
   {
@@ -4977,10 +4969,10 @@
    "title": "올리브영선물세트 받는 사람별로 4개 고른 후기, 세일 끝난 월요일 2만~4만 원대",
    "keyword": "올리브영선물세트",
    "thumb": "data/blog/thumbs/review_20261207_B161_1.jpg",
-   "read": 1,
+   "read": 7,
    "like": 0,
    "comment": 0,
-   "read_delta": null,
+   "read_delta": 6,
    "ranks": []
   }
  ],
@@ -5024,8 +5016,8 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-07T20:12",
-  "prev_snap": "2026-12-06",
+  "updated_at": "2026-12-08T00:12",
+  "prev_snap": "2026-12-07",
   "accounts": {
    "cnsou1088": {
     "daily": [
@@ -5191,7 +5183,11 @@
      },
      {
       "date": "2026-12-07",
-      "cv": 43
+      "cv": 64
+     },
+     {
+      "date": "2026-12-08",
+      "cv": 0
      }
     ],
     "posts": [
@@ -5199,11 +5195,11 @@
       "log": "224507171127",
       "blog_id": "cnsou1088",
       "title": "올리브영선물세트 받는 사람별로 4개 고른 후기, 세일 끝난 월요일 2만~4만 원대",
-      "read": 1,
+      "read": 7,
       "like": 0,
       "comment": 0,
       "added": "2026-12-07T18:00",
-      "delta": null,
+      "delta": 6,
       "url": "https://blog.naver.com/cnsou1088/224507171127"
      },
      {
@@ -5214,7 +5210,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-12-07T16:00",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224507166751"
      },
      {
@@ -5225,7 +5221,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-12-06T18:00",
-      "delta": 1,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224502473499"
      },
      {
@@ -5236,7 +5232,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-12-06T16:00",
-      "delta": 1,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224502468729"
      },
      {
@@ -5247,7 +5243,7 @@
       "like": 1,
       "comment": 0,
       "added": "2026-12-06T12:00",
-      "delta": 9,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224502465060"
      },
      {
@@ -5269,7 +5265,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-12-05T18:00",
-      "delta": 1,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224502458463"
      },
      {
@@ -5287,11 +5283,11 @@
       "log": "224502450955",
       "blog_id": "cnsou1088",
       "title": "나이아신아마이드크림 올영 큰 통이랑 다이소 튜브 나란히 놓고, 용량 차이 이유부터 찾아봤어",
-      "read": 8,
+      "read": 11,
       "like": 0,
       "comment": 0,
       "added": "2026-12-05T12:00",
-      "delta": 2,
+      "delta": 3,
       "url": "https://blog.naver.com/cnsou1088/224502450955"
      },
      {
@@ -5302,7 +5298,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-12-05T09:00",
-      "delta": 4,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224502445140"
      },
      {
@@ -5313,7 +5309,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-12-04T18:00",
-      "delta": 1,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224502439801"
      },
      {
@@ -5335,7 +5331,7 @@
       "like": 1,
       "comment": 1,
       "added": "2026-12-04T12:00",
-      "delta": 1,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224502431334"
      },
      {
@@ -5368,7 +5364,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-12-03T16:00",
-      "delta": 3,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224502418485"
      },
      {
@@ -5379,7 +5375,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-12-03T12:00",
-      "delta": 1,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224498841547"
      },
      {
@@ -5441,18 +5437,18 @@
       "log": "224498642560",
       "blog_id": "cnsou1088",
       "title": "연말 선물 추천 3만원 실속 리스트 5가지, 해외직구 가품 피하는 법까지",
-      "read": 14,
+      "read": 15,
       "like": 0,
       "comment": 0,
       "added": "2026-12-01T18:00",
-      "delta": 4,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224498642560"
      },
      {
       "log": "224498639856",
       "blog_id": "cnsou1088",
       "title": "기미에 좋은 화장품 고르는 법, 상자에서 확인할 기능성 표시 기준",
-      "read": 14,
+      "read": 16,
       "like": 0,
       "comment": 0,
       "added": "2026-12-01T16:00",
@@ -5463,8 +5459,8 @@
       "log": "224498637207",
       "blog_id": "cnsou1088",
       "title": "비타민C 세럼 아침 저녁 사용법, 따가움 줄인 순서 2주 후기",
-      "read": 19,
-      "like": 0,
+      "read": 20,
+      "like": 1,
       "comment": 0,
       "added": "2026-12-01T12:00",
       "delta": 1,
@@ -5485,11 +5481,11 @@
       "log": "224498315676",
       "blog_id": "cnsou1088",
       "title": "올리브영 크리스마스 선물 추천, 12월 올영세일 전에 고른 구성",
-      "read": 107,
+      "read": 108,
       "like": 1,
       "comment": 0,
       "added": "2026-11-30T21:00",
-      "delta": 7,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224498315676"
      },
      {
@@ -5522,7 +5518,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-30T16:00",
-      "delta": 1,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224498124186"
      },
      {
@@ -5544,7 +5540,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-27T16:00",
-      "delta": 1,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224491960157"
      },
      {
@@ -5566,7 +5562,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-27T09:00",
-      "delta": 2,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224491954345"
      },
      {
@@ -5595,11 +5591,11 @@
       "log": "224491906185",
       "blog_id": "cnsou1088",
       "title": "바르고자는톤업크림 찾다가, 밤엔 순서부터 바꿨어",
-      "read": 14,
+      "read": 15,
       "like": 1,
       "comment": 0,
       "added": "2026-11-26T12:00",
-      "delta": 0,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224491906185"
      },
      {
@@ -5639,11 +5635,11 @@
       "log": "224491291640",
       "blog_id": "cnsou1088",
       "title": "남자톤업크림 사달라는 남편, 덮는 것보다 먼저 챙긴 게 있었어",
-      "read": 3,
+      "read": 4,
       "like": 0,
       "comment": 0,
       "added": "2026-11-25T18:00",
-      "delta": 0,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224491291640"
      },
      {
@@ -5672,11 +5668,11 @@
       "log": "224483531898",
       "blog_id": "cnsou1088",
       "title": "흑자크림 찾기 전에 피부과부터 간 이유, 기미랑 다르다는 걸 알고",
-      "read": 22,
+      "read": 23,
       "like": 0,
       "comment": 0,
       "added": "2026-11-24T16:00",
-      "delta": 2,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224483531898"
      },
      {
@@ -5731,7 +5727,7 @@
       "like": 1,
       "comment": 0,
       "added": "2026-11-23T12:00",
-      "delta": 1,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224483450007"
      },
      {
@@ -5764,7 +5760,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-22T16:00",
-      "delta": 3,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224483336158"
      },
      {
@@ -5808,18 +5804,18 @@
       "like": 0,
       "comment": 1,
       "added": "2026-11-21T16:00",
-      "delta": 1,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224483237650"
      },
      {
       "log": "224483248904",
       "blog_id": "cnsou1088",
       "title": "지성톤업크림 찾다가 본 이지아 영상, 나도 목까지 바르기 시작했어",
-      "read": 12,
+      "read": 13,
       "like": 1,
       "comment": 0,
       "added": "2026-11-21T12:00",
-      "delta": 0,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224483248904"
      },
      {
@@ -5852,7 +5848,7 @@
       "like": 1,
       "comment": 1,
       "added": "2026-11-20T16:00",
-      "delta": 1,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224483128812"
      },
      {
@@ -5896,7 +5892,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-19T16:00",
-      "delta": 1,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224482014524"
      },
      {
@@ -5962,7 +5958,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-18T09:00",
-      "delta": 4,
+      "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224479892631"
      },
      {
@@ -6222,11 +6218,11 @@
       "log": "224467033120",
       "blog_id": "cnsou1088",
       "title": "신민아·김유정 글로우 메이크업, 잡티 보일 때 내 기미크림추천 기준",
-      "read": 28,
+      "read": 29,
       "like": 3,
       "comment": 2,
       "added": "2026-11-07T16:00",
-      "delta": 0,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224467033120"
      },
      {
@@ -7292,7 +7288,11 @@
      },
      {
       "date": "2026-12-07",
-      "cv": 80
+      "cv": 102
+     },
+     {
+      "date": "2026-12-08",
+      "cv": 1
      }
     ],
     "posts": [
@@ -7304,18 +7304,18 @@
       "like": 1,
       "comment": 0,
       "added": "2026-12-04T18:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224501719477"
      },
      {
       "log": "224501716118",
       "blog_id": "qxcoik9423",
       "title": "다이소올리브오일 작은 병 들고 뒷면 산도부터 찾아본 날, 캡슐이랑 나눠 쓰는 법",
-      "read": 12,
+      "read": 14,
       "like": 0,
       "comment": 0,
       "added": "2026-12-04T16:10",
-      "delta": null,
+      "delta": 2,
       "url": "https://blog.naver.com/qxcoik9423/224501716118"
      },
      {
@@ -7326,7 +7326,7 @@
       "like": 1,
       "comment": 1,
       "added": "2026-12-04T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224501712895"
      },
      {
@@ -7337,7 +7337,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-12-04T09:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224501709314"
      },
      {
@@ -7348,29 +7348,29 @@
       "like": 0,
       "comment": 0,
       "added": "2026-12-03T18:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224498876357"
      },
      {
       "log": "224498873007",
       "blog_id": "qxcoik9423",
       "title": "봉담피부과 기미 상담 전 정리, 시술 전후 식단은 이렇게 챙겼어",
-      "read": 1,
+      "read": 2,
       "like": 0,
       "comment": 0,
       "added": "2026-12-03T16:10",
-      "delta": null,
+      "delta": 1,
       "url": "https://blog.naver.com/qxcoik9423/224498873007"
      },
      {
       "log": "224498869530",
       "blog_id": "qxcoik9423",
       "title": "노브랜드올리브오일 고르는 법, 마트 매대에서 라벨 볼 3곳",
-      "read": 69,
+      "read": 72,
       "like": 0,
       "comment": 0,
       "added": "2026-12-03T12:10",
-      "delta": null,
+      "delta": 3,
       "url": "https://blog.naver.com/qxcoik9423/224498869530"
      },
      {
@@ -7381,29 +7381,29 @@
       "like": 1,
       "comment": 1,
       "added": "2026-12-03T09:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224498865290"
      },
      {
       "log": "224498650717",
       "blog_id": "qxcoik9423",
       "title": "남편 크리스마스 선물 추천, 회식 많은 겨울에 고른 두 가지",
-      "read": 26,
+      "read": 27,
       "like": 0,
       "comment": 0,
       "added": "2026-12-02T18:10",
-      "delta": null,
+      "delta": 1,
       "url": "https://blog.naver.com/qxcoik9423/224498650717"
      },
      {
       "log": "224498647985",
       "blog_id": "qxcoik9423",
       "title": "올리브오일 칼로리, 한 큰술이 몇 kcal인지 계량해 본 후기",
-      "read": 4,
+      "read": 5,
       "like": 0,
       "comment": 0,
       "added": "2026-12-02T16:10",
-      "delta": null,
+      "delta": 1,
       "url": "https://blog.naver.com/qxcoik9423/224498647985"
      },
      {
@@ -7414,29 +7414,29 @@
       "like": 0,
       "comment": 0,
       "added": "2026-12-02T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224498645621"
      },
      {
       "log": "224498327345",
       "blog_id": "qxcoik9423",
       "title": "조현아 다이어트 식단, 저녁 6시 금식 따라 해 본 2주 후기",
-      "read": 75,
+      "read": 78,
       "like": 0,
       "comment": 0,
       "added": "2026-12-02T09:10",
-      "delta": null,
+      "delta": 3,
       "url": "https://blog.naver.com/qxcoik9423/224498327345"
      },
      {
       "log": "224497813554",
       "blog_id": "qxcoik9423",
       "title": "다이어트도시락 닭가슴살만 싸던 때, 오후 3시마다 배가 더부룩했어",
-      "read": 11,
+      "read": 12,
       "like": 0,
       "comment": 0,
       "added": "2026-12-01T18:10",
-      "delta": null,
+      "delta": 1,
       "url": "https://blog.naver.com/qxcoik9423/224497813554"
      },
      {
@@ -7447,7 +7447,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-12-01T16:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224497809631"
      },
      {
@@ -7458,29 +7458,29 @@
       "like": 0,
       "comment": 0,
       "added": "2026-12-01T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224497805630"
      },
      {
       "log": "224497802604",
       "blog_id": "qxcoik9423",
       "title": "“굶는 게 답” 김명민다이어트 기사 보고 작년 2주 굶기가 떠올랐어",
-      "read": 26,
+      "read": 27,
       "like": 0,
       "comment": 0,
       "added": "2026-12-01T09:10",
-      "delta": null,
+      "delta": 1,
       "url": "https://blog.naver.com/qxcoik9423/224497802604"
      },
      {
       "log": "224497778152",
       "blog_id": "qxcoik9423",
       "title": "홍진경다이어트 먼저 먹기, 저녁 차리며 집어먹던 버릇이 줄었어",
-      "read": 8,
+      "read": 9,
       "like": 0,
       "comment": 0,
       "added": "2026-11-30T21:10",
-      "delta": null,
+      "delta": 1,
       "url": "https://blog.naver.com/qxcoik9423/224497778152"
      },
      {
@@ -7491,7 +7491,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-30T18:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224497775703"
      },
      {
@@ -7502,18 +7502,18 @@
       "like": 1,
       "comment": 1,
       "added": "2026-11-30T16:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224497773366"
      },
      {
       "log": "224497771041",
       "blog_id": "qxcoik9423",
       "title": "김지영다이어트 수프 보고 둘째 낳고 굶기만 했던 그해가 생각났어",
-      "read": 9,
+      "read": 10,
       "like": 0,
       "comment": 0,
       "added": "2026-11-30T12:10",
-      "delta": null,
+      "delta": 1,
       "url": "https://blog.naver.com/qxcoik9423/224497771041"
      },
      {
@@ -7524,7 +7524,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-24T18:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483525886"
      },
      {
@@ -7535,7 +7535,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-24T16:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483515006"
      },
      {
@@ -7546,7 +7546,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-24T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483510208"
      },
      {
@@ -7557,7 +7557,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-24T09:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483506315"
      },
      {
@@ -7568,18 +7568,18 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-23T18:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483403166"
      },
      {
       "log": "224483400162",
       "blog_id": "qxcoik9423",
       "title": "쿠팡올리브오일 후기 순으로 샀다가 라벨 보는 법을 배웠어",
-      "read": 50,
+      "read": 51,
       "like": 0,
       "comment": 0,
       "added": "2026-11-23T16:10",
-      "delta": null,
+      "delta": 1,
       "url": "https://blog.naver.com/qxcoik9423/224483400162"
      },
      {
@@ -7590,7 +7590,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-23T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483393083"
      },
      {
@@ -7601,7 +7601,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-23T09:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483389722"
      },
      {
@@ -7612,7 +7612,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-22T18:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483302153"
      },
      {
@@ -7623,7 +7623,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-22T16:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483297701"
      },
      {
@@ -7634,7 +7634,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-22T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483293793"
      },
      {
@@ -7645,18 +7645,18 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-22T09:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483291203"
      },
      {
       "log": "224483180811",
       "blog_id": "qxcoik9423",
       "title": "올리브유레몬즙효능, 결론은 빈속 원샷 말고 저녁 샐러드 접시였어",
-      "read": 19,
+      "read": 20,
       "like": 1,
       "comment": 1,
       "added": "2026-11-21T18:10",
-      "delta": null,
+      "delta": 1,
       "url": "https://blog.naver.com/qxcoik9423/224483180811"
      },
      {
@@ -7667,7 +7667,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-21T16:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483177334"
      },
      {
@@ -7678,7 +7678,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-21T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483171056"
      },
      {
@@ -7689,7 +7689,7 @@
       "like": 1,
       "comment": 0,
       "added": "2026-11-21T09:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483167202"
      },
      {
@@ -7700,18 +7700,18 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-20T18:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483116883"
      },
      {
       "log": "224483112422",
       "blog_id": "qxcoik9423",
       "title": "코스트코올리브오일추천 보다가 멈칫, 큰 병 석 달 안에 다 쓸 수 있어?",
-      "read": 24,
+      "read": 25,
       "like": 1,
       "comment": 0,
       "added": "2026-11-20T16:10",
-      "delta": null,
+      "delta": 1,
       "url": "https://blog.naver.com/qxcoik9423/224483112422"
      },
      {
@@ -7722,7 +7722,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-20T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483108327"
      },
      {
@@ -7733,7 +7733,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-20T09:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224483104046"
      },
      {
@@ -7744,7 +7744,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-19T18:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224482059051"
      },
      {
@@ -7755,7 +7755,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-19T16:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224482048365"
      },
      {
@@ -7766,7 +7766,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-19T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224482040719"
      },
      {
@@ -7777,7 +7777,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-19T09:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224482032710"
      },
      {
@@ -7788,7 +7788,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-18T18:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224479864300"
      },
      {
@@ -7799,7 +7799,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-18T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224479898568"
      },
      {
@@ -7810,7 +7810,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-18T09:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224479897413"
      },
      {
@@ -7821,18 +7821,18 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-17T18:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224479846250"
      },
      {
       "log": "224479884848",
       "blog_id": "qxcoik9423",
       "title": "올리브유고르는법, 색깔 말고 내가 보는 4가지",
-      "read": 19,
+      "read": 20,
       "like": 0,
       "comment": 0,
       "added": "2026-11-17T16:10",
-      "delta": null,
+      "delta": 1,
       "url": "https://blog.naver.com/qxcoik9423/224479884848"
      },
      {
@@ -7843,18 +7843,18 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-17T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224479883658"
      },
      {
       "log": "224479880969",
       "blog_id": "qxcoik9423",
       "title": "11kg 뺀 신봉선 다이어트, 요즘 밥상에 올린다는 '이것'",
-      "read": 53,
+      "read": 55,
       "like": 0,
       "comment": 0,
       "added": "2026-11-17T09:10",
-      "delta": null,
+      "delta": 2,
       "url": "https://blog.naver.com/qxcoik9423/224479880969"
      },
      {
@@ -7865,18 +7865,18 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-16T18:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224478698571"
      },
      {
       "log": "224478681250",
       "blog_id": "qxcoik9423",
       "title": "올리브유효능 챙기려면 김치전은 다른 기름으로 부쳐야 했어",
-      "read": 22,
+      "read": 23,
       "like": 0,
       "comment": 0,
       "added": "2026-11-16T16:10",
-      "delta": null,
+      "delta": 1,
       "url": "https://blog.naver.com/qxcoik9423/224478681250"
      },
      {
@@ -7887,7 +7887,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-16T14:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224478678927"
      },
      {
@@ -7898,7 +7898,7 @@
       "like": 4,
       "comment": 1,
       "added": "2026-11-16T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224478706825"
      },
      {
@@ -7909,18 +7909,18 @@
       "like": 1,
       "comment": 0,
       "added": "2026-11-13T20:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224475786973"
      },
      {
       "log": "224475783967",
       "blog_id": "qxcoik9423",
       "title": "올리브오일추천, 9천 원이랑 4만 원이 둘 다 엑스트라버진이면 뭘 사?",
-      "read": 75,
+      "read": 76,
       "like": 0,
       "comment": 0,
       "added": "2026-11-13T18:10",
-      "delta": null,
+      "delta": 1,
       "url": "https://blog.naver.com/qxcoik9423/224475783967"
      },
      {
@@ -7931,7 +7931,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-13T17:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224475799568"
      },
      {
@@ -7942,7 +7942,7 @@
       "like": 0,
       "comment": 1,
       "added": "2026-11-12T16:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224473309382"
      },
      {
@@ -7953,7 +7953,7 @@
       "like": 1,
       "comment": 0,
       "added": "2026-11-12T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224473305277"
      },
      {
@@ -7964,7 +7964,7 @@
       "like": 1,
       "comment": 0,
       "added": "2026-11-12T09:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224473302835"
      },
      {
@@ -7975,7 +7975,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-11T20:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224472991036"
      },
      {
@@ -7986,7 +7986,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-11T18:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224472988301"
      },
      {
@@ -7997,7 +7997,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-11T16:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224472982194"
      },
      {
@@ -8008,7 +8008,7 @@
       "like": 1,
       "comment": 0,
       "added": "2026-11-10T16:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224470327866"
      },
      {
@@ -8019,7 +8019,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-10T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224470324400"
      },
      {
@@ -8030,7 +8030,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-10T09:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224470320518"
      },
      {
@@ -8041,7 +8041,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-09T16:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224470064937"
      },
      {
@@ -8052,7 +8052,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-09T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224470080671"
      },
      {
@@ -8063,7 +8063,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-08T09:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224467244253"
      },
      {
@@ -8074,7 +8074,7 @@
       "like": 1,
       "comment": 1,
       "added": "2026-11-07T16:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224467039058"
      },
      {
@@ -8085,7 +8085,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-07T09:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224467044693"
      },
      {
@@ -8096,7 +8096,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-06T18:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224467005849"
      },
      {
@@ -8107,7 +8107,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-06T13:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224467000090"
      },
      {
@@ -8118,7 +8118,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-06T09:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224465789865"
      },
      {
@@ -8129,7 +8129,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-05T16:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224465591998"
      },
      {
@@ -8140,7 +8140,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-05T12:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224465589678"
      },
      {
@@ -8151,7 +8151,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-05T10:10",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224465595009"
      },
      {
@@ -8162,7 +8162,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-04T20:00",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224463845638"
      },
      {
@@ -8173,7 +8173,7 @@
       "like": 1,
       "comment": 0,
       "added": "2026-11-04T16:30",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224464762376"
      },
      {
@@ -8184,7 +8184,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-04T15:17",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224464759662"
      },
      {
@@ -8195,7 +8195,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-04T12:20",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224463836066"
      },
      {
@@ -8206,7 +8206,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-11-04T08:40",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224463835284"
      },
      {
@@ -8217,7 +8217,7 @@
       "like": 1,
       "comment": 0,
       "added": "2026-02-03T18:44",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224170417093"
      },
      {
@@ -8228,7 +8228,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-01-14T20:30",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224145294097"
      },
      {
@@ -8239,7 +8239,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-01-14T15:30",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224145281070"
      },
      {
@@ -8250,7 +8250,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-01-14T09:40",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224145287328"
      },
      {
@@ -8261,7 +8261,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-01-03T15:20",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224131896343"
      },
      {
@@ -8272,7 +8272,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-01-03T12:20",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224131889735"
      },
      {
@@ -8283,7 +8283,7 @@
       "like": 0,
       "comment": 0,
       "added": "2026-01-03T09:00",
-      "delta": null,
+      "delta": 0,
       "url": "https://blog.naver.com/qxcoik9423/224131903700"
      }
     ]
@@ -13143,6 +13143,218 @@
     "224131903700": 9,
     "224507171127": 1,
     "224507166751": 0
+   },
+   "2026-12-08": {
+    "224507171127": 7,
+    "224507166751": 0,
+    "224502473499": 1,
+    "224502468729": 3,
+    "224502465060": 11,
+    "224502461688": 0,
+    "224502458463": 1,
+    "224502455063": 2,
+    "224502450955": 11,
+    "224502445140": 7,
+    "224502439801": 12,
+    "224502435117": 2,
+    "224502431334": 6,
+    "224502426861": 2,
+    "224502422700": 1,
+    "224502418485": 5,
+    "224498841547": 13,
+    "224498838203": 10,
+    "224498673746": 2,
+    "224498669995": 2,
+    "224498666680": 1,
+    "224498663850": 4,
+    "224498642560": 15,
+    "224498639856": 16,
+    "224498637207": 20,
+    "224498634023": 5,
+    "224498315676": 108,
+    "224498312160": 0,
+    "224498126791": 1,
+    "224498124186": 4,
+    "224491962978": 2,
+    "224491960157": 9,
+    "224491956990": 9,
+    "224491954345": 9,
+    "224491912968": 3,
+    "224491909344": 2,
+    "224491906185": 15,
+    "224491902999": 5,
+    "224491842002": 4,
+    "224491838729": 2,
+    "224491291640": 4,
+    "224491284532": 9,
+    "224483534778": 6,
+    "224483531898": 23,
+    "224483528662": 10,
+    "224483556108": 10,
+    "224483456794": 0,
+    "224483453605": 6,
+    "224483450007": 8,
+    "224483445619": 2,
+    "224483338765": 21,
+    "224483336158": 23,
+    "224483333870": 14,
+    "224483330879": 2,
+    "224483241186": 2,
+    "224483237650": 18,
+    "224483248904": 13,
+    "224483229106": 3,
+    "224483132317": 4,
+    "224483128812": 7,
+    "224483125518": 2,
+    "224483160484": 42,
+    "224482025396": 12,
+    "224482014524": 23,
+    "224481634830": 2,
+    "224481659589": 15,
+    "224479860835": 0,
+    "224479895490": 2,
+    "224479894069": 6,
+    "224479892631": 20,
+    "224480132133": 10,
+    "224479878611": 5,
+    "224479877012": 5,
+    "224479906388": 11,
+    "224478693226": 7,
+    "224478674544": 8,
+    "224478671777": 0,
+    "224478669856": 22,
+    "224475862569": 3,
+    "224475858901": 7,
+    "224475854894": 9,
+    "224473299592": 8,
+    "224473296836": 21,
+    "224473293484": 1,
+    "224472979084": 7,
+    "224472975793": 1,
+    "224472995222": 4,
+    "224470317017": 3,
+    "224470312896": 7,
+    "224470308026": 4,
+    "224470058094": 32,
+    "224470053274": 1,
+    "224467250022": 19,
+    "224467033120": 29,
+    "224467022061": 3,
+    "224467012383": 65,
+    "224466986315": 3,
+    "224465786496": 1,
+    "224465593010": 0,
+    "224465590326": 19,
+    "224465598002": 19,
+    "224464340859": 6,
+    "224464451749": 7,
+    "224463922448": 25,
+    "224170403446": 15,
+    "224145301415": 1,
+    "224145308157": 3,
+    "224145314275": 0,
+    "224131917603": 0,
+    "224131923868": 0,
+    "224131910728": 1,
+    "224119076801": 1,
+    "224119069266": 0,
+    "224119062301": 7,
+    "224115838451": 0,
+    "224115828056": 3,
+    "224115833700": 1,
+    "224114588584": 1,
+    "224114593769": 145,
+    "224114599643": 12,
+    "224501719477": 18,
+    "224501716118": 14,
+    "224501712895": 10,
+    "224501709314": 6,
+    "224498876357": 2,
+    "224498873007": 2,
+    "224498869530": 72,
+    "224498865290": 8,
+    "224498650717": 27,
+    "224498647985": 5,
+    "224498645621": 1,
+    "224498327345": 78,
+    "224497813554": 12,
+    "224497809631": 6,
+    "224497805630": 0,
+    "224497802604": 27,
+    "224497778152": 9,
+    "224497775703": 8,
+    "224497773366": 6,
+    "224497771041": 10,
+    "224483525886": 3,
+    "224483515006": 31,
+    "224483510208": 6,
+    "224483506315": 3,
+    "224483403166": 5,
+    "224483400162": 51,
+    "224483393083": 41,
+    "224483389722": 2,
+    "224483302153": 40,
+    "224483297701": 5,
+    "224483293793": 13,
+    "224483291203": 32,
+    "224483180811": 20,
+    "224483177334": 1,
+    "224483171056": 15,
+    "224483167202": 23,
+    "224483116883": 4,
+    "224483112422": 25,
+    "224483108327": 14,
+    "224483104046": 6,
+    "224482059051": 46,
+    "224482048365": 150,
+    "224482040719": 8,
+    "224482032710": 3,
+    "224479864300": 47,
+    "224479898568": 14,
+    "224479897413": 9,
+    "224479846250": 16,
+    "224479884848": 20,
+    "224479883658": 25,
+    "224479880969": 55,
+    "224478698571": 2,
+    "224478681250": 23,
+    "224478678927": 2,
+    "224478706825": 203,
+    "224475786973": 3,
+    "224475783967": 76,
+    "224475799568": 8,
+    "224473309382": 23,
+    "224473305277": 19,
+    "224473302835": 12,
+    "224472991036": 29,
+    "224472988301": 16,
+    "224472982194": 1,
+    "224470327866": 14,
+    "224470324400": 9,
+    "224470320518": 0,
+    "224470064937": 71,
+    "224470080671": 2,
+    "224467244253": 7,
+    "224467039058": 19,
+    "224467044693": 10,
+    "224467005849": 11,
+    "224467000090": 7,
+    "224465789865": 1,
+    "224465591998": 36,
+    "224465589678": 18,
+    "224465595009": 30,
+    "224463845638": 76,
+    "224464762376": 38,
+    "224464759662": 48,
+    "224463836066": 4,
+    "224463835284": 3,
+    "224170417093": 31,
+    "224145294097": 26,
+    "224145281070": 1,
+    "224145287328": 1,
+    "224131896343": 2,
+    "224131889735": 7,
+    "224131903700": 9
    }
   },
   "snap_at": {
@@ -13170,11 +13382,12 @@
    "2026-12-04": "2026-12-04T21:36",
    "2026-12-05": "2026-12-05T23:40",
    "2026-12-06": "2026-12-06T21:10",
-   "2026-12-07": "2026-12-07T20:12"
+   "2026-12-07": "2026-12-07T20:12",
+   "2026-12-08": "2026-12-08T00:12"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-08T00:07",
-  "date": "2026-12-07"
+  "updated_at": "2026-12-08T04:02",
+  "date": "2026-12-08"
  }
 }
