@@ -1,14 +1,14 @@
 {
   "month": "2026-11",
-  "generated_at": "2026-12-07T15:05:59",
-  "gross_revenue": 2490000,
-  "net_profit": 1590000,
-  "order_count": 17,
-  "unit_count": 20,
-  "operating_profit": 1480000,
-  "operating_profit_rate": 0.5944,
-  "labor_cost": 110000,
-  "labor_qty": 11,
+  "generated_at": "2026-12-08T12:47:54",
+  "gross_revenue": 2100000,
+  "net_profit": 1320000,
+  "order_count": 14,
+  "unit_count": 17,
+  "operating_profit": 1240000,
+  "operating_profit_rate": 0.5905,
+  "labor_cost": 80000,
+  "labor_qty": 8,
   "labor_basis": "store_A",
   "total_sent": 4234,
   "replied": 408,
@@ -77,8 +77,8 @@
       "sponsor_cost_this_month": 0
     },
     "기타/일반": {
-      "order_count": 9,
-      "qty": 9,
+      "order_count": 6,
+      "qty": 6,
       "cumulative_qty": null,
       "unit_price": null,
       "amount": 0,
@@ -108,13 +108,13 @@
       }
     },
     "흑염소": {
-      "qty": 20,
-      "order_count": 17,
-      "gross_revenue": 2490000,
+      "qty": 17,
+      "order_count": 14,
+      "gross_revenue": 2100000,
       "net_profit": 0,
       "repeat": {
-        "buyers": 8,
-        "orders": 9
+        "buyers": 7,
+        "orders": 7
       }
     },
     "올리브오일캡슐": {
@@ -135,9 +135,9 @@
       "gross_revenue": 1080000
     },
     "A": {
-      "qty": 11,
-      "order_count": 10,
-      "gross_revenue": 1410000
+      "qty": 8,
+      "order_count": 7,
+      "gross_revenue": 1020000
     }
   },
   "cosmetics_breakdown": {
