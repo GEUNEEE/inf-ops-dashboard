@@ -1,15 +1,15 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-07T15:06:41",
-  "gross_revenue": 0,
-  "net_profit": 0,
-  "order_count": 0,
-  "unit_count": 0,
-  "operating_profit": 0,
-  "operating_profit_rate": 0,
+  "generated_at": "2026-12-08T09:29:52",
+  "gross_revenue": 120000,
+  "net_profit": 60000,
+  "order_count": 1,
+  "unit_count": 1,
+  "operating_profit": 60000,
+  "operating_profit_rate": 0.5,
   "labor_cost": 0,
   "labor_qty": 0,
-  "labor_basis": "all",
+  "labor_basis": "store_A",
   "total_sent": 4234,
   "replied": 408,
   "meeting_total": 143,
@@ -31,6 +31,15 @@
     "기타": 39
   },
   "influencers": {
+    "더데프트": {
+      "order_count": 1,
+      "qty": 1,
+      "cumulative_qty": 7,
+      "unit_price": 20000,
+      "amount": 20000,
+      "is_general": false,
+      "sponsor_cost_this_month": 0
+    },
     "기타/일반": {
       "order_count": 0,
       "qty": 0,
@@ -43,10 +52,10 @@
   },
   "by_product": {
     "화장품": {
-      "qty": 42,
-      "order_count": 36,
-      "gross_revenue": 1709500,
-      "net_profit": 1354156,
+      "qty": 45,
+      "order_count": 39,
+      "gross_revenue": 1837000,
+      "net_profit": 1459156,
       "repeat": {
         "buyers": 4,
         "orders": 4
@@ -57,13 +66,30 @@
       "order_count": 12,
       "gross_revenue": 786900,
       "net_profit": 521415
+    },
+    "흑염소": {
+      "qty": 1,
+      "order_count": 1,
+      "gross_revenue": 120000,
+      "net_profit": 0,
+      "repeat": {
+        "buyers": 1,
+        "orders": 1
+      }
+    }
+  },
+  "by_store": {
+    "B": {
+      "qty": 1,
+      "order_count": 1,
+      "gross_revenue": 120000
     }
   },
   "cosmetics_breakdown": {
     "by_option": {
       "단품": {
-        "orders": 36,
-        "units": 42
+        "orders": 39,
+        "units": 45
       }
     },
     "by_channel": {
@@ -78,9 +104,9 @@
         "gross": 1014000
       },
       "자사몰": {
-        "orders": 7,
-        "units": 7,
-        "gross": 297500
+        "orders": 10,
+        "units": 10,
+        "gross": 425000
       },
       "지마켓": {
         "orders": 1,
