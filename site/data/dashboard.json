@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:59:53",
+  "generated_at": "2026-12-09T18:47:07",
   "current_month": "2026-12",
   "products": [
     {
@@ -2717,7 +2717,7 @@
         "base_stock": 3021,
         "deductions": {
           "orders": 1633,
-          "other": 192,
+          "other": 134,
           "reserved": 0
         },
         "other_out": [
@@ -2733,7 +2733,7 @@
           },
           {
             "date": "2026-11-17",
-            "qty": 181,
+            "qty": 123,
             "memo": "10"
           },
           {
@@ -2743,7 +2743,7 @@
           }
         ],
         "reserved": [],
-        "stock": 1196,
+        "stock": 1254,
         "sold": {
           "count": 1309,
           "units": 1633
@@ -2761,8 +2761,8 @@
         ],
         "estimate": {
           "normal": 18.0,
-          "fast": 26.6,
-          "slow": 12.7,
+          "fast": 25.6,
+          "slow": 12.8,
           "baseline": 8.1,
           "spike": 9.9,
           "days_of_data": 164,
@@ -2770,13 +2770,13 @@
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2027-02-13",
-          "fast": "2027-01-22",
-          "slow": "2027-03-12"
+          "normal": "2027-02-16",
+          "fast": "2027-01-26",
+          "slow": "2027-03-16"
         },
         "gap": null,
-        "post_incoming_stockout": "2027-11-17",
-        "reorder_by": "2027-10-06",
+        "post_incoming_stockout": "2027-11-21",
+        "reorder_by": "2027-10-10",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2796,18 +2796,18 @@
             "incoming": 0,
             "sales": 1559,
             "trial": 0,
-            "other": 192,
-            "closing": 1245,
+            "other": 134,
+            "closing": 1303,
             "current": false
           },
           {
             "month": "2026-12",
-            "opening": 1245,
+            "opening": 1303,
             "incoming": 0,
             "sales": 49,
             "trial": 0,
             "other": 0,
-            "closing": 1196,
+            "closing": 1254,
             "current": true,
             "preorder_units": 0
           }
