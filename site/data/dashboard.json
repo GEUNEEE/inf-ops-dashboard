@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:36:00",
+  "generated_at": "2026-12-09T16:23:27",
   "current_month": "2026-12",
   "products": [
     {
@@ -2315,8 +2315,8 @@
   "cosmetics_breakdown": {
     "by_option": {
       "단품": {
-        "orders": 1508,
-        "units": 1672
+        "orders": 1510,
+        "units": 1674
       },
       "1+1": {
         "orders": 183,
@@ -2348,9 +2348,9 @@
         "gross": 9629000
       },
       "지마켓": {
-        "orders": 4,
-        "units": 4,
-        "gross": 184000
+        "orders": 6,
+        "units": 6,
+        "gross": 276000
       },
       "옥션": {
         "orders": 1,
@@ -2560,8 +2560,8 @@
     "2026-11": {
       "by_option": {
         "단품": {
-          "orders": 1226,
-          "units": 1383
+          "orders": 1228,
+          "units": 1385
         },
         "1+1": {
           "orders": 119,
@@ -2588,9 +2588,9 @@
           "gross": 6961000
         },
         "지마켓": {
-          "orders": 3,
-          "units": 3,
-          "gross": 138000
+          "orders": 5,
+          "units": 5,
+          "gross": 230000
         },
         "쿠팡": {
           "orders": 42,
@@ -2716,16 +2716,16 @@
         "base_date": "2026-10-31",
         "base_stock": 3021,
         "deductions": {
-          "orders": 1624,
+          "orders": 1626,
           "other": 0,
           "reserved": 0
         },
         "other_out": [],
         "reserved": [],
-        "stock": 1397,
+        "stock": 1395,
         "sold": {
-          "count": 1305,
-          "units": 1624
+          "count": 1307,
+          "units": 1626
         },
         "preorders": {
           "count": 0,
@@ -2739,23 +2739,23 @@
           }
         ],
         "estimate": {
-          "normal": 17.9,
-          "fast": 25.4,
+          "normal": 18.0,
+          "fast": 25.0,
           "slow": 12.9,
           "baseline": 8.1,
           "spike": 9.9,
           "days_of_data": 164,
-          "backtest_mae_week": 274
+          "backtest_mae_week": 275
         },
         "estimate_reason": null,
         "stockout": {
           "normal": "2027-02-24",
-          "fast": "2027-02-01",
+          "fast": "2027-02-02",
           "slow": "2027-03-26"
         },
         "gap": null,
-        "post_incoming_stockout": "2027-12-01",
-        "reorder_by": "2027-10-20",
+        "post_incoming_stockout": "2027-11-28",
+        "reorder_by": "2027-10-17",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2773,20 +2773,20 @@
             "month": "2026-11",
             "opening": 3003,
             "incoming": 0,
-            "sales": 1557,
+            "sales": 1559,
             "trial": 0,
             "other": 0,
-            "closing": 1446,
+            "closing": 1444,
             "current": false
           },
           {
             "month": "2026-12",
-            "opening": 1446,
+            "opening": 1444,
             "incoming": 0,
             "sales": 49,
             "trial": 0,
             "other": 0,
-            "closing": 1397,
+            "closing": 1395,
             "current": true,
             "preorder_units": 0
           }
