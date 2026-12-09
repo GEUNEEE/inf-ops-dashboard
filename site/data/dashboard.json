@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:27:55",
+  "generated_at": "2026-12-09T23:07:25",
   "current_month": "2026-12",
   "products": [
     {
@@ -2717,7 +2717,7 @@
         "base_stock": 3021,
         "deductions": {
           "orders": 1625,
-          "other": 191,
+          "other": 188,
           "reserved": 0
         },
         "other_out": [
@@ -2745,10 +2745,15 @@
             "date": "2026-11-18",
             "qty": 3,
             "memo": "이한솔 11"
+          },
+          {
+            "date": "2026-11-23",
+            "qty": -3,
+            "memo": "반품 재입고(태림 오발송건 파일에 \"입고\" 기록, 2026-12-09 대표님 확정): 김주현 1(자사몰 20261115-0000044-01)·유진 1(2026111572927081)·박수빈 1(2026111979458051) → 주문 차감 3개 되돌림"
           }
         ],
         "reserved": [],
-        "stock": 1205,
+        "stock": 1208,
         "sold": {
           "count": 1303,
           "units": 1625
@@ -2766,8 +2771,8 @@
         ],
         "estimate": {
           "normal": 17.9,
-          "fast": 25.6,
-          "slow": 12.6,
+          "fast": 26.3,
+          "slow": 12.9,
           "baseline": 8.1,
           "spike": 9.8,
           "days_of_data": 164,
@@ -2775,9 +2780,9 @@
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2027-02-13",
-          "fast": "2027-01-24",
-          "slow": "2027-03-14"
+          "normal": "2027-02-14",
+          "fast": "2027-01-23",
+          "slow": "2027-03-12"
         },
         "gap": null,
         "post_incoming_stockout": "2027-11-20",
@@ -2801,18 +2806,18 @@
             "incoming": 0,
             "sales": 1551,
             "trial": 0,
-            "other": 191,
-            "closing": 1254,
+            "other": 188,
+            "closing": 1257,
             "current": false
           },
           {
             "month": "2026-12",
-            "opening": 1254,
+            "opening": 1257,
             "incoming": 0,
             "sales": 49,
             "trial": 0,
             "other": 0,
-            "closing": 1205,
+            "closing": 1208,
             "current": true,
             "preorder_units": 0
           }
