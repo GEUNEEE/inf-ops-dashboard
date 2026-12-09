@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:07:04",
+  "generated_at": "2026-12-09T21:14:37",
   "current_month": "2026-12",
   "products": [
     {
@@ -2717,7 +2717,7 @@
         "base_stock": 3021,
         "deductions": {
           "orders": 1633,
-          "other": 203,
+          "other": 188,
           "reserved": 0
         },
         "other_out": [
@@ -2733,17 +2733,17 @@
           },
           {
             "date": "2026-11-17",
-            "qty": 192,
-            "memo": "10"
+            "qty": 181,
+            "memo": "예약주문 10"
           },
           {
             "date": "2026-11-20",
-            "qty": 9,
-            "memo": "태림 송장엔 박스 있으나 시스템 주문 없음(취소·반품·재발송: 하지애·홍하랑·윤보원·신지혜·김정희·강정옥·권정애·강진숙·박경순)"
+            "qty": 5,
+            "memo": "시스템 차감에 없는데 태림에서 실제 나간 박스(취소인데 출고 3: 김정미·하지애·홍하랑"
           }
         ],
         "reserved": [],
-        "stock": 1185,
+        "stock": 1200,
         "sold": {
           "count": 1309,
           "units": 1633
@@ -2761,8 +2761,8 @@
         ],
         "estimate": {
           "normal": 18.0,
-          "fast": 26.3,
-          "slow": 12.9,
+          "fast": 25.6,
+          "slow": 12.6,
           "baseline": 8.1,
           "spike": 9.9,
           "days_of_data": 164,
@@ -2770,13 +2770,13 @@
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2027-02-12",
-          "fast": "2027-01-22",
-          "slow": "2027-03-10"
+          "normal": "2027-02-13",
+          "fast": "2027-01-24",
+          "slow": "2027-03-13"
         },
         "gap": null,
-        "post_incoming_stockout": "2027-11-17",
-        "reorder_by": "2027-10-06",
+        "post_incoming_stockout": "2027-11-18",
+        "reorder_by": "2027-10-07",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2796,18 +2796,18 @@
             "incoming": 0,
             "sales": 1559,
             "trial": 0,
-            "other": 203,
-            "closing": 1234,
+            "other": 188,
+            "closing": 1249,
             "current": false
           },
           {
             "month": "2026-12",
-            "opening": 1234,
+            "opening": 1249,
             "incoming": 0,
             "sales": 49,
             "trial": 0,
             "other": 0,
-            "closing": 1185,
+            "closing": 1200,
             "current": true,
             "preorder_units": 0
           }
