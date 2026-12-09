@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:40:51",
+  "generated_at": "2026-12-09T19:41:29",
   "current_month": "2026-12",
   "products": [
     {
@@ -2820,15 +2820,10 @@
         "base_stock": 904,
         "deductions": {
           "orders": 24,
-          "other": 16,
+          "other": 10,
           "reserved": 0
         },
         "other_out": [
-          {
-            "date": "2026-11-17",
-            "qty": 6,
-            "memo": "임상 발송 6개(대표님 확인 12-09, 약국 시딩 2개는 없음 — 발송일 미확인)"
-          },
           {
             "date": "2026-11-17",
             "qty": 10,
@@ -2836,7 +2831,7 @@
           }
         ],
         "reserved": [],
-        "stock": 864,
+        "stock": 870,
         "sold": {
           "count": 17,
           "units": 24
@@ -2858,13 +2853,13 @@
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2028-10-03",
-          "fast": "2028-10-03",
-          "slow": "2050-08-04"
+          "normal": "2028-10-07",
+          "fast": "2028-10-07",
+          "slow": "2050-10-03"
         },
         "gap": null,
-        "post_incoming_stockout": "2028-10-03",
-        "reorder_by": "2028-08-22",
+        "post_incoming_stockout": "2028-10-07",
+        "reorder_by": "2028-08-26",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2874,18 +2869,18 @@
             "incoming": 0,
             "sales": 8,
             "trial": 0,
-            "other": 16,
-            "closing": 880,
+            "other": 10,
+            "closing": 886,
             "current": false
           },
           {
             "month": "2026-12",
-            "opening": 880,
+            "opening": 886,
             "incoming": 0,
             "sales": 16,
             "trial": 0,
             "other": 0,
-            "closing": 864,
+            "closing": 870,
             "current": true,
             "preorder_units": 0
           }
