@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:23:27",
+  "generated_at": "2026-12-09T16:24:28",
   "current_month": "2026-12",
   "products": [
     {
@@ -2717,12 +2717,23 @@
         "base_stock": 3021,
         "deductions": {
           "orders": 1626,
-          "other": 0,
+          "other": 2,
           "reserved": 0
         },
-        "other_out": [],
+        "other_out": [
+          {
+            "date": "2026-11-25",
+            "qty": 1,
+            "memo": "협동패키지 수동 발주"
+          },
+          {
+            "date": "2026-11-26",
+            "qty": 1,
+            "memo": "김진환 수동 발주"
+          }
+        ],
         "reserved": [],
-        "stock": 1395,
+        "stock": 1393,
         "sold": {
           "count": 1307,
           "units": 1626
@@ -2740,7 +2751,7 @@
         ],
         "estimate": {
           "normal": 18.0,
-          "fast": 25.0,
+          "fast": 24.9,
           "slow": 12.9,
           "baseline": 8.1,
           "spike": 9.9,
@@ -2775,18 +2786,18 @@
             "incoming": 0,
             "sales": 1559,
             "trial": 0,
-            "other": 0,
-            "closing": 1444,
+            "other": 2,
+            "closing": 1442,
             "current": false
           },
           {
             "month": "2026-12",
-            "opening": 1444,
+            "opening": 1442,
             "incoming": 0,
             "sales": 49,
             "trial": 0,
             "other": 0,
-            "closing": 1395,
+            "closing": 1393,
             "current": true,
             "preorder_units": 0
           }
