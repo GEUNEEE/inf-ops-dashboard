@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:14:37",
+  "generated_at": "2026-12-09T21:26:11",
   "current_month": "2026-12",
   "products": [
     {
@@ -2717,7 +2717,7 @@
         "base_stock": 3021,
         "deductions": {
           "orders": 1633,
-          "other": 188,
+          "other": 191,
           "reserved": 0
         },
         "other_out": [
@@ -2740,10 +2740,15 @@
             "date": "2026-11-20",
             "qty": 5,
             "memo": "시스템 차감에 없는데 태림에서 실제 나간 박스(취소인데 출고 3: 김정미·하지애·홍하랑"
+          },
+          {
+            "date": "2026-11-18",
+            "qty": 3,
+            "memo": "이한솔 11"
           }
         ],
         "reserved": [],
-        "stock": 1200,
+        "stock": 1197,
         "sold": {
           "count": 1309,
           "units": 1633
@@ -2761,8 +2766,8 @@
         ],
         "estimate": {
           "normal": 18.0,
-          "fast": 25.6,
-          "slow": 12.6,
+          "fast": 26.0,
+          "slow": 12.7,
           "baseline": 8.1,
           "spike": 9.9,
           "days_of_data": 164,
@@ -2771,12 +2776,12 @@
         "estimate_reason": null,
         "stockout": {
           "normal": "2027-02-13",
-          "fast": "2027-01-24",
-          "slow": "2027-03-13"
+          "fast": "2027-01-23",
+          "slow": "2027-03-12"
         },
         "gap": null,
-        "post_incoming_stockout": "2027-11-18",
-        "reorder_by": "2027-10-07",
+        "post_incoming_stockout": "2027-11-17",
+        "reorder_by": "2027-10-06",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2796,18 +2801,18 @@
             "incoming": 0,
             "sales": 1559,
             "trial": 0,
-            "other": 188,
-            "closing": 1249,
+            "other": 191,
+            "closing": 1246,
             "current": false
           },
           {
             "month": "2026-12",
-            "opening": 1249,
+            "opening": 1246,
             "incoming": 0,
             "sales": 49,
             "trial": 0,
             "other": 0,
-            "closing": 1200,
+            "closing": 1197,
             "current": true,
             "preorder_units": 0
           }
