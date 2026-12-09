@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:19:13",
+  "generated_at": "2026-12-09T23:23:33",
   "current_month": "2026-12",
   "products": [
     {
@@ -2717,7 +2717,7 @@
         "base_stock": 3021,
         "deductions": {
           "orders": 1625,
-          "other": 177,
+          "other": 180,
           "reserved": 0
         },
         "other_out": [
@@ -2742,6 +2742,11 @@
             "memo": "시스템 차감에 없는데 태림에서 실제 나간 박스(취소인데 출고 2: 김정미(훼손)·홍하랑"
           },
           {
+            "date": "2026-11-17",
+            "qty": 3,
+            "memo": "배송 중 분실로 한 번 더 나간 수량(2026-12-09 대표님 확정): 전수진 1(2026110410337431)·장지현 2(2026102937272501). 청구서엔 11"
+          },
+          {
             "date": "2026-11-18",
             "qty": 3,
             "memo": "이한솔 11"
@@ -2763,7 +2768,7 @@
           }
         ],
         "reserved": [],
-        "stock": 1219,
+        "stock": 1216,
         "sold": {
           "count": 1303,
           "units": 1625
@@ -2781,7 +2786,7 @@
         ],
         "estimate": {
           "normal": 17.9,
-          "fast": 25.4,
+          "fast": 26.4,
           "slow": 12.7,
           "baseline": 8.1,
           "spike": 9.8,
@@ -2791,12 +2796,12 @@
         "estimate_reason": null,
         "stockout": {
           "normal": "2027-02-14",
-          "fast": "2027-01-25",
+          "fast": "2027-01-23",
           "slow": "2027-03-14"
         },
         "gap": null,
-        "post_incoming_stockout": "2027-11-21",
-        "reorder_by": "2027-10-10",
+        "post_incoming_stockout": "2027-11-20",
+        "reorder_by": "2027-10-09",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2816,18 +2821,18 @@
             "incoming": 0,
             "sales": 1551,
             "trial": 0,
-            "other": 177,
-            "closing": 1268,
+            "other": 180,
+            "closing": 1265,
             "current": false
           },
           {
             "month": "2026-12",
-            "opening": 1268,
+            "opening": 1265,
             "incoming": 0,
             "sales": 49,
             "trial": 0,
             "other": 0,
-            "closing": 1219,
+            "closing": 1216,
             "current": true,
             "preorder_units": 0
           }
