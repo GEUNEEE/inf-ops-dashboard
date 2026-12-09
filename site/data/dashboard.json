@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:11:43",
+  "generated_at": "2026-12-09T23:19:13",
   "current_month": "2026-12",
   "products": [
     {
@@ -2717,7 +2717,7 @@
         "base_stock": 3021,
         "deductions": {
           "orders": 1625,
-          "other": 178,
+          "other": 177,
           "reserved": 0
         },
         "other_out": [
@@ -2738,8 +2738,8 @@
           },
           {
             "date": "2026-11-20",
-            "qty": 5,
-            "memo": "시스템 차감에 없는데 태림에서 실제 나간 박스(취소인데 출고 3: 김정미·하지애·홍하랑"
+            "qty": 4,
+            "memo": "시스템 차감에 없는데 태림에서 실제 나간 박스(취소인데 출고 2: 김정미(훼손)·홍하랑"
           },
           {
             "date": "2026-11-18",
@@ -2763,7 +2763,7 @@
           }
         ],
         "reserved": [],
-        "stock": 1218,
+        "stock": 1219,
         "sold": {
           "count": 1303,
           "units": 1625
@@ -2816,18 +2816,18 @@
             "incoming": 0,
             "sales": 1551,
             "trial": 0,
-            "other": 178,
-            "closing": 1267,
+            "other": 177,
+            "closing": 1268,
             "current": false
           },
           {
             "month": "2026-12",
-            "opening": 1267,
+            "opening": 1268,
             "incoming": 0,
             "sales": 49,
             "trial": 0,
             "other": 0,
-            "closing": 1218,
+            "closing": 1219,
             "current": true,
             "preorder_units": 0
           }
