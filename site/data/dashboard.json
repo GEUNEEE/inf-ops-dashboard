@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:24:28",
+  "generated_at": "2026-12-09T17:48:01",
   "current_month": "2026-12",
   "products": [
     {
@@ -2713,30 +2713,19 @@
     "products": {
       "화장품": {
         "vendor": "태림로지스",
-        "base_date": "2026-10-31",
-        "base_stock": 3021,
+        "base_date": "2026-12-09",
+        "base_stock": 1212,
         "deductions": {
-          "orders": 1626,
-          "other": 2,
+          "orders": 0,
+          "other": 0,
           "reserved": 0
         },
-        "other_out": [
-          {
-            "date": "2026-11-25",
-            "qty": 1,
-            "memo": "협동패키지 수동 발주"
-          },
-          {
-            "date": "2026-11-26",
-            "qty": 1,
-            "memo": "김진환 수동 발주"
-          }
-        ],
+        "other_out": [],
         "reserved": [],
-        "stock": 1393,
+        "stock": 1212,
         "sold": {
-          "count": 1307,
-          "units": 1626
+          "count": 0,
+          "units": 0
         },
         "preorders": {
           "count": 0,
@@ -2751,7 +2740,7 @@
         ],
         "estimate": {
           "normal": 18.0,
-          "fast": 24.9,
+          "fast": 26.3,
           "slow": 12.9,
           "baseline": 8.1,
           "spike": 9.9,
@@ -2760,44 +2749,24 @@
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2027-02-24",
-          "fast": "2027-02-02",
-          "slow": "2027-03-26"
+          "normal": "2027-02-14",
+          "fast": "2027-01-23",
+          "slow": "2027-03-12"
         },
         "gap": null,
-        "post_incoming_stockout": "2027-11-28",
-        "reorder_by": "2027-10-17",
+        "post_incoming_stockout": "2027-11-18",
+        "reorder_by": "2027-10-07",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
           {
-            "month": "2026-10",
-            "opening": 3021,
-            "incoming": 0,
-            "sales": 18,
-            "trial": 0,
-            "other": 0,
-            "closing": 3003,
-            "current": false
-          },
-          {
-            "month": "2026-11",
-            "opening": 3003,
-            "incoming": 0,
-            "sales": 1559,
-            "trial": 0,
-            "other": 2,
-            "closing": 1442,
-            "current": false
-          },
-          {
             "month": "2026-12",
-            "opening": 1442,
+            "opening": 1212,
             "incoming": 0,
-            "sales": 49,
+            "sales": 0,
             "trial": 0,
             "other": 0,
-            "closing": 1393,
+            "closing": 1212,
             "current": true,
             "preorder_units": 0
           }
