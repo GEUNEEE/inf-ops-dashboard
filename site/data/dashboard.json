@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:48:32",
+  "generated_at": "2026-12-09T17:49:20",
   "current_month": "2026-12",
   "products": [
     {
@@ -2716,7 +2716,7 @@
         "base_date": "2026-10-31",
         "base_stock": 3021,
         "deductions": {
-          "orders": 1608,
+          "orders": 1633,
           "other": 2,
           "reserved": 0
         },
@@ -2733,10 +2733,10 @@
           }
         ],
         "reserved": [],
-        "stock": 1411,
+        "stock": 1386,
         "sold": {
-          "count": 1296,
-          "units": 1608
+          "count": 1309,
+          "units": 1633
         },
         "preorders": {
           "count": 0,
@@ -2751,8 +2751,8 @@
         ],
         "estimate": {
           "normal": 18.0,
-          "fast": 25.7,
-          "slow": 12.9,
+          "fast": 25.2,
+          "slow": 12.8,
           "baseline": 8.1,
           "spike": 9.9,
           "days_of_data": 164,
@@ -2760,13 +2760,13 @@
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2027-02-25",
+          "normal": "2027-02-23",
           "fast": "2027-02-01",
-          "slow": "2027-03-28"
+          "slow": "2027-03-26"
         },
         "gap": null,
-        "post_incoming_stockout": "2027-11-29",
-        "reorder_by": "2027-10-18",
+        "post_incoming_stockout": "2027-11-28",
+        "reorder_by": "2027-10-17",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2774,30 +2774,30 @@
             "month": "2026-10",
             "opening": 3021,
             "incoming": 0,
-            "sales": 0,
+            "sales": 25,
             "trial": 0,
             "other": 0,
-            "closing": 3021,
+            "closing": 2996,
             "current": false
           },
           {
             "month": "2026-11",
-            "opening": 3021,
+            "opening": 2996,
             "incoming": 0,
             "sales": 1559,
             "trial": 0,
             "other": 2,
-            "closing": 1460,
+            "closing": 1435,
             "current": false
           },
           {
             "month": "2026-12",
-            "opening": 1460,
+            "opening": 1435,
             "incoming": 0,
             "sales": 49,
             "trial": 0,
             "other": 0,
-            "closing": 1411,
+            "closing": 1386,
             "current": true,
             "preorder_units": 0
           }
