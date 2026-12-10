@@ -271,6 +271,7 @@
       renderContribTable(pa, null, null, gData.settlement_summary);
       renderStoreSplit(null);
       renderManualSales(null);
+      renderInventory(null);
 
       buildAllTimeData().then(({ revenue, infMap }) => {
         _allTimeInfMap = infMap;
@@ -316,6 +317,7 @@
     renderContribTable(pa, month, h, gData.settlement_summary);
     renderStoreSplit(month);
     renderManualSales(month, h);
+    renderInventory(month);
   }
 
   // ── 메인 초기화 ────────────────────────────────────────────────────────────
@@ -1352,12 +1354,13 @@
     return n ? `*현재 예약 주문건 ${n.toLocaleString()}건 ${(pr.units || 0).toLocaleString()}개 (매출 ₩${(pr.revenue || 0).toLocaleString()})` : '';
   }
 
-  function invRow(key, d, meta) {
+  function invRow(key, d, meta, month) {
     const p = meta[key] || { label: key, icon: '📦' };
     const sig = invSig(d);
     const e = d.estimate;
-    const otherSum = (d.other_out || []).reduce((s, o) => s + (o.qty || 0), 0);
-    const otherMemo = (d.other_out || []).map(o => `${o.memo || '기타'} ${o.qty}`).join(', ');
+    const _oo = (d.other_out || []).filter(o => !month || String(o.date || '').slice(0, 7) === month);
+    const otherSum = _oo.reduce((s, o) => s + (o.qty || 0), 0);
+    const otherMemo = _oo.map(o => `${o.memo || '기타'} ${o.qty}`).join(', ');
     const resSum = (d.reserved || []).reduce((s, r) => s + (r.qty || 0), 0);
     const stockTxt = `재고 ${(d.stock || 0).toLocaleString()}개`
       + (otherSum ? ` (${otherMemo} 출고 반영)` : '')
@@ -1386,7 +1389,7 @@
     </div>`;
   }
 
-  function renderInventory() {
+  function renderInventory(month) {
     const inv = (gData || {}).inventory || null;
     const meta = {}; getProducts().forEach(p => { meta[p.key] = p; });
     const line = el('summary-inventory-line'), detail = el('summary-inventory-detail');
@@ -1400,7 +1403,7 @@
       return;
     }
     if (line) line.innerHTML = keys.map(k => invChip(k, prods[k], meta)).join('');
-    if (detail) detail.innerHTML = keys.map(k => invRow(k, prods[k], meta)).join('')
+    if (detail) detail.innerHTML = keys.map(k => invRow(k, prods[k], meta, month)).join('')
       + (warns.length ? `<div class="inv-warn">⚠️ ${warns.join(' · ')}</div>` : '');
     // 제품 탭에는 합계 칩 대신 월별 재고 흐름 (합계는 summary에만 — 2026-11-03 사용자 지시)
     keys.forEach(k => renderInvMonth(k, _prodMonth[k] || null));
