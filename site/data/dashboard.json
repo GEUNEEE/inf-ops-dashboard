@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:01:43",
+  "generated_at": "2026-12-12T10:02:17",
   "current_month": "2026-12",
   "products": [
     {
@@ -2704,7 +2704,7 @@
     }
   ],
   "inventory": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "data_as_of": "2026-12-11T12:48",
     "lead_days": 35,
     "buffer_days": 7,
