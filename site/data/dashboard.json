@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:01:50",
+  "generated_at": "2026-12-15T14:02:48",
   "current_month": "2026-12",
   "products": [
     {
@@ -1745,20 +1745,20 @@
       },
       "2026-12": {
         "화장품": {
-          "qty": 68,
-          "order_count": 60,
-          "gross_revenue": 2759000,
-          "net_profit": 2197460,
+          "qty": 69,
+          "order_count": 61,
+          "gross_revenue": 2803000,
+          "net_profit": 2233960,
           "repeat": {
             "buyers": 7,
             "orders": 7
           }
         },
         "수면영양제": {
-          "qty": 22,
-          "order_count": 15,
-          "gross_revenue": 1052900,
-          "net_profit": 705055
+          "qty": 24,
+          "order_count": 16,
+          "gross_revenue": 1144900,
+          "net_profit": 765744
         },
         "흑염소": {
           "qty": 1,
@@ -2315,8 +2315,8 @@
   "cosmetics_breakdown": {
     "by_option": {
       "단품": {
-        "orders": 1520,
-        "units": 1684
+        "orders": 1521,
+        "units": 1685
       },
       "1+1": {
         "orders": 183,
@@ -2338,9 +2338,9 @@
         "gross": 69335340
       },
       "쿠팡": {
-        "orders": 61,
-        "units": 70,
-        "gross": 2919000
+        "orders": 62,
+        "units": 71,
+        "gross": 2963000
       },
       "자사몰": {
         "orders": 175,
@@ -2614,15 +2614,15 @@
     "2026-12": {
       "by_option": {
         "단품": {
-          "orders": 60,
-          "units": 68
+          "orders": 61,
+          "units": 69
         }
       },
       "by_channel": {
         "쿠팡": {
-          "orders": 8,
-          "units": 11,
-          "gross": 484000
+          "orders": 9,
+          "units": 12,
+          "gross": 528000
         },
         "네이버": {
           "orders": 35,
@@ -2705,7 +2705,7 @@
   ],
   "inventory": {
     "as_of": "2026-12-15",
-    "data_as_of": "2026-12-15T09:43",
+    "data_as_of": "2026-12-15T12:41",
     "lead_days": 35,
     "buffer_days": 7,
     "alert_days": 28,
@@ -2716,7 +2716,7 @@
         "base_date": "2026-10-31",
         "base_stock": 3021,
         "deductions": {
-          "orders": 1644,
+          "orders": 1645,
           "other": 180,
           "reserved": 0
         },
@@ -2768,10 +2768,10 @@
           }
         ],
         "reserved": [],
-        "stock": 1197,
+        "stock": 1196,
         "sold": {
-          "count": 1320,
-          "units": 1644
+          "count": 1321,
+          "units": 1645
         },
         "preorders": {
           "count": 0,
@@ -2787,7 +2787,7 @@
         "estimate": {
           "normal": 12.9,
           "fast": 19.0,
-          "slow": 8.8,
+          "slow": 8.9,
           "baseline": 4.6,
           "spike": 8.2,
           "days_of_data": 171,
@@ -2797,7 +2797,7 @@
         "stockout": {
           "normal": "2027-03-18",
           "fast": "2027-02-16",
-          "slow": "2027-04-30"
+          "slow": "2027-04-28"
         },
         "gap": null,
         "post_incoming_stockout": "2028-04-08",
@@ -2829,22 +2829,22 @@
             "month": "2026-12",
             "opening": 1265,
             "incoming": 0,
-            "sales": 68,
+            "sales": 69,
             "trial": 0,
             "other": 0,
-            "closing": 1197,
+            "closing": 1196,
             "current": true,
             "preorder_units": 0
           }
         ],
-        "remaining_today_share": 0.692
+        "remaining_today_share": 0.56
       },
       "수면영양제": {
         "vendor": "택배마스터",
         "base_date": "2026-11-03",
         "base_stock": 904,
         "deductions": {
-          "orders": 30,
+          "orders": 32,
           "other": 12,
           "reserved": 0
         },
@@ -2861,10 +2861,10 @@
           }
         ],
         "reserved": [],
-        "stock": 862,
+        "stock": 860,
         "sold": {
-          "count": 20,
-          "units": 30
+          "count": 21,
+          "units": 32
         },
         "preorders": {
           "count": 0,
@@ -2883,13 +2883,13 @@
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2029-11-26",
-          "fast": "2029-11-26",
-          "slow": "2050-07-22"
+          "normal": "2029-11-24",
+          "fast": "2029-11-24",
+          "slow": "2050-07-02"
         },
         "gap": null,
-        "post_incoming_stockout": "2029-11-26",
-        "reorder_by": "2029-10-15",
+        "post_incoming_stockout": "2029-11-24",
+        "reorder_by": "2029-10-13",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2907,15 +2907,15 @@
             "month": "2026-12",
             "opening": 884,
             "incoming": 0,
-            "sales": 22,
+            "sales": 24,
             "trial": 0,
             "other": 0,
-            "closing": 862,
+            "closing": 860,
             "current": true,
             "preorder_units": 0
           }
         ],
-        "remaining_today_share": 0.595
+        "remaining_today_share": 0.472
       }
     }
   },
