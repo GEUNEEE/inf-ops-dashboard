@@ -1265,6 +1265,7 @@
     const totalProfit = baseProfit + order.reduce((s, k) => s + (agg[k].prof || 0), 0);
     const activeCnt  = order.filter(k => agg[k].active).length;
     const scopeLabel = month ? monthLabel(month) : '전체 기간';
+    renderInventory();
 
     set('summary-scope-label', '· ' + scopeLabel);
     set('sum-revenue', money(totalRev));
@@ -1358,7 +1359,8 @@
     const p = meta[key] || { label: key, icon: '📦' };
     const sig = invSig(d);
     const e = d.estimate;
-    const _oo = (d.other_out || []).filter(o => !month || String(o.date || '').slice(0, 7) === month);
+    // 수동 보정 내역은 그 보정이 들어간 달을 골랐을 때만 표시 ('전체'·다른 달에는 재고 숫자만 — 2026-12-16 사용자 지시)
+    const _oo = month ? (d.other_out || []).filter(o => String(o.date || '').slice(0, 7) === month) : [];
     const otherSum = _oo.reduce((s, o) => s + (o.qty || 0), 0);
     const otherMemo = _oo.map(o => `${o.memo || '기타'} ${o.qty}`).join(', ');
     const resSum = (d.reserved || []).reduce((s, r) => s + (r.qty || 0), 0);
@@ -1389,7 +1391,9 @@
     </div>`;
   }
 
-  function renderInventory(month) {
+  function renderInventory() {
+    // 재고 상세는 요약 탭에 있으므로 요약 탭의 월 버튼(_sumMonth)을 따른다 (다른 탭 필터 값이 섞이지 않게)
+    const month = _sumMonth;
     const inv = (gData || {}).inventory || null;
     const meta = {}; getProducts().forEach(p => { meta[p.key] = p; });
     const line = el('summary-inventory-line'), detail = el('summary-inventory-detail');
