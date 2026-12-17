@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:17",
+ "generated_at": "2026-12-17T12:26",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -13889,6 +13889,18 @@
    "thumb": "data/blog/thumbs/review_20261215_B209_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B222.md",
+   "set": "review_20261220",
+   "publish_at": "2026-12-20T12:00",
+   "url": "https://blog.naver.com/cnsou1088/224520084068",
+   "title": "미백크림추천 믿고 올리브영에서 3통 버린 뒤, 송년회 사진 보고 정착한 크림 후기",
+   "keyword": "미백크림추천",
+   "thumb": "data/blog/thumbs/review_20261220_B222_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -13931,7 +13943,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-17T12:17",
+  "updated_at": "2026-12-17T12:26",
   "prev_snap": "2026-12-16",
   "accounts": {
    "cnsou1088": {
@@ -24633,11 +24645,11 @@
    "2026-12-14": "2026-12-14T21:35",
    "2026-12-15": "2026-12-15T21:35",
    "2026-12-16": "2026-12-16T21:35",
-   "2026-12-17": "2026-12-17T12:17"
+   "2026-12-17": "2026-12-17T12:26"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-17T12:17",
+  "updated_at": "2026-12-17T12:26",
   "date": "2026-12-17"
  }
 }
