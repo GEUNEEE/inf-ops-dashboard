@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:30",
+ "generated_at": "2026-12-17T13:37",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -14022,6 +14022,18 @@
    "thumb": "data/blog/thumbs/review_20261220_B230_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B231.md",
+   "set": "review_20261220",
+   "publish_at": "2026-12-22T16:00",
+   "url": "https://blog.naver.com/cnsou1088/224520174540",
+   "title": "얼굴기미크림 찾다가 화장대 14병 정리한 기록, 연말에 하나만 남긴 후기",
+   "keyword": "얼굴기미크림",
+   "thumb": "data/blog/thumbs/review_20261220_B231_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -14064,7 +14076,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-17T13:30",
+  "updated_at": "2026-12-17T13:37",
   "prev_snap": "2026-12-16",
   "accounts": {
    "cnsou1088": {
@@ -24767,11 +24779,11 @@
    "2026-12-14": "2026-12-14T21:35",
    "2026-12-15": "2026-12-15T21:35",
    "2026-12-16": "2026-12-16T21:35",
-   "2026-12-17": "2026-12-17T13:30"
+   "2026-12-17": "2026-12-17T13:37"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-17T13:30",
+  "updated_at": "2026-12-17T13:37",
   "date": "2026-12-17"
  }
 }
