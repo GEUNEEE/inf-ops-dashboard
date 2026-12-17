@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:45",
+ "generated_at": "2026-12-17T11:54",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -12556,6 +12556,13 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "코스트코올리브오일",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -12756,6 +12763,13 @@
      "t": null,
      "pb": null,
      "pt": 3
+    },
+    {
+     "kw": "피아노 선생님 선물",
+     "b": null,
+     "t": 1,
+     "pb": null,
+     "pt": 1
     }
    ]
   },
@@ -12877,6 +12891,20 @@
    "ranks": [
     {
      "kw": "크리스마스 선물 추천",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "크리스마스 여자친구 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "여자친구 선물",
      "b": null,
      "t": null,
      "pb": null,
@@ -13006,6 +13034,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "직장인 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "팀원 선물",
+     "b": null,
+     "t": 23,
+     "pb": null,
+     "pt": 8
     }
    ]
   },
@@ -13124,7 +13166,29 @@
    "keyword": "2만원 선물",
    "thumb": "data/blog/thumbs/review_20261212b_B193_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "2만원 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "마니또 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "2만원대 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -13241,7 +13305,29 @@
    "keyword": "장모님 선물",
    "thumb": "data/blog/thumbs/review_20261212b_B194_1.jpg",
    "read": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "장모님 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "장모님 크리스마스 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "엄마 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": 5
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -13358,7 +13444,29 @@
    "keyword": "다이소 핸드크림",
    "thumb": "data/blog/thumbs/review_20261212b_B195_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "다이소 핸드크림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "핸드크림 추천",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "겨울 핸드크림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -13369,10 +13477,10 @@
    "title": "마곡피부과 기미 토닝 점심시간에 3번 받은 후기, 회사 근처로 고른 기준 3가지",
    "keyword": "마곡피부과 기미",
    "thumb": "data/blog/thumbs/review_20261212_B188_1.jpg",
-   "read": 8,
+   "read": 9,
    "like": 0,
    "comment": 1,
-   "read_delta": 0,
+   "read_delta": 1,
    "ranks": [
     {
      "kw": "마곡피부과 기미",
@@ -13475,7 +13583,29 @@
    "keyword": "색소침착 레이저 가격",
    "thumb": "data/blog/thumbs/review_20261212b_B196_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "색소침착 레이저 가격",
+     "b": null,
+     "t": 25,
+     "pb": null,
+     "pt": 26
+    },
+    {
+     "kw": "색소침착 레이저",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "여드름 자국",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -13486,10 +13616,10 @@
    "title": "5만원 선물 다섯 명 것 한 번에 고른 후기, 겹치지 않게 정한 기준 3가지",
    "keyword": "5만원 선물",
    "thumb": "data/blog/thumbs/review_20261212_B189_1.jpg",
-   "read": 17,
+   "read": 18,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 2,
    "ranks": [
     {
      "kw": "5만원 선물",
@@ -13592,7 +13722,29 @@
    "keyword": "고3 졸업선물",
    "thumb": "data/blog/thumbs/review_20261212b_B197_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "고3 졸업선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": 4
+    },
+    {
+     "kw": "고등학교 졸업선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "졸업선물 추천",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -13689,6 +13841,18 @@
    "thumb": "data/blog/thumbs/review_20261215_B206_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B207.md",
+   "set": "review_20261215",
+   "publish_at": "2026-12-19T16:00",
+   "url": "https://blog.naver.com/cnsou1088/224520040460",
+   "title": "신년선물 고민하다 '내년엔 잘 될 거야' 카드랑 같이 보낸 것",
+   "keyword": "신년선물",
+   "thumb": "data/blog/thumbs/review_20261215_B207_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -13731,7 +13895,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-17T11:43",
+  "updated_at": "2026-12-17T11:53",
   "prev_snap": "2026-12-16",
   "accounts": {
    "cnsou1088": {
@@ -13938,7 +14102,7 @@
      },
      {
       "date": "2026-12-17",
-      "cv": 12
+      "cv": 14
      }
     ],
     "posts": [
@@ -13946,22 +14110,22 @@
       "log": "224508897552",
       "blog_id": "cnsou1088",
       "title": "5만원 선물 다섯 명 것 한 번에 고른 후기, 겹치지 않게 정한 기준 3가지",
-      "read": 17,
+      "read": 18,
       "like": 0,
       "comment": 0,
       "added": "2026-12-13T18:00",
-      "delta": 1,
+      "delta": 2,
       "url": "https://blog.naver.com/cnsou1088/224508897552"
      },
      {
       "log": "224508895287",
       "blog_id": "cnsou1088",
       "title": "마곡피부과 기미 토닝 점심시간에 3번 받은 후기, 회사 근처로 고른 기준 3가지",
-      "read": 8,
+      "read": 9,
       "like": 0,
       "comment": 1,
       "added": "2026-12-13T16:00",
-      "delta": 0,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224508895287"
      },
      {
@@ -24250,8 +24414,8 @@
     "224096110369": 2
    },
    "2026-12-17": {
-    "224508897552": 17,
-    "224508895287": 8,
+    "224508897552": 18,
+    "224508895287": 9,
     "224508892937": 21,
     "224508889805": 66,
     "224508886920": 23,
@@ -24433,11 +24597,11 @@
    "2026-12-14": "2026-12-14T21:35",
    "2026-12-15": "2026-12-15T21:35",
    "2026-12-16": "2026-12-16T21:35",
-   "2026-12-17": "2026-12-17T11:43"
+   "2026-12-17": "2026-12-17T11:53"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-17T11:45",
+  "updated_at": "2026-12-17T11:54",
   "date": "2026-12-17"
  }
 }
