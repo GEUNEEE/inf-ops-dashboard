@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:49",
+ "generated_at": "2026-12-17T10:59",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -11192,6 +11192,18 @@
    "thumb": "data/blog/thumbs/review_20261215_B202_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B203.md",
+   "set": "review_20261215",
+   "publish_at": "2026-12-18T16:00",
+   "url": "https://blog.naver.com/cnsou1088/224519957207",
+   "title": "새해선물 뭐가 좋을까? 받는 사람이 매일 쓰는 걸로 고른 이유",
+   "keyword": "새해선물",
+   "thumb": "data/blog/thumbs/review_20261215_B203_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -11234,7 +11246,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-17T10:40",
+  "updated_at": "2026-12-17T10:58",
   "prev_snap": "2026-12-16",
   "accounts": {
    "cnsou1088": {
@@ -21936,11 +21948,11 @@
    "2026-12-14": "2026-12-14T21:35",
    "2026-12-15": "2026-12-15T21:35",
    "2026-12-16": "2026-12-16T21:35",
-   "2026-12-17": "2026-12-17T10:40"
+   "2026-12-17": "2026-12-17T10:58"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-17T10:49",
+  "updated_at": "2026-12-17T10:59",
   "date": "2026-12-17"
  }
 }
