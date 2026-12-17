@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:21",
+ "generated_at": "2026-12-17T13:30",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -14010,6 +14010,18 @@
    "thumb": "data/blog/thumbs/review_20261220_B229_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B230.md",
+   "set": "review_20261220",
+   "publish_at": "2026-12-22T12:00",
+   "url": "https://blog.naver.com/cnsou1088/224520164589",
+   "title": "다크스팟크림 직구 장바구니 8만 원 비운 이유, 성분표 보고 바꾼 후기",
+   "keyword": "다크스팟크림",
+   "thumb": "data/blog/thumbs/review_20261220_B230_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -14052,7 +14064,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-17T13:21",
+  "updated_at": "2026-12-17T13:30",
   "prev_snap": "2026-12-16",
   "accounts": {
    "cnsou1088": {
@@ -24755,11 +24767,11 @@
    "2026-12-14": "2026-12-14T21:35",
    "2026-12-15": "2026-12-15T21:35",
    "2026-12-16": "2026-12-16T21:35",
-   "2026-12-17": "2026-12-17T13:21"
+   "2026-12-17": "2026-12-17T13:30"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-17T13:21",
+  "updated_at": "2026-12-17T13:30",
   "date": "2026-12-17"
  }
 }
