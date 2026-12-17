@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:50",
+ "generated_at": "2026-12-17T12:58",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -13937,6 +13937,18 @@
    "thumb": "data/blog/thumbs/review_20261220_B225_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B226.md",
+   "set": "review_20261220",
+   "publish_at": "2026-12-21T12:00",
+   "url": "https://blog.naver.com/cnsou1088/224520122297",
+   "title": "일본미백크림 엔저에 드럭스토어에서 3개 사 왔다가 한 달 만에 바꾼 후기",
+   "keyword": "일본미백크림",
+   "thumb": "data/blog/thumbs/review_20261220_B226_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -13979,7 +13991,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-17T12:49",
+  "updated_at": "2026-12-17T12:58",
   "prev_snap": "2026-12-16",
   "accounts": {
    "cnsou1088": {
@@ -24681,11 +24693,11 @@
    "2026-12-14": "2026-12-14T21:35",
    "2026-12-15": "2026-12-15T21:35",
    "2026-12-16": "2026-12-16T21:35",
-   "2026-12-17": "2026-12-17T12:49"
+   "2026-12-17": "2026-12-17T12:58"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-17T12:49",
+  "updated_at": "2026-12-17T12:58",
   "date": "2026-12-17"
  }
 }
