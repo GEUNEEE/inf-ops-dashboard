@@ -1,11 +1,11 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-16T14:01:34",
-  "gross_revenue": 120000,
-  "net_profit": 60000,
-  "order_count": 1,
-  "unit_count": 1,
-  "operating_profit": 60000,
+  "generated_at": "2026-12-17T10:02:42",
+  "gross_revenue": 480000,
+  "net_profit": 240000,
+  "order_count": 2,
+  "unit_count": 4,
+  "operating_profit": 240000,
   "operating_profit_rate": 0.5,
   "labor_cost": 0,
   "labor_qty": 0,
@@ -40,6 +40,15 @@
       "is_general": false,
       "sponsor_cost_this_month": 0
     },
+    "동안연구소": {
+      "order_count": 1,
+      "qty": 3,
+      "cumulative_qty": 6,
+      "unit_price": 20000,
+      "amount": 60000,
+      "is_general": false,
+      "sponsor_cost_this_month": 0
+    },
     "기타/일반": {
       "order_count": 0,
       "qty": 0,
@@ -52,10 +61,10 @@
   },
   "by_product": {
     "화장품": {
-      "qty": 81,
-      "order_count": 70,
-      "gross_revenue": 3289000,
-      "net_profit": 2626558,
+      "qty": 93,
+      "order_count": 79,
+      "gross_revenue": 3775500,
+      "net_profit": 3019034,
       "repeat": {
         "buyers": 7,
         "orders": 7
@@ -68,45 +77,45 @@
       "net_profit": 800323
     },
     "흑염소": {
-      "qty": 1,
-      "order_count": 1,
-      "gross_revenue": 120000,
+      "qty": 4,
+      "order_count": 2,
+      "gross_revenue": 480000,
       "net_profit": 0,
       "repeat": {
-        "buyers": 1,
-        "orders": 1
+        "buyers": 2,
+        "orders": 2
       }
     }
   },
   "by_store": {
     "B": {
-      "qty": 1,
-      "order_count": 1,
-      "gross_revenue": 120000
+      "qty": 4,
+      "order_count": 2,
+      "gross_revenue": 480000
     }
   },
   "cosmetics_breakdown": {
     "by_option": {
       "단품": {
-        "orders": 70,
-        "units": 81
+        "orders": 79,
+        "units": 93
       }
     },
     "by_channel": {
       "쿠팡": {
-        "orders": 13,
-        "units": 16,
-        "gross": 704000
+        "orders": 16,
+        "units": 19,
+        "gross": 836000
       },
       "네이버": {
-        "orders": 40,
-        "units": 46,
-        "gross": 1786000
+        "orders": 44,
+        "units": 52,
+        "gross": 2019000
       },
       "자사몰": {
-        "orders": 16,
-        "units": 18,
-        "gross": 753000
+        "orders": 18,
+        "units": 21,
+        "gross": 874500
       },
       "지마켓": {
         "orders": 1,
