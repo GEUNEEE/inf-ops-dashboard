@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:56",
+ "generated_at": "2026-12-18T22:01",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -14570,6 +14570,18 @@
    "ranks": null
   },
   {
+   "blog_id": "oileeoil",
+   "post": "S135.md",
+   "set": "review_20261220s",
+   "publish_at": "2026-12-24T09:20",
+   "url": "https://blog.naver.com/oileeoil/224522125838",
+   "title": "설 선물 추천 리스트 짜다가 시어머니 한마디에 바꾼 것, 사전예약 시작 전에 정리한 기준",
+   "keyword": "설선물추천",
+   "thumb": "data/blog/thumbs/review_20261220s_S135_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
    "blog_id": "cakkee9",
    "post": "B242.md",
    "set": "review_20261220b",
@@ -14658,7 +14670,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-18T21:56",
+  "updated_at": "2026-12-18T22:01",
   "prev_snap": "2026-12-17",
   "accounts": {
    "cnsou1088": {
@@ -26111,11 +26123,11 @@
    "2026-12-15": "2026-12-15T21:35",
    "2026-12-16": "2026-12-16T21:35",
    "2026-12-17": "2026-12-17T21:35",
-   "2026-12-18": "2026-12-18T21:56"
+   "2026-12-18": "2026-12-18T22:01"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-18T21:56",
+  "updated_at": "2026-12-18T22:01",
   "date": "2026-12-18"
  }
 }
