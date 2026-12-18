@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:49",
+ "generated_at": "2026-12-18T19:53",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -14280,6 +14280,18 @@
    "thumb": "data/blog/thumbs/review_20261220_B233_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "cakkee9",
+   "post": "B238.md",
+   "set": "review_20261220b",
+   "publish_at": "2026-12-23T09:30",
+   "url": "https://blog.naver.com/cakkee9/224522015350",
+   "title": "튠17 색소크림이랑 비교하다가, 미스트 대신 크림으로 간 이유",
+   "keyword": "튠17 색소크림",
+   "thumb": "data/blog/thumbs/review_20261220b_B238_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -14322,7 +14334,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-18T19:49",
+  "updated_at": "2026-12-18T19:53",
   "prev_snap": "2026-12-17",
   "accounts": {
    "cnsou1088": {
@@ -25775,11 +25787,11 @@
    "2026-12-15": "2026-12-15T21:35",
    "2026-12-16": "2026-12-16T21:35",
    "2026-12-17": "2026-12-17T21:35",
-   "2026-12-18": "2026-12-18T19:49"
+   "2026-12-18": "2026-12-18T19:53"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-18T19:49",
+  "updated_at": "2026-12-18T19:53",
   "date": "2026-12-18"
  }
 }
