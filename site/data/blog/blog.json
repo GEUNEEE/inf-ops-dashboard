@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:03",
+ "generated_at": "2026-12-18T20:07",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -14316,6 +14316,18 @@
    "thumb": "data/blog/thumbs/review_20261220b_B240_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "cakkee9",
+   "post": "B241.md",
+   "set": "review_20261220b",
+   "publish_at": "2026-12-23T18:30",
+   "url": "https://blog.naver.com/cakkee9/224522027058",
+   "title": "올리브영 크림 추천 글만 보다 지쳐서, 직접 발라보고 정한 기준",
+   "keyword": "올리브영 크림 추천",
+   "thumb": "data/blog/thumbs/review_20261220b_B241_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -14358,7 +14370,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-18T20:03",
+  "updated_at": "2026-12-18T20:07",
   "prev_snap": "2026-12-17",
   "accounts": {
    "cnsou1088": {
@@ -25811,11 +25823,11 @@
    "2026-12-15": "2026-12-15T21:35",
    "2026-12-16": "2026-12-16T21:35",
    "2026-12-17": "2026-12-17T21:35",
-   "2026-12-18": "2026-12-18T20:03"
+   "2026-12-18": "2026-12-18T20:07"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-18T20:03",
+  "updated_at": "2026-12-18T20:07",
   "date": "2026-12-18"
  }
 }
