@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:52",
+ "generated_at": "2026-12-18T22:57",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -14282,6 +14282,18 @@
    "ranks": null
   },
   {
+   "blog_id": "qxcoik9423",
+   "post": "D106.md",
+   "set": "review_20261215d",
+   "publish_at": "2026-12-21T09:10",
+   "url": "https://blog.naver.com/qxcoik9423/224522175738",
+   "title": "설날선물 미리 사니 덜 고민돼, 1월 전에 정한 기준 세 가지",
+   "keyword": "설날선물",
+   "thumb": "data/blog/thumbs/review_20261215d_D106_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
    "blog_id": "oileeoil",
    "post": "S123.md",
    "set": "review_20261215s",
@@ -14802,7 +14814,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-18T22:52",
+  "updated_at": "2026-12-18T22:57",
   "prev_snap": "2026-12-17",
   "accounts": {
    "cnsou1088": {
@@ -26255,11 +26267,11 @@
    "2026-12-15": "2026-12-15T21:35",
    "2026-12-16": "2026-12-16T21:35",
    "2026-12-17": "2026-12-17T21:35",
-   "2026-12-18": "2026-12-18T22:52"
+   "2026-12-18": "2026-12-18T22:57"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-18T22:52",
+  "updated_at": "2026-12-18T22:57",
   "date": "2026-12-18"
  }
 }
