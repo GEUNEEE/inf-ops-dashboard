@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:39",
+ "generated_at": "2026-12-18T23:44",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -14738,6 +14738,18 @@
    "ranks": null
   },
   {
+   "blog_id": "qxcoik9423",
+   "post": "D116.md",
+   "set": "review_20261220d",
+   "publish_at": "2026-12-23T16:10",
+   "url": "https://blog.naver.com/qxcoik9423/224522215949",
+   "title": "저온압착올리브오일 반 병 버리고 나서야 알게 된 것",
+   "keyword": "저온압착올리브오일",
+   "thumb": "data/blog/thumbs/review_20261220d_D116_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
    "blog_id": "oileeoil",
    "post": "S133.md",
    "set": "review_20261220s",
@@ -14922,7 +14934,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-18T23:39",
+  "updated_at": "2026-12-18T23:44",
   "prev_snap": "2026-12-17",
   "accounts": {
    "cnsou1088": {
@@ -26375,11 +26387,11 @@
    "2026-12-15": "2026-12-15T21:35",
    "2026-12-16": "2026-12-16T21:35",
    "2026-12-17": "2026-12-17T21:35",
-   "2026-12-18": "2026-12-18T23:39"
+   "2026-12-18": "2026-12-18T23:44"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-18T23:39",
+  "updated_at": "2026-12-18T23:44",
   "date": "2026-12-18"
  }
 }
