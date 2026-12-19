@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:02",
+ "generated_at": "2026-12-19T21:31",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -6143,10 +6143,10 @@
    "title": "화이트닝크림 얼굴만 바르다가, 목까지 챙기게 된 이유",
    "keyword": "화이트닝크림",
    "thumb": "data/blog/thumbs/review_20261126_B91_1.jpg",
-   "read": 5,
+   "read": 6,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 2,
    "ranks": [
     {
      "kw": "화이트닝크림",
@@ -7142,10 +7142,10 @@
    "title": "올리브영 크리스마스 선물 추천, 12월 올영세일 전에 고른 구성",
    "keyword": "올리브영크리스마스선물",
    "thumb": "data/blog/thumbs/review_20261128_B107_1.jpg",
-   "read": 157,
+   "read": 158,
    "like": 1,
    "comment": 0,
-   "read_delta": 2,
+   "read_delta": 3,
    "ranks": [
     {
      "kw": "올리브영크리스마스선물",
@@ -7439,7 +7439,7 @@
    "keyword": "비타민C세럼",
    "thumb": "data/blog/thumbs/review_20261201_B113_1.jpg",
    "read": 33,
-   "like": 1,
+   "like": 2,
    "comment": 0,
    "read_delta": 0,
    "ranks": [
@@ -9917,10 +9917,10 @@
    "title": "올리브영선물세트 받는 사람별로 4개 고른 후기, 세일 끝난 월요일 2만~4만 원대",
    "keyword": "올리브영선물세트",
    "thumb": "data/blog/thumbs/review_20261207_B161_1.jpg",
-   "read": 104,
+   "read": 105,
    "like": 0,
    "comment": 0,
-   "read_delta": 0,
+   "read_delta": 1,
    "ranks": [
     {
      "kw": "올리브영선물세트",
@@ -11560,6 +11560,13 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "장나라크림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -12306,10 +12313,10 @@
    "title": "와이프 크리스마스 선물 묻는 남편한테 보낸 목록, 받고 싶은 거 3개만 적은 후기",
    "keyword": "와이프 크리스마스 선물",
    "thumb": "data/blog/thumbs/review_20261212_B183_1.jpg",
-   "read": 103,
+   "read": 104,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 2,
    "ranks": [
     {
      "kw": "와이프 크리스마스 선물",
@@ -12454,10 +12461,10 @@
    "title": "송년회 선물 교환 3만원으로 준비한 후기, 누가 받아도 남는 기준 4가지",
    "keyword": "송년회 선물",
    "thumb": "data/blog/thumbs/review_20261212_B184_1.jpg",
-   "read": 36,
+   "read": 38,
    "like": 0,
    "comment": 0,
-   "read_delta": 0,
+   "read_delta": 2,
    "ranks": [
     {
      "kw": "송년회 선물",
@@ -12750,10 +12757,10 @@
    "title": "기미 잡티 레이저 가격 상담 받고 다시 계산한 것, 회당 말고 총액으로 본 후기",
    "keyword": "기미 잡티 레이저 가격",
    "thumb": "data/blog/thumbs/review_20261212_B186_1.jpg",
-   "read": 72,
+   "read": 74,
    "like": 2,
    "comment": 0,
-   "read_delta": 3,
+   "read_delta": 5,
    "ranks": [
     {
      "kw": "기미 잡티 레이저 가격",
@@ -12898,10 +12905,10 @@
    "title": "흑자패치 2주 붙여 본 후기, 떼고 나서 알게 된 것 4가지",
    "keyword": "흑자패치",
    "thumb": "data/blog/thumbs/review_20261212_B187_1.jpg",
-   "read": 28,
+   "read": 29,
    "like": 0,
    "comment": 0,
-   "read_delta": 2,
+   "read_delta": 3,
    "ranks": [
     {
      "kw": "흑자패치",
@@ -13046,10 +13053,10 @@
    "title": "마곡피부과 기미 토닝 점심시간에 3번 받은 후기, 회사 근처로 고른 기준 3가지",
    "keyword": "마곡피부과 기미",
    "thumb": "data/blog/thumbs/review_20261212_B188_1.jpg",
-   "read": 11,
+   "read": 12,
    "like": 0,
    "comment": 1,
-   "read_delta": 0,
+   "read_delta": 1,
    "ranks": [
     {
      "kw": "마곡피부과 기미",
@@ -13342,10 +13349,10 @@
    "title": "분당피부과 기미 상담 두 군데 받고 고른 기준 3가지, 회당 가격보다 먼저 물어본 것",
    "keyword": "분당피부과 기미",
    "thumb": "data/blog/thumbs/review_20261215_B198_1.jpg",
-   "read": 9,
+   "read": 10,
    "like": 1,
    "comment": 0,
-   "read_delta": 2,
+   "read_delta": 3,
    "ranks": [
     {
      "kw": "분당피부과 기미",
@@ -13379,10 +13386,10 @@
    "title": "엄마 크리스마스 선물 뭐 받고 싶냐니까 '쓸 거'라던 엄마, 그래서 고른 것",
    "keyword": "엄마 크리스마스 선물",
    "thumb": "data/blog/thumbs/review_20261215_B199_1.jpg",
-   "read": 7,
+   "read": 8,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 2,
    "ranks": [
     {
      "kw": "엄마 크리스마스 선물",
@@ -13453,10 +13460,10 @@
    "title": "직장동료 연말선물 8명 준비하면서 안 겹치게 정한 기준, 가까운 두 명한테 준 것",
    "keyword": "직장동료 연말선물",
    "thumb": "data/blog/thumbs/review_20261215_B201_1.jpg",
-   "read": 30,
+   "read": 31,
    "like": 0,
    "comment": 0,
-   "read_delta": 8,
+   "read_delta": 9,
    "ranks": [
     {
      "kw": "직장동료 연말선물",
@@ -13564,10 +13571,10 @@
    "title": "다이소 기미크림 5천원짜리 3개 써 보고 결국 바꾼 이유",
    "keyword": "다이소 기미크림",
    "thumb": "data/blog/thumbs/review_20261215_B204_1.jpg",
-   "read": 14,
+   "read": 16,
    "like": 0,
    "comment": 0,
-   "read_delta": 10,
+   "read_delta": 12,
    "ranks": [
     {
      "kw": "다이소 기미크림",
@@ -13602,7 +13609,7 @@
    "keyword": "기미 생기는 이유",
    "thumb": "data/blog/thumbs/review_20261215_B205_1.jpg",
    "read": 0,
-   "like": 0,
+   "like": 1,
    "comment": 0,
    "read_delta": null,
    "ranks": [
@@ -13740,7 +13747,7 @@
    "title": "김포피부과 기미 상담 전에 알았으면 좋았을 것, 출산 후 생긴 얼룩 얘기",
    "keyword": "김포피부과 기미",
    "thumb": "data/blog/thumbs/review_20261215_B206_1.jpg",
-   "read": 0,
+   "read": 2,
    "like": 0,
    "comment": 0,
    "read_delta": null,
@@ -14018,8 +14025,33 @@
    "title": "올영 기미잡티크림 어워즈 진열대 앞에서 한참 서 있다가 안 산 이유",
    "keyword": "올영 기미잡티크림",
    "thumb": "data/blog/thumbs/review_20261215_B208_1.jpg",
-   "read": null,
-   "ranks": null
+   "read": 1,
+   "like": 0,
+   "comment": 0,
+   "read_delta": null,
+   "ranks": [
+    {
+     "kw": "올영 기미잡티크림",
+     "b": null,
+     "t": 12,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "올리브영 기미크림",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "기미잡티크림",
+     "b": null,
+     "t": 4,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -14031,7 +14063,29 @@
    "keyword": "올리브유산도",
    "thumb": "data/blog/thumbs/review_20261215d_D101_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "올리브유산도",
+     "b": null,
+     "t": 30,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "산도",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "엑스트라버진",
+     "b": null,
+     "t": 22,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -14043,7 +14097,29 @@
    "keyword": "술마신다음날",
    "thumb": "data/blog/thumbs/review_20261215s_S118_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "술마신다음날",
+     "b": null,
+     "t": 3,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "송년회",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "새벽에깸",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "cakkee9",
@@ -14055,7 +14131,29 @@
    "keyword": "기미토닝",
    "thumb": "data/blog/thumbs/review_20261215b_B213_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "기미토닝",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "기미 레이저",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "토닝 후 관리",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -14974,7 +15072,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-19T16:50",
+  "updated_at": "2026-12-19T21:30",
   "prev_snap": "2026-12-18",
   "accounts": {
    "cnsou1088": {
@@ -15189,10 +15287,21 @@
      },
      {
       "date": "2026-12-19",
-      "cv": 47
+      "cv": 65
      }
     ],
     "posts": [
+     {
+      "log": "224520052962",
+      "blog_id": "cnsou1088",
+      "title": "올영 기미잡티크림 어워즈 진열대 앞에서 한참 서 있다가 안 산 이유",
+      "read": 1,
+      "like": 0,
+      "comment": 0,
+      "added": "2026-12-19T18:00",
+      "delta": null,
+      "url": "https://blog.naver.com/cnsou1088/224520052962"
+     },
      {
       "log": "224520040460",
       "blog_id": "cnsou1088",
@@ -15208,7 +15317,7 @@
       "log": "224520026902",
       "blog_id": "cnsou1088",
       "title": "김포피부과 기미 상담 전에 알았으면 좋았을 것, 출산 후 생긴 얼룩 얘기",
-      "read": 0,
+      "read": 2,
       "like": 0,
       "comment": 0,
       "added": "2026-12-19T12:00",
@@ -15220,7 +15329,7 @@
       "blog_id": "cnsou1088",
       "title": "기미 생기는 이유, 겨울에 더 진해진 줄 알았는데 따져 보니 달랐던 3가지",
       "read": 0,
-      "like": 0,
+      "like": 1,
       "comment": 0,
       "added": "2026-12-19T09:00",
       "delta": null,
@@ -15230,11 +15339,11 @@
       "log": "224519970493",
       "blog_id": "cnsou1088",
       "title": "다이소 기미크림 5천원짜리 3개 써 보고 결국 바꾼 이유",
-      "read": 14,
+      "read": 16,
       "like": 0,
       "comment": 0,
       "added": "2026-12-18T18:00",
-      "delta": 10,
+      "delta": 12,
       "url": "https://blog.naver.com/cnsou1088/224519970493"
      },
      {
@@ -15263,11 +15372,11 @@
       "log": "224519905582",
       "blog_id": "cnsou1088",
       "title": "직장동료 연말선물 8명 준비하면서 안 겹치게 정한 기준, 가까운 두 명한테 준 것",
-      "read": 30,
+      "read": 31,
       "like": 0,
       "comment": 0,
       "added": "2026-12-18T09:00",
-      "delta": 8,
+      "delta": 9,
       "url": "https://blog.naver.com/cnsou1088/224519905582"
      },
      {
@@ -15285,22 +15394,22 @@
       "log": "224519863634",
       "blog_id": "cnsou1088",
       "title": "엄마 크리스마스 선물 뭐 받고 싶냐니까 '쓸 거'라던 엄마, 그래서 고른 것",
-      "read": 7,
+      "read": 8,
       "like": 0,
       "comment": 0,
       "added": "2026-12-17T16:00",
-      "delta": 1,
+      "delta": 2,
       "url": "https://blog.naver.com/cnsou1088/224519863634"
      },
      {
       "log": "224520072839",
       "blog_id": "cnsou1088",
       "title": "분당피부과 기미 상담 두 군데 받고 고른 기준 3가지, 회당 가격보다 먼저 물어본 것",
-      "read": 9,
+      "read": 10,
       "like": 1,
       "comment": 0,
       "added": "2026-12-17T13:00",
-      "delta": 2,
+      "delta": 3,
       "url": "https://blog.naver.com/cnsou1088/224520072839"
      },
      {
@@ -15318,33 +15427,33 @@
       "log": "224508895287",
       "blog_id": "cnsou1088",
       "title": "마곡피부과 기미 토닝 점심시간에 3번 받은 후기, 회사 근처로 고른 기준 3가지",
-      "read": 11,
+      "read": 12,
       "like": 0,
       "comment": 1,
       "added": "2026-12-13T16:00",
-      "delta": 0,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224508895287"
      },
      {
       "log": "224508892937",
       "blog_id": "cnsou1088",
       "title": "흑자패치 2주 붙여 본 후기, 떼고 나서 알게 된 것 4가지",
-      "read": 28,
+      "read": 29,
       "like": 0,
       "comment": 0,
       "added": "2026-12-13T12:00",
-      "delta": 2,
+      "delta": 3,
       "url": "https://blog.naver.com/cnsou1088/224508892937"
      },
      {
       "log": "224508889805",
       "blog_id": "cnsou1088",
       "title": "기미 잡티 레이저 가격 상담 받고 다시 계산한 것, 회당 말고 총액으로 본 후기",
-      "read": 72,
+      "read": 74,
       "like": 2,
       "comment": 0,
       "added": "2026-12-13T09:00",
-      "delta": 3,
+      "delta": 5,
       "url": "https://blog.naver.com/cnsou1088/224508889805"
      },
      {
@@ -15362,22 +15471,22 @@
       "log": "224508883894",
       "blog_id": "cnsou1088",
       "title": "송년회 선물 교환 3만원으로 준비한 후기, 누가 받아도 남는 기준 4가지",
-      "read": 36,
+      "read": 38,
       "like": 0,
       "comment": 0,
       "added": "2026-12-12T16:00",
-      "delta": 0,
+      "delta": 2,
       "url": "https://blog.naver.com/cnsou1088/224508883894"
      },
      {
       "log": "224508881490",
       "blog_id": "cnsou1088",
       "title": "와이프 크리스마스 선물 묻는 남편한테 보낸 목록, 받고 싶은 거 3개만 적은 후기",
-      "read": 103,
+      "read": 104,
       "like": 0,
       "comment": 0,
       "added": "2026-12-12T12:00",
-      "delta": 1,
+      "delta": 2,
       "url": "https://blog.naver.com/cnsou1088/224508881490"
      },
      {
@@ -15527,11 +15636,11 @@
       "log": "224507171127",
       "blog_id": "cnsou1088",
       "title": "올리브영선물세트 받는 사람별로 4개 고른 후기, 세일 끝난 월요일 2만~4만 원대",
-      "read": 104,
+      "read": 105,
       "like": 0,
       "comment": 0,
       "added": "2026-12-07T18:00",
-      "delta": 0,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224507171127"
      },
      {
@@ -15792,7 +15901,7 @@
       "blog_id": "cnsou1088",
       "title": "비타민C 세럼 아침 저녁 사용법, 따가움 줄인 순서 2주 후기",
       "read": 33,
-      "like": 1,
+      "like": 2,
       "comment": 0,
       "added": "2026-12-01T12:00",
       "delta": 0,
@@ -15813,11 +15922,11 @@
       "log": "224498315676",
       "blog_id": "cnsou1088",
       "title": "올리브영 크리스마스 선물 추천, 12월 올영세일 전에 고른 구성",
-      "read": 157,
+      "read": 158,
       "like": 1,
       "comment": 0,
       "added": "2026-11-30T21:00",
-      "delta": 2,
+      "delta": 3,
       "url": "https://blog.naver.com/cnsou1088/224498315676"
      },
      {
@@ -15901,11 +16010,11 @@
       "log": "224491912968",
       "blog_id": "cnsou1088",
       "title": "화이트닝크림 얼굴만 바르다가, 목까지 챙기게 된 이유",
-      "read": 5,
+      "read": 6,
       "like": 0,
       "comment": 0,
       "added": "2026-11-26T18:00",
-      "delta": 1,
+      "delta": 2,
       "url": "https://blog.naver.com/cnsou1088/224491912968"
      },
      {
@@ -16831,17 +16940,6 @@
       "added": "2025-12-19T10:10",
       "delta": 0,
       "url": "https://blog.naver.com/cnsou1088/224114593769"
-     },
-     {
-      "log": "224114599643",
-      "blog_id": "cnsou1088",
-      "title": "화명동 피부과 기미 색소침착 고민 끝! 내가 한 3가지 방법",
-      "read": 12,
-      "like": 1,
-      "comment": 0,
-      "added": "2025-12-19T09:50",
-      "delta": 0,
-      "url": "https://blog.naver.com/cnsou1088/224114599643"
      }
     ]
    },
@@ -26237,20 +26335,20 @@
     "224114554321": 297
    },
    "2026-12-19": {
-    "224519970493": 14,
+    "224519970493": 16,
     "224519957207": 6,
     "224519931850": 1,
-    "224519905582": 30,
+    "224519905582": 31,
     "224519890595": 10,
-    "224519863634": 7,
-    "224520072839": 9,
+    "224519863634": 8,
+    "224520072839": 10,
     "224508897552": 20,
-    "224508895287": 11,
-    "224508892937": 28,
-    "224508889805": 72,
+    "224508895287": 12,
+    "224508892937": 29,
+    "224508889805": 74,
     "224508886920": 30,
-    "224508883894": 36,
-    "224508881490": 103,
+    "224508883894": 38,
+    "224508881490": 104,
     "224508879098": 1,
     "224508340667": 2,
     "224508336002": 1,
@@ -26264,7 +26362,7 @@
     "224508176103": 35,
     "224508172312": 12,
     "224508169133": 16,
-    "224507171127": 104,
+    "224507171127": 105,
     "224507166751": 17,
     "224502473499": 14,
     "224502468729": 8,
@@ -26290,7 +26388,7 @@
     "224498639856": 23,
     "224498637207": 33,
     "224498634023": 12,
-    "224498315676": 157,
+    "224498315676": 158,
     "224498312160": 1,
     "224498126791": 2,
     "224498124186": 5,
@@ -26298,7 +26396,7 @@
     "224491960157": 11,
     "224491956990": 10,
     "224491954345": 17,
-    "224491912968": 5,
+    "224491912968": 6,
     "224491909344": 2,
     "224491906185": 20,
     "224491902999": 6,
@@ -26683,9 +26781,10 @@
     "224115819177": 1,
     "224115808463": 5,
     "224114554321": 297,
-    "224520026902": 0,
+    "224520026902": 2,
     "224519991609": 0,
-    "224520040460": 0
+    "224520040460": 0,
+    "224520052962": 1
    }
   },
   "snap_at": {
@@ -26719,11 +26818,11 @@
    "2026-12-16": "2026-12-16T21:35",
    "2026-12-17": "2026-12-17T21:35",
    "2026-12-18": "2026-12-18T23:58",
-   "2026-12-19": "2026-12-19T16:50"
+   "2026-12-19": "2026-12-19T21:30"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-19T17:02",
+  "updated_at": "2026-12-19T21:31",
   "date": "2026-12-19"
  }
 }
