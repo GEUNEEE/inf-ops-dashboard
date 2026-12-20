@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-20T10:01:47",
+  "generated_at": "2026-12-20T14:02:04",
   "gross_revenue": 480000,
   "net_profit": 240000,
   "order_count": 2,
@@ -61,10 +61,10 @@
   },
   "by_product": {
     "화장품": {
-      "qty": 118,
-      "order_count": 103,
-      "gross_revenue": 4754500,
-      "net_profit": 3768692,
+      "qty": 119,
+      "order_count": 104,
+      "gross_revenue": 4793000,
+      "net_profit": 3797788,
       "repeat": {
         "buyers": 7,
         "orders": 7
@@ -97,8 +97,8 @@
   "cosmetics_breakdown": {
     "by_option": {
       "단품": {
-        "orders": 103,
-        "units": 118
+        "orders": 104,
+        "units": 119
       }
     },
     "by_channel": {
@@ -108,9 +108,9 @@
         "gross": 880000
       },
       "네이버": {
-        "orders": 67,
-        "units": 76,
-        "gross": 2954000
+        "orders": 68,
+        "units": 77,
+        "gross": 2992500
       },
       "자사몰": {
         "orders": 18,
