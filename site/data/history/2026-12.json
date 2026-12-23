@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-23T00:43:56",
+  "generated_at": "2026-12-23T10:01:50",
   "gross_revenue": 480000,
   "net_profit": 240000,
   "order_count": 2,
@@ -61,20 +61,20 @@
   },
   "by_product": {
     "화장품": {
-      "qty": 152,
-      "order_count": 131,
-      "gross_revenue": 6106150,
-      "net_profit": 4833655,
+      "qty": 178,
+      "order_count": 143,
+      "gross_revenue": 6992650,
+      "net_profit": 5555440,
       "repeat": {
-        "buyers": 8,
-        "orders": 8
+        "buyers": 9,
+        "orders": 9
       }
     },
     "수면영양제": {
-      "qty": 28,
-      "order_count": 19,
-      "gross_revenue": 1339900,
-      "net_profit": 895591
+      "qty": 29,
+      "order_count": 20,
+      "gross_revenue": 1398800,
+      "net_profit": 938691
     },
     "흑염소": {
       "qty": 4,
@@ -97,25 +97,33 @@
   "cosmetics_breakdown": {
     "by_option": {
       "단품": {
-        "orders": 131,
-        "units": 152
+        "orders": 139,
+        "units": 162
+      },
+      "1+1": {
+        "orders": 2,
+        "units": 4
+      },
+      "3+3": {
+        "orders": 2,
+        "units": 12
       }
     },
     "by_channel": {
       "쿠팡": {
-        "orders": 20,
-        "units": 23,
-        "gross": 1012000
+        "orders": 22,
+        "units": 26,
+        "gross": 1144000
       },
       "네이버": {
-        "orders": 86,
-        "units": 99,
-        "gross": 3842150
+        "orders": 89,
+        "units": 103,
+        "gross": 3995150
       },
       "자사몰": {
-        "orders": 23,
-        "units": 28,
-        "gross": 1160000
+        "orders": 30,
+        "units": 47,
+        "gross": 1761500
       },
       "지마켓": {
         "orders": 1,
