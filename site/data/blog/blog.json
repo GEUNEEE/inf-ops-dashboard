@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:33",
+ "generated_at": "2026-12-23T10:45",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -11114,7 +11114,7 @@
    "set": "review_20261223",
    "publish_at": "2026-12-23T16:00",
    "url": "https://blog.naver.com/cnsou1088/224525543041",
-   "title": "크리스마스여자선물 가격대별로 골라봤어요, 30대 동생이 진짜 쓴 것",
+   "title": "크리스마스여자선물 가격대별로 골라 봄, 30대 동생이 진짜 쓴 거",
    "keyword": "크리스마스여자선물",
    "thumb": "data/blog/thumbs/review_20261223_B247_1.jpg",
    "read": null,
@@ -11162,7 +11162,7 @@
    "set": "review_20261223",
    "publish_at": "2026-12-23T18:00",
    "url": "https://blog.naver.com/cnsou1088/224525489188",
-   "title": "40대여성크리스마스선물, 받아보니 서랍행이었던 것과 매일 쓰는 것",
+   "title": "40대여성크리스마스선물, 받아 보니 서랍행이었던 거랑 매일 쓰는 거",
    "keyword": "40대여성크리스마스선물",
    "thumb": "data/blog/thumbs/review_20261223_B248_1.jpg",
    "read": null,
@@ -11210,7 +11210,7 @@
    "set": "review_20261223",
    "publish_at": "2026-12-24T09:00",
    "url": "https://blog.naver.com/cnsou1088/224525497226",
-   "title": "송년선물 마니또 3만원, 작년 꼴찌 하고 올해 고른 다섯 가지",
+   "title": "송년선물 마니또 3만원, 작년 꼴찌 하고 올해 고른 다섯 개",
    "keyword": "송년선물",
    "thumb": "data/blog/thumbs/review_20261223_B249_1.jpg",
    "read": null,
@@ -11258,7 +11258,7 @@
    "set": "review_20261223",
    "publish_at": "2026-12-24T12:00",
    "url": "https://blog.naver.com/cnsou1088/224525505973",
-   "title": "겨울선물세트 엄마랑 나 둘이 쓰려고 직접 묶어봤어요",
+   "title": "겨울선물세트 엄마랑 나 둘이 쓰려고 직접 묶어 봄",
    "keyword": "겨울선물세트",
    "thumb": "data/blog/thumbs/review_20261223_B250_1.jpg",
    "read": null,
@@ -11285,6 +11285,18 @@
    "title": "글리신 영양제 직구 장바구니까지 담았다가, 새벽 2시 반 때문에 다시 세운 기준 4개",
    "keyword": "글리신영양제",
    "thumb": "data/blog/thumbs/review_20261220s_S136_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cakkee9",
+   "post": "B243.md",
+   "set": "review_20261220b",
+   "publish_at": "2026-12-24T12:30",
+   "url": "https://blog.naver.com/cakkee9/224527617555",
+   "title": "연초 선물, 새해 인사 갈 때 들고 갈 거 고민하다 정한 것",
+   "keyword": "연초 선물",
+   "thumb": "data/blog/thumbs/review_20261220b_B243_1.jpg",
    "read": null,
    "ranks": null
   },
@@ -11321,6 +11333,18 @@
    "title": "갱년기 증상 쉰둘 회의실에서 니트 벗고 알았어요, 나한테 온 4가지와 밤 순서",
    "keyword": "갱년기증상",
    "thumb": "data/blog/thumbs/review_20261220s_S137_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cakkee9",
+   "post": "B244.md",
+   "set": "review_20261220b",
+   "publish_at": "2026-12-24T16:30",
+   "url": "https://blog.naver.com/cakkee9/224527621843",
+   "title": "출산 후 기미 그대로라 속상했던 1년, 수유 끝나고 시작한 것",
+   "keyword": "출산 후 기미",
+   "thumb": "data/blog/thumbs/review_20261220b_B244_1.jpg",
    "read": null,
    "ranks": null
   },
@@ -11401,7 +11425,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-23T10:32",
+  "updated_at": "2026-12-23T10:43",
   "prev_snap": "2026-12-22",
   "accounts": {
    "cnsou1088": {
@@ -11632,7 +11656,7 @@
      },
      {
       "date": "2026-12-23",
-      "cv": 23
+      "cv": 24
      }
     ],
     "posts": [
@@ -24283,11 +24307,11 @@
    "2026-12-20": "2026-12-20T21:33",
    "2026-12-21": "2026-12-21T21:46",
    "2026-12-22": "2026-12-22T21:33",
-   "2026-12-23": "2026-12-23T10:32"
+   "2026-12-23": "2026-12-23T10:43"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-23T10:33",
+  "updated_at": "2026-12-23T10:45",
   "date": "2026-12-23"
  }
 }
