@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:22",
+ "generated_at": "2026-12-23T11:34",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -4134,7 +4134,7 @@
    "title": "50대여성선물 큰이모 생신에 홍삼·스카프 실패하고 고른 크림 하나",
    "keyword": "50대여성선물",
    "thumb": "data/blog/thumbs/review_20261125b_B86_1.jpg",
-   "read": 152,
+   "read": 153,
    "like": 1,
    "comment": 0,
    "read_delta": null,
@@ -10180,6 +10180,13 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "평촌피부과 기미",
+     "b": null,
+     "t": 2,
+     "pb": null,
+     "pt": 4
     }
    ]
   },
@@ -10648,6 +10655,13 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "올리브영 장바구니",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -10738,7 +10752,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "선생님 크리스마스 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "학원 선생님 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "피아노 선생님 선물",
+     "b": null,
+     "t": 1,
+     "pb": null,
+     "pt": 1
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -10753,7 +10789,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 4,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "와이프 크리스마스 선물",
+     "b": null,
+     "t": 19,
+     "pb": null,
+     "pt": 20
+    },
+    {
+     "kw": "아내 크리스마스 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "크리스마스 선물 추천",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -10842,7 +10900,15 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "크리스마스 선물 추천",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -10857,7 +10923,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 2,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "송년회 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "송년회 선물교환",
+     "b": null,
+     "t": 18,
+     "pb": null,
+     "pt": 2
+    },
+    {
+     "kw": "3만원 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -10946,7 +11034,22 @@
    "like": 1,
    "comment": 0,
    "read_delta": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "직장인 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "연말 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -10961,7 +11064,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 0,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "일본 기미크림",
+     "b": null,
+     "t": 3,
+     "pb": null,
+     "pt": 3
+    },
+    {
+     "kw": "일본 드럭스토어",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "기미크림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -11050,7 +11175,7 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": null
+   "ranks": []
   },
   {
    "blog_id": "cnsou1088",
@@ -11065,7 +11190,29 @@
    "like": 2,
    "comment": 0,
    "read_delta": 1,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "기미 잡티 레이저 가격",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "기미 레이저",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "잡티 레이저",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -11154,7 +11301,7 @@
    "like": 2,
    "comment": 3,
    "read_delta": null,
-   "ranks": null
+   "ranks": []
   },
   {
    "blog_id": "cnsou1088",
@@ -11169,7 +11316,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 1,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "흑자패치",
+     "b": null,
+     "t": 3,
+     "pb": null,
+     "pt": 6
+    },
+    {
+     "kw": "흑자",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "기미패치",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -11273,7 +11442,29 @@
    "like": 0,
    "comment": 1,
    "read_delta": 0,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "마곡피부과 기미",
+     "b": null,
+     "t": 4,
+     "pb": null,
+     "pt": 4
+    },
+    {
+     "kw": "마곡 피부과",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "기미 토닝",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -11377,7 +11568,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": 0,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "5만원 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "연말 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "5만원대 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -12646,7 +12859,7 @@
    "post": "B247.md",
    "set": "review_20261223",
    "publish_at": "2026-12-23T16:00",
-   "url": "https://blog.naver.com/cnsou1088/224525543041",
+   "url": "https://blog.naver.com/cnsou1088/224527692819",
    "title": "크리스마스여자선물 가격대별로 골라 봄, 30대 동생이 진짜 쓴 거",
    "keyword": "크리스마스여자선물",
    "thumb": "data/blog/thumbs/review_20261223_B247_1.jpg",
@@ -12694,7 +12907,7 @@
    "post": "B248.md",
    "set": "review_20261223",
    "publish_at": "2026-12-23T18:00",
-   "url": "https://blog.naver.com/cnsou1088/224525489188",
+   "url": "https://blog.naver.com/cnsou1088/224527696377",
    "title": "40대여성크리스마스선물, 받아 보니 서랍행이었던 거랑 매일 쓰는 거",
    "keyword": "40대여성크리스마스선물",
    "thumb": "data/blog/thumbs/review_20261223_B248_1.jpg",
@@ -12958,7 +13171,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-23T11:21",
+  "updated_at": "2026-12-23T11:30",
   "prev_snap": "2026-12-22",
   "accounts": {
    "cnsou1088": {
@@ -17210,7 +17423,7 @@
      },
      {
       "date": "2026-12-23",
-      "cv": 39
+      "cv": 40
      }
     ],
     "posts": [
@@ -17955,7 +18168,7 @@
       "log": "224491874940",
       "blog_id": "cakkee9",
       "title": "50대여성선물 큰이모 생신에 홍삼·스카프 실패하고 고른 크림 하나",
-      "read": 152,
+      "read": 153,
       "like": 1,
       "comment": 0,
       "added": "2026-11-25T21:30",
@@ -25543,7 +25756,7 @@
     "224491924024": 33,
     "224491920641": 6,
     "224491877264": 2,
-    "224491874940": 152,
+    "224491874940": 153,
     "224491871181": 19,
     "224491325460": 2,
     "224483516561": 2,
@@ -25840,11 +26053,11 @@
    "2026-12-20": "2026-12-20T21:33",
    "2026-12-21": "2026-12-21T21:46",
    "2026-12-22": "2026-12-22T21:33",
-   "2026-12-23": "2026-12-23T11:21"
+   "2026-12-23": "2026-12-23T11:30"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-23T11:22",
+  "updated_at": "2026-12-23T11:34",
   "date": "2026-12-23"
  }
 }
