@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:01:53",
+  "generated_at": "2026-12-25T10:01:27",
   "current_month": "2026-12",
   "products": [
     {
@@ -1746,13 +1746,13 @@
       },
       "2026-12": {
         "화장품": {
-          "qty": 189,
-          "order_count": 151,
-          "gross_revenue": 7427150,
-          "net_profit": 5889648,
+          "qty": 194,
+          "order_count": 152,
+          "gross_revenue": 7623650,
+          "net_profit": 6048928,
           "repeat": {
-            "buyers": 9,
-            "orders": 9
+            "buyers": 10,
+            "orders": 10
           }
         },
         "수면영양제": {
@@ -2316,8 +2316,8 @@
   "cosmetics_breakdown": {
     "by_option": {
       "단품": {
-        "orders": 1607,
-        "units": 1789
+        "orders": 1608,
+        "units": 1794
       },
       "1+1": {
         "orders": 185,
@@ -2334,9 +2334,9 @@
     },
     "by_channel": {
       "네이버": {
-        "orders": 1567,
-        "units": 1975,
-        "gross": 72273990
+        "orders": 1568,
+        "units": 1980,
+        "gross": 72470490
       },
       "쿠팡": {
         "orders": 75,
@@ -2615,8 +2615,8 @@
     "2026-12": {
       "by_option": {
         "단품": {
-          "orders": 147,
-          "units": 173
+          "orders": 148,
+          "units": 178
         },
         "1+1": {
           "orders": 2,
@@ -2634,9 +2634,9 @@
           "gross": 1144000
         },
         "네이버": {
-          "orders": 97,
-          "units": 114,
-          "gross": 4429650
+          "orders": 98,
+          "units": 119,
+          "gross": 4626150
         },
         "자사몰": {
           "orders": 30,
@@ -2718,8 +2718,8 @@
     }
   ],
   "inventory": {
-    "as_of": "2026-12-24",
-    "data_as_of": "2026-12-24T13:11",
+    "as_of": "2026-12-25",
+    "data_as_of": "2026-12-24T19:52",
     "lead_days": 35,
     "buffer_days": 7,
     "alert_days": 28,
@@ -2730,7 +2730,7 @@
         "base_date": "2026-10-31",
         "base_stock": 3021,
         "deductions": {
-          "orders": 1765,
+          "orders": 1770,
           "other": 180,
           "reserved": 0
         },
@@ -2782,10 +2782,10 @@
           }
         ],
         "reserved": [],
-        "stock": 1076,
+        "stock": 1071,
         "sold": {
-          "count": 1411,
-          "units": 1765
+          "count": 1412,
+          "units": 1770
         },
         "preorders": {
           "count": 0,
@@ -2800,8 +2800,8 @@
         ],
         "estimate": {
           "normal": 19.6,
-          "fast": 26.9,
-          "slow": 14.5,
+          "fast": 26.8,
+          "slow": 14.7,
           "baseline": 13.0,
           "spike": 6.6,
           "days_of_data": 180,
@@ -2811,7 +2811,7 @@
         "stockout": {
           "normal": "2027-02-17",
           "fast": "2027-02-02",
-          "slow": "2027-03-08"
+          "slow": "2027-03-07"
         },
         "gap": null,
         "post_incoming_stockout": "2027-10-30",
@@ -2843,15 +2843,15 @@
             "month": "2026-12",
             "opening": 1265,
             "incoming": 0,
-            "sales": 189,
+            "sales": 194,
             "trial": 0,
             "other": 0,
-            "closing": 1076,
+            "closing": 1071,
             "current": true,
             "preorder_units": 0
           }
         ],
-        "remaining_today_share": 0.544
+        "remaining_today_share": 0.248
       },
       "수면영양제": {
         "vendor": "택배마스터",
@@ -2897,13 +2897,13 @@
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2030-04-28",
-          "fast": "2030-04-28",
+          "normal": "2030-04-29",
+          "fast": "2030-04-29",
           "slow": "2050-05-22"
         },
         "gap": null,
-        "post_incoming_stockout": "2030-04-28",
-        "reorder_by": "2030-03-17",
+        "post_incoming_stockout": "2030-04-29",
+        "reorder_by": "2030-03-18",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2929,7 +2929,7 @@
             "preorder_units": 0
           }
         ],
-        "remaining_today_share": 0.451
+        "remaining_today_share": 0.172
       }
     }
   },
