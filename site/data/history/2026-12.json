@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-27T10:01:51",
+  "generated_at": "2026-12-27T14:01:57",
   "gross_revenue": 480000,
   "net_profit": 240000,
   "order_count": 2,
@@ -71,10 +71,10 @@
       }
     },
     "수면영양제": {
-      "qty": 30,
-      "order_count": 21,
-      "gross_revenue": 1451800,
-      "net_profit": 973270
+      "qty": 32,
+      "order_count": 23,
+      "gross_revenue": 1557800,
+      "net_profit": 1042428
     },
     "흑염소": {
       "qty": 4,
