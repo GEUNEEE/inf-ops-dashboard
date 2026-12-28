@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:18:04",
+  "generated_at": "2026-12-28T20:19:08",
   "current_month": "2026-12",
   "products": [
     {
@@ -2782,7 +2782,7 @@
           }
         ],
         "reserved": [],
-        "stock": 1012,
+        "stock": 6042,
         "sold": {
           "count": 1456,
           "units": 1829
@@ -2800,8 +2800,8 @@
         ],
         "estimate": {
           "normal": 20.9,
-          "fast": 28.1,
-          "slow": 16.1,
+          "fast": 23.7,
+          "slow": 18.5,
           "baseline": 15.0,
           "spike": 5.9,
           "days_of_data": 184,
@@ -2809,9 +2809,9 @@
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2027-02-14",
-          "fast": "2027-02-02",
-          "slow": "2027-03-01"
+          "normal": "2027-10-13",
+          "fast": "2027-09-09",
+          "slow": "2027-11-20"
         },
         "gap": null,
         "post_incoming_stockout": "2027-10-13",
@@ -2846,7 +2846,7 @@
             "sales": 253,
             "trial": 0,
             "other": 0,
-            "closing": 1012,
+            "closing": 6042,
             "current": true,
             "preorder_units": 0
           }
