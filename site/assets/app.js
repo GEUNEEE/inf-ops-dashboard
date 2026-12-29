@@ -71,6 +71,55 @@
     return parseInt(ym.slice(5), 10) + '월';
   }
 
+  // ── 연도·월 필터 (2026-12-29 사용자 지시) ─────────────────────────────────
+  // 선택값: '' = 전체 / 'Y2026' = 그 해 전체 / '2026-12' = 그 달
+  // 화면: 1행 [전체][최신연도][그 해 월들…], 2행부터 [이전연도][그 해 월들…]
+  function isYearSel(v) { return /^Y\d{4}$/.test(v || ''); }
+  function inSel(m, sel) {
+    if (!sel) return true;
+    if (isYearSel(sel)) return String(m || '').startsWith(sel.slice(1) + '-');
+    return m === sel;
+  }
+  function monthsOfSel(sel, months) { return (months || []).filter(m => inSel(m, sel)); }
+  // 그 해가 데이터 전 기간을 다 덮으면(지금 2026처럼) 전체 집계값을 그대로 써도 정확
+  function selCoversAll(sel, months) {
+    return !sel || (isYearSel(sel) && (months || []).length > 0 && monthsOfSel(sel, months).length === months.length);
+  }
+  function selLabel(sel) {
+    if (!sel) return '전체 기간';
+    return isYearSel(sel) ? sel.slice(1) + '년' : monthLabel(sel);
+  }
+  function filterYears(months) {
+    const ys = new Set((months || []).map(m => m.slice(0, 4)));
+    const now = new Date();
+    ys.add(String(now.getFullYear()));
+    if (now.getMonth() === 11) ys.add(String(now.getFullYear() + 1));  // 12월엔 다음 해 버튼 미리
+    return [...ys].sort().reverse();
+  }
+  function filterChipsHTML(months, sel) {
+    const cur = sel || '';
+    const chip = (v, txt, cls) =>
+      `<button class="filter-chip${cls || ''}${v === cur ? ' active' : ''}" data-month="${v}">${txt}</button>`;
+    return filterYears(months).map((y, i) =>
+      `<div class="fy-row">${i === 0 ? chip('', '전체') : '<span class="fy-gap"></span>'}${chip('Y' + y, y + '년', ' fy-year')}`
+      + (months || []).filter(m => m.startsWith(y + '-')).sort().reverse().map(m => chip(m, monthLabel(m))).join('')
+      + '</div>').join('');
+  }
+  // 월별 객체들을 더함 (숫자는 합, 배열은 중복 없이 합침, 객체는 재귀)
+  function sumObjs(list) {
+    const out = {};
+    const add = (dst, src) => {
+      for (const [k, v] of Object.entries(src || {})) {
+        if (typeof v === 'number') dst[k] = (dst[k] || 0) + v;
+        else if (Array.isArray(v)) dst[k] = [...new Set((dst[k] || []).concat(v))];
+        else if (v && typeof v === 'object') { dst[k] = dst[k] || {}; add(dst[k], v); }
+        else if (!(k in dst)) dst[k] = v;
+      }
+    };
+    list.forEach(o => add(out, o));
+    return out;
+  }
+
   // ── KPI ───────────────────────────────────────────────────────────────────
   function updateKPIs(r, f) {
     set('kpi-revenue',    money(r.gross_revenue));
@@ -112,6 +161,13 @@
       rate = totalRev ? op / totalRev : 0;
       const lastKey = Object.keys(pa.monthly || {}).sort().pop();
       cumulative = lastKey ? (pa.monthly[lastKey].cumulative_profit || 0) : 0;
+    } else if (isYearSel(month)) {
+      const ks = monthsOfSel(month, Object.keys(pa.monthly || {}).sort());
+      const es = ks.map(k => pa.monthly[k]);
+      op = es.reduce((s, e) => s + (e.operating_profit || 0), 0);
+      const yRev = es.reduce((s, e) => s + (e.gross_revenue || 0), 0);
+      rate = yRev ? op / yRev : 0;
+      cumulative = ks.length ? (pa.monthly[ks[ks.length - 1]].cumulative_profit || 0) : 0;
     } else {
       const m = (pa.monthly || {})[month] || {};
       op         = m.operating_profit      || 0;
@@ -125,9 +181,10 @@
     if (oe) oe.style.color = op > 0 ? '#3B6D11' : op < 0 ? '#A32D2D' : '';
     const ce = el('kpi-cumulative');
     if (ce) ce.style.color = cumulative > 0 ? '#3B6D11' : cumulative < 0 ? '#A32D2D' : '';
-    set('kpi-op-profit-sub',  month ? monthLabel(month) + ' 기준' : '전체 합계');
-    set('kpi-op-rate-sub',    month ? '' : '전체 평균');
-    set('kpi-cumulative-sub', month ? month + '까지 누계' : '전체 누계');
+    const yr = isYearSel(month);
+    set('kpi-op-profit-sub',  month ? selLabel(month) + (yr ? ' 합계' : ' 기준') : '전체 합계');
+    set('kpi-op-rate-sub',    month ? (yr ? selLabel(month) + ' 평균' : '') : '전체 평균');
+    set('kpi-cumulative-sub', month ? (yr ? month.slice(1) + '년 말' : month) + '까지 누계' : '전체 누계');
   }
 
   // 재구매 (사용자 확정 2026-11-02): 월 표 하단에 조그만 글씨로 "재구매 N명 · M건" (같은 구매자가 같은 제품을 이전에 주문한 경우, 없으면 생략)
@@ -166,8 +223,10 @@
   }
 
   // ── 전체 기간 집계 ─────────────────────────────────────────────────────────
-  async function buildAllTimeData() {
-    const months = (gData.trends || {}).months || [];
+  async function buildAllTimeData(monthsArg) {
+    const allMonths = (gData.trends || {}).months || [];
+    const months = monthsArg || allMonths;
+    const partial = !!monthsArg && months.length !== allMonths.length;  // 연도 일부만: 정산액은 월별 값 합
     await Promise.all(months.map(async m => {
       if (!hCache[m]) {
         try { hCache[m] = await fetchData('data/history/' + m + '.json'); }
@@ -197,6 +256,11 @@
       }
     }
     for (const d of Object.values(infMap)) {
+      if (partial) {
+        d.cumulative_qty = d.is_general ? null : d.qty;
+        d.unit_price     = d.is_general ? undefined : tierPrice(d.qty);
+        continue;
+      }
       if (!d.is_general) {
         d.cumulative_qty = d.qty;
         d.unit_price     = tierPrice(d.qty);
@@ -242,10 +306,8 @@
   function renderFilterButtons(months) {
     const c = el('month-filter');
     if (!c) return;
-    const sorted = months.slice().sort().reverse();
-    c.innerHTML = [''].concat(sorted).map((m, i) =>
-      `<button class="filter-chip${i === 0 ? ' active' : ''}" data-month="${m}">${m ? monthLabel(m) : '전체'}</button>`
-    ).join('');
+    c.classList.add('fy');
+    c.innerHTML = filterChipsHTML(months, '');
     c.addEventListener('click', e => {
       const btn = e.target.closest('.filter-chip');
       if (btn) selectMonth(btn);
@@ -255,8 +317,12 @@
   async function selectMonth(btn) {
     document.querySelectorAll('#month-filter .filter-chip').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
-    const month = btn.dataset.month;
     const pa = (gData || {}).profit_analysis || null;
+    const allM = ((gData || {}).trends || {}).months || [];
+    let month = btn.dataset.month;
+    if (selCoversAll(month, allM)) month = '';  // 그 해 = 전 기간이면 전체와 같은 값
+
+    if (isYearSel(month)) { await renderGoatYear(month, pa); return; }
 
     if (!month) {
       // 전체 모드: 즉시 현재월 표시 후 누적 업데이트
@@ -318,6 +384,44 @@
     renderStoreSplit(month);
     renderManualSales(month, h);
     renderInventory(month);
+  }
+
+  // 흑염소 탭 연도 선택 (그 해가 전 기간 중 일부일 때): 월별 값을 그 해만 합산
+  async function renderGoatYear(sel, pa) {
+    const allM = ((gData || {}).trends || {}).months || [];
+    const ym = monthsOfSel(sel, allM);
+    await Promise.all(ym.map(async m => {
+      if (!hCache[m]) { try { hCache[m] = await fetchData('data/history/' + m + '.json'); } catch (e) { console.warn('[연도] 로드 실패:', m); } }
+    }));
+    const hs = ym.map(m => hCache[m]).filter(Boolean);
+    const { revenue, infMap } = await buildAllTimeData(ym);
+    const mfs = ym.map(m => (gData.mail_funnel_by_month || {})[m] || {});
+    const sum = k => mfs.reduce((s, x) => s + (x[k] || 0), 0);
+    const sent = sum('sent');
+    const f = { total_sent: sent, replied: sum('replied'), meeting_total: sum('meeting'), exp_total: sum('exp'), ad_total: sum('ad') };
+    f.reply_rate = sent ? f.replied / sent : 0; f.exp_rate = sent ? f.exp_total / sent : 0; f.ad_rate = sent ? f.ad_total / sent : 0;
+    updateKPIs(revenue, f);
+    setKPISubs(revenue, f);
+    renderProfitKPIs(pa, sel);
+    renderFunnelBars(f);
+    const cm = (gData || {}).current_month;
+    const lastH = hs[hs.length - 1];
+    renderDonutChart((!lastH || ym.includes(cm)) ? (gData.inf_status || {}) : (lastH.inf_status || {}));
+    renderInfluencerGrid(buildAllTimeSummary(infMap, gData.settlement_summary || {}), null);
+    // 기여수익 표: 그 해 월별 history를 하나로 합쳐 월별 모드 계산을 그대로 사용
+    const merged = hs.length ? {
+      unit_count: hs.reduce((s, h) => s + (h.unit_count || 0), 0),
+      labor_qty:  hs.reduce((s, h) => s + ((h.labor_qty != null) ? h.labor_qty : (h.unit_count || 0)), 0),
+      labor_cost: hs.reduce((s, h) => s + ((h.labor_cost != null) ? h.labor_cost : ((h.labor_qty != null ? h.labor_qty : (h.unit_count || 0)) * 10000)), 0),
+      labor_basis: hs.some(h => String(h.labor_basis || '').startsWith('store_')) ? 'store_A' : '',
+      influencers: sumObjs(hs.map(h => h.influencers || {})),
+      manual_sales: [].concat(...hs.map(h => h.manual_sales || [])),
+    } : null;
+    if (merged) for (const [n, d] of Object.entries(merged.influencers)) d.is_general = hs.some(h => ((h.influencers || {})[n] || {}).is_general);
+    renderContribTable(pa, sel, merged || { unit_count: 0, influencers: {}, manual_sales: [] }, gData.settlement_summary);
+    renderStoreSplit(sel);
+    renderManualSales(sel);
+    renderInventory(sel);
   }
 
   // ── 메인 초기화 ────────────────────────────────────────────────────────────
@@ -826,7 +930,7 @@
         let sponsorCost = d.sponsor_cost_this_month || 0;
         if (!sponsorCost) {
           const expMonths = (ss[name] || {})['체험월목록'] || [];
-          sponsorCost = expMonths.filter(m => m === month).length * 40000;
+          sponsorCost = expMonths.filter(m => inSel(m, month)).length * 40000;
         }
         const grossRev = qty * (isGen ? GROSS_PRICE_GEN : GROSS_PRICE_INF);
         const contribution = grossRev - qty * COGS - settlementAmt - sponsorCost;
@@ -867,7 +971,7 @@
     const totalContrib   = items.reduce((s, i) => s + (i.contribution || 0), 0);
     const totalSponsor   = items.reduce((s, i) => s + (i.sponsorCost || 0), 0);
     const totalSettlement = items.reduce((s, i) => s + (i.settlement || 0), 0);
-    const laborLabel     = month ? monthLabel(month) : '전체 누적';
+    const laborLabel     = month ? selLabel(month) : '전체 누적';
     const laborBasisTxt  = laborStoreOnly
       ? (month ? `초방리농장 판매 ${laborQty}개 × ₩10,000 · 슬립케어랩 판매분 미적용`
                : `${laborQty}개 × ₩10,000 · 2026-07부터 초방리농장 판매분만`)
@@ -1087,10 +1191,8 @@
 
     renderInvMonth(key, month);
     const fc = q('filter');
-    if (fc) fc.innerHTML = months.length
-      ? [''].concat(months.slice().reverse()).map(m =>
-          `<button class="filter-chip${(m || null) === (month || null) ? ' active' : ''}" data-month="${m}">${m ? monthLabel(m) : '전체'}</button>`).join('')
-      : '';
+    if (fc) { fc.classList.add('fy'); fc.innerHTML = months.length ? filterChipsHTML(months, month) : ''; }
+    const isY = isYearSel(month), allSel = selCoversAll(month, months);
 
 
     const cc = q('chartcard'), tc = q('tablecard');
@@ -1106,15 +1208,15 @@
     if (cc) cc.classList.remove('hidden');
     if (tc) tc.classList.remove('hidden');
 
-    const sel = month ? [month] : months;
+    const sel = monthsOfSel(month, months);
     let totQty = 0, totRev = 0, totOrd = 0, totProfit = 0;
     sel.forEach(m => { const d = bpm[m][key] || {}; totQty += d.qty || 0; totRev += d.gross_revenue || 0; totOrd += d.order_count || 0; totProfit += d.net_profit || 0; });
-    const scope = month ? monthLabel(month) : '전체 기간';
+    const scope = selLabel(month);
     q('rev').textContent = totRev ? money(totRev) : (totQty ? '집계예정' : '—');
     q('qty').textContent = totQty + '개';
     q('ord').textContent = totOrd + '건';
     q('rev-sub').textContent = scope;
-    q('qty-sub').textContent = month ? scope : ('월평균 ' + Math.round(totQty / months.length) + '개');
+    q('qty-sub').textContent = (month && !isY) ? scope : ((isY ? scope + ' · ' : '') + '월평균 ' + (sel.length ? Math.round(totQty / sel.length) : 0) + '개');
     q('ord-sub').textContent = scope;
     const pf = q('profit');
     if (pf) {
@@ -1123,7 +1225,7 @@
       const ps = q('profit-sub'); if (ps) ps.textContent = scope;
     }
 
-    const body = months.map(m => {
+    const body = (isY ? sel : months).map(m => {
       const d = bpm[m][key] || {};
       const cur = (m === month) ? ' class="fmonth-cur"' : '';
       return `<tr${cur}><td>${monthLabel(m)}${m === month ? ' ★' : ''}${repeatNote(d.repeat)}</td><td>${d.qty || 0}개</td><td>${d.order_count || 0}건</td><td>${d.gross_revenue ? money(d.gross_revenue) : '-'}</td><td style="color:#3B6D11">${d.net_profit ? money(d.net_profit) : '-'}</td></tr>`;
@@ -1133,7 +1235,9 @@
     // 화장품 외 제품(수면영양제 등) 체험단 안내 — 월별 표 하단 (화장품은 아래 옵션/채널 카드 하단에 표시)
     const tn = q('trialnote');
     if (tn) {
-      const ptSrc = month ? (((gData || {}).product_trials_by_month || {})[month] || {}) : ((gData || {}).product_trials || {});
+      const ptbm = (gData || {}).product_trials_by_month || {};
+      const ptSrc = allSel ? ((gData || {}).product_trials || {})
+        : isY ? sumObjs(sel.map(m => ptbm[m] || {})) : (ptbm[month] || {});
       const pt = (key === '화장품') ? null : (ptSrc[key] || null);
       tn.innerHTML = (pt && (pt.order_nos || pt.orders) > 0)
         ? `<div style="font-size:10px;color:var(--text3);margin-top:10px;line-height:1.5">🧪 체험단 ${pt.order_nos || pt.orders}건${(pt.buyers && pt.buyers.length) ? ` (${pt.buyers.join(', ')})` : ''}<br>매출 ${money(pt.gross || 0)} 포함 · 수익 제외</div>`
@@ -1144,10 +1248,11 @@
     const cosCard = q('cosmetics');
     if (cosCard) {
       const cb = (key !== '화장품') ? {}
-        : month ? (((gData || {}).cosmetics_breakdown_by_month || {})[month] || {})
-                : ((gData || {}).cosmetics_breakdown || {});
+        : allSel ? ((gData || {}).cosmetics_breakdown || {})
+        : isY ? sumObjs(sel.map(m => ((gData || {}).cosmetics_breakdown_by_month || {})[m] || {}))
+        : (((gData || {}).cosmetics_breakdown_by_month || {})[month] || {});
       const cscope = q('cosmetics-scope');
-      if (cscope) cscope.textContent = `(${month ? monthLabel(month) : '전체 기간'})`;
+      if (cscope) cscope.textContent = `(${selLabel(month)})`;
       const byOpt = cb.by_option || {}, byCh = cb.by_channel || {};
       const optKeys = Object.keys(byOpt), chKeys = Object.keys(byCh);
       if (optKeys.length || chKeys.length) {
@@ -1217,10 +1322,8 @@
     const c = el('summary-month-filter');
     if (!c) return;
     const bpm = ((gData || {}).trends || {}).by_product_by_month || {};
-    const months = Object.keys(bpm).sort().reverse();
-    c.innerHTML = [''].concat(months).map(m =>
-      `<button class="filter-chip${(m || null) === _sumMonth ? ' active' : ''}" data-month="${m}">${m ? monthLabel(m) : '전체'}</button>`
-    ).join('');
+    c.classList.add('fy');
+    c.innerHTML = filterChipsHTML(Object.keys(bpm).sort(), _sumMonth);
     c.onclick = e => {
       const btn = e.target.closest('.filter-chip');
       if (!btn) return;
@@ -1240,7 +1343,7 @@
 
     const agg = {};
     prods.forEach(p => { agg[p.key] = { qty: 0, rev: 0, ord: 0, prof: 0, active: false }; });
-    const scanMonths = month ? [month] : Object.keys(bpm);
+    const scanMonths = monthsOfSel(month, Object.keys(bpm));
     scanMonths.forEach(m => {
       const md = bpm[m] || {};
       Object.keys(md).forEach(k => {
@@ -1257,14 +1360,13 @@
     // 흑염소 수익(정산모델, 스냅샷 top-level) + 그 외 제품 수익(by_product net_profit)
     let baseProfit;
     if (month) {
-      const idx = (trends.months || []).indexOf(month);
-      baseProfit = idx >= 0 ? ((trends.net_profit || [])[idx] || 0) : 0;
+      baseProfit = (trends.months || []).reduce((s, m, i) => s + (inSel(m, month) ? ((trends.net_profit || [])[i] || 0) : 0), 0);
     } else {
       baseProfit = (trends.net_profit || []).reduce((s, v) => s + (v || 0), 0);
     }
     const totalProfit = baseProfit + order.reduce((s, k) => s + (agg[k].prof || 0), 0);
     const activeCnt  = order.filter(k => agg[k].active).length;
-    const scopeLabel = month ? monthLabel(month) : '전체 기간';
+    const scopeLabel = selLabel(month);
     renderInventory();
 
     set('summary-scope-label', '· ' + scopeLabel);
@@ -1272,7 +1374,7 @@
     set('sum-units',   totalUnits + '개');
     set('sum-profit',  money(totalProfit));
     set('sum-revenue-sub', totalOrders + '건 주문 · ' + scopeLabel);
-    set('sum-units-sub',   activeCnt + '개 제품' + (month ? ' 판매' : ' 판매중'));
+    set('sum-units-sub',   activeCnt + '개 제품' + ((month && !isYearSel(month)) ? ' 판매' : ' 판매중'));
     set('sum-profit-sub',  (totalProfit > 0 ? '흑자' : totalProfit < 0 ? '적자' : '') + ' · ' + scopeLabel);
     const pe = el('sum-profit'); if (pe) pe.style.color = totalProfit > 0 ? '#3B6D11' : totalProfit < 0 ? '#A32D2D' : '';
     // 추이 차트는 Summary 탭이 보이는 시점(switchTab)에 전체 기간 기준으로 생성한다
@@ -1360,7 +1462,7 @@
     const sig = invSig(d);
     const e = d.estimate;
     // 수동 보정 내역은 그 보정이 들어간 달을 골랐을 때만 표시 ('전체'·다른 달에는 재고 숫자만 — 2026-12-16 사용자 지시)
-    const _oo = month ? (d.other_out || []).filter(o => String(o.date || '').slice(0, 7) === month) : [];
+    const _oo = month ? (d.other_out || []).filter(o => inSel(String(o.date || '').slice(0, 7), month)) : [];
     const otherSum = _oo.reduce((s, o) => s + (o.qty || 0), 0);
     const otherMemo = _oo.map(o => `${o.memo || '기타'} ${o.qty}`).join(', ');
     const resSum = (d.reserved || []).reduce((s, r) => s + (r.qty || 0), 0);
@@ -1420,7 +1522,7 @@
     if (!host) return;
     const d = (((gData || {}).inventory || {}).products || {})[key];
     const led = (d && d.monthly) || [];
-    const rows = led.filter(r => !month || r.month === month);
+    const rows = led.filter(r => inSel(r.month, month));
     if (!rows.length) { host.innerHTML = ''; return; }
     const n = v => (v || 0).toLocaleString();
     const minus = v => v ? `<span style="color:#C62828">-${n(v)}</span>` : '-';
@@ -1545,10 +1647,10 @@
     const stores = (gData || {}).stores || { A: '초방리농장', B: '슬립케어랩' };
 
     let data = {};
-    if (month) {
+    if (month && !isYearSel(month)) {
       data = JSON.parse(JSON.stringify(bsm[month] || {}));
     } else {
-      Object.values(bsm).forEach(md => Object.keys(md).forEach(s => {
+      Object.keys(bsm).filter(m => inSel(m, month)).map(m => bsm[m]).forEach(md => Object.keys(md).forEach(s => {
         data[s] = data[s] || { qty: 0, order_count: 0, gross_revenue: 0 };
         data[s].qty += md[s].qty || 0; data[s].order_count += md[s].order_count || 0; data[s].gross_revenue += md[s].gross_revenue || 0;
       }));
@@ -1570,7 +1672,8 @@
     const card = el('manual-sales-card');
     const body = el('manual-sales-body');
     if (!card || !body) return;
-    const list = month ? ((h || hCache[month] || {}).manual_sales || []) : ((gData || {}).manual_sales || []);
+    const list = isYearSel(month) ? ((gData || {}).manual_sales || []).filter(ms => inSel(ms.month, month))
+      : month ? ((h || hCache[month] || {}).manual_sales || []) : ((gData || {}).manual_sales || []);
     if (!list.length) { card.classList.add('hidden'); return; }
     card.classList.remove('hidden');
     const rows = list.map(ms => `<tr>
