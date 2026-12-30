@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:09",
+ "generated_at": "2026-12-30T21:26",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -9741,10 +9741,10 @@
    "title": "기미 잡티 레이저 가격 상담 받고 다시 계산한 것, 회당 말고 총액으로 본 후기",
    "keyword": "기미 잡티 레이저 가격",
    "thumb": "data/blog/thumbs/review_20261212_B186_1.jpg",
-   "read": 113,
+   "read": 114,
    "like": 2,
    "comment": 0,
-   "read_delta": 3,
+   "read_delta": 4,
    "ranks": [
     {
      "kw": "기미 잡티 레이저 가격",
@@ -14140,6 +14140,54 @@
    "thumb": "data/blog/thumbs/review_20261231_night_B297_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B302.md",
+   "set": "review_20270101_night",
+   "publish_at": "2027-01-01T09:00",
+   "url": "https://blog.naver.com/cnsou1088/224537177783",
+   "title": "기미잡티크림 상자 뒷면부터 읽고 고른 기준, 새해 첫날 작년 크림 네 통 꺼내 보고 정한 것",
+   "keyword": "기미잡티크림",
+   "thumb": "data/blog/thumbs/review_20270101_night_B302_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B303.md",
+   "set": "review_20270101_night",
+   "publish_at": "2027-01-01T12:00",
+   "url": "https://blog.naver.com/cnsou1088/224537181889",
+   "title": "톤업크림추천 가격대별 조합 1만~7만 원 정리, 새해 첫날 시댁에서 네 시까지 안 무너진 방법",
+   "keyword": "톤업크림추천",
+   "thumb": "data/blog/thumbs/review_20270101_night_B303_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B304.md",
+   "set": "review_20270101_night",
+   "publish_at": "2027-01-01T16:00",
+   "url": "https://blog.naver.com/cnsou1088/224537185528",
+   "title": "겨울보습크림 로션 말고 크림으로 바꾼 이유, 새해 해돋이 다녀와서 볼이 하얗게 일어난 날",
+   "keyword": "겨울보습크림",
+   "thumb": "data/blog/thumbs/review_20270101_night_B304_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B305.md",
+   "set": "review_20270101_night",
+   "publish_at": "2027-01-01T18:00",
+   "url": "https://blog.naver.com/cnsou1088/224537188188",
+   "title": "눈밑기미 다크서클이랑 구분하는 법과 바꾼 습관 세 가지, 새해 첫날 조카 질문에 멈칫한 날",
+   "keyword": "눈밑기미",
+   "thumb": "data/blog/thumbs/review_20270101_night_B305_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -14182,7 +14230,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-30T21:09",
+  "updated_at": "2026-12-30T21:26",
   "prev_snap": "2026-12-29",
   "accounts": {
    "cnsou1088": {
@@ -14441,7 +14489,7 @@
      },
      {
       "date": "2026-12-30",
-      "cv": 57
+      "cv": 58
      }
     ],
     "posts": [
@@ -14823,11 +14871,11 @@
       "log": "224508889805",
       "blog_id": "cnsou1088",
       "title": "기미 잡티 레이저 가격 상담 받고 다시 계산한 것, 회당 말고 총액으로 본 후기",
-      "read": 113,
+      "read": 114,
       "like": 2,
       "comment": 0,
       "added": "2026-12-13T09:00",
-      "delta": 3,
+      "delta": 4,
       "url": "https://blog.naver.com/cnsou1088/224508889805"
      },
      {
@@ -27279,7 +27327,7 @@
     "224508897552": 30,
     "224508895287": 21,
     "224508892937": 63,
-    "224508889805": 113,
+    "224508889805": 114,
     "224508886920": 50,
     "224508883894": 51,
     "224508881490": 135,
@@ -27428,11 +27476,11 @@
    "2026-12-27": "2026-12-27T21:30",
    "2026-12-28": "2026-12-28T21:35",
    "2026-12-29": "2026-12-29T21:35",
-   "2026-12-30": "2026-12-30T21:09"
+   "2026-12-30": "2026-12-30T21:26"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-30T21:09",
+  "updated_at": "2026-12-30T21:26",
   "date": "2026-12-30"
  }
 }
