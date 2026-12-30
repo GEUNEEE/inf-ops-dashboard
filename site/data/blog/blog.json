@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:02",
+ "generated_at": "2026-12-30T21:09",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -14128,6 +14128,18 @@
    "thumb": "data/blog/thumbs/review_20261231_night_B296_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B297.md",
+   "set": "review_20261231_night",
+   "publish_at": "2026-12-31T18:00",
+   "url": "https://blog.naver.com/cnsou1088/224537169254",
+   "title": "멜라닌 늘어나는 이유 세 가지와 생활에서 바꾼 것 총정리, 걸어서 출근한 1년 사진 비교",
+   "keyword": "멜라닌",
+   "thumb": "data/blog/thumbs/review_20261231_night_B297_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -14170,7 +14182,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-30T21:01",
+  "updated_at": "2026-12-30T21:09",
   "prev_snap": "2026-12-29",
   "accounts": {
    "cnsou1088": {
@@ -27416,11 +27428,11 @@
    "2026-12-27": "2026-12-27T21:30",
    "2026-12-28": "2026-12-28T21:35",
    "2026-12-29": "2026-12-29T21:35",
-   "2026-12-30": "2026-12-30T21:01"
+   "2026-12-30": "2026-12-30T21:09"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-30T21:02",
+  "updated_at": "2026-12-30T21:09",
   "date": "2026-12-30"
  }
 }
