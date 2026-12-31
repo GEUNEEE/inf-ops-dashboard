@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:28",
+ "generated_at": "2026-12-31T12:34",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -12085,6 +12085,18 @@
    "ranks": null
   },
   {
+   "blog_id": "qxcoik9423",
+   "post": "D140.md",
+   "set": "review_20261230_night",
+   "publish_at": "2027-01-01T12:10",
+   "url": "https://blog.naver.com/qxcoik9423/224537938587",
+   "title": "송년회다이어트, 안주 안 먹고 술만 마셨는데 왜 1kg 늘었을까? 다시 세운 기준 4가지",
+   "keyword": "송년회다이어트",
+   "thumb": "data/blog/thumbs/review_20261230_night_D140_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
    "blog_id": "cnsou1088",
    "post": "B304.md",
    "set": "review_20270101_night",
@@ -12245,7 +12257,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-31T12:27",
+  "updated_at": "2026-12-31T12:33",
   "prev_snap": "2026-12-30",
   "accounts": {
    "cnsou1088": {
@@ -25709,11 +25721,11 @@
    "2026-12-28": "2026-12-28T21:35",
    "2026-12-29": "2026-12-29T21:35",
    "2026-12-30": "2026-12-30T21:30",
-   "2026-12-31": "2026-12-31T12:27"
+   "2026-12-31": "2026-12-31T12:33"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-31T12:28",
+  "updated_at": "2026-12-31T12:34",
   "date": "2026-12-31"
  }
 }
