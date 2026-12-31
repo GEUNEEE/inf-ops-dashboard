@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:34",
+ "generated_at": "2026-12-31T12:54",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -3941,7 +3941,7 @@
    "title": "“굶는 게 답” 김명민다이어트 기사 보고 작년 2주 굶기가 떠올랐어",
    "keyword": "김명민다이어트",
    "thumb": "data/blog/thumbs/review_20261127d_D63_1.jpg",
-   "read": 118,
+   "read": 119,
    "like": 0,
    "comment": 0,
    "read_delta": null,
@@ -7807,6 +7807,13 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "엑스트라버진",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -7931,7 +7938,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "공복올리브오일",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "올리브오일",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "아침식사",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "oileeoil",
@@ -8067,6 +8096,13 @@
     },
     {
      "kw": "올리브오일추천",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "스페인올리브오일추천",
      "b": null,
      "t": null,
      "pb": null,
@@ -10680,6 +10716,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "부천 기미",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "레티놀 따가움",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -10777,6 +10827,13 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "새해선물 추천",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -10860,7 +10917,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "약국크림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "약국 보습크림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "겨울 가려움",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -10949,6 +11028,20 @@
      "t": null,
      "pb": null,
      "pt": null
+    },
+    {
+     "kw": "연말선물추천 5만원",
+     "b": null,
+     "t": 9,
+     "pb": null,
+     "pt": 10
+    },
+    {
+     "kw": "연말선물추천",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
     }
    ]
   },
@@ -11032,7 +11125,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "일산피부과 기미",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "일산 기미",
+     "b": null,
+     "t": 7,
+     "pb": null,
+     "pt": 6
+    },
+    {
+     "kw": "부부 기미",
+     "b": null,
+     "t": 1,
+     "pb": null,
+     "pt": 3
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -11114,7 +11229,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": []
+   "ranks": [
+    {
+     "kw": "시누이선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": 5
+    },
+    {
+     "kw": "시누이 크리스마스 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "시댁 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -11196,7 +11333,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "다이소 크리스마스 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "마니또 선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "크리스마스 교환선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -11278,7 +11437,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "미백세럼",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "기미세럼",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "세럼 바르는 순서",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -11338,7 +11519,29 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "올리브영 톤업크림",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    },
+    {
+     "kw": "톤업크림 추천",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": 28
+    },
+    {
+     "kw": "톤업크림 회색",
+     "b": null,
+     "t": 1,
+     "pb": null,
+     "pt": 1
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -11398,7 +11601,15 @@
    "like": 0,
    "comment": 0,
    "read_delta": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "올리브영 연말선물",
+     "b": null,
+     "t": null,
+     "pb": null,
+     "pt": null
+    }
+   ]
   },
   {
    "blog_id": "cnsou1088",
@@ -11458,7 +11669,7 @@
    "like": 1,
    "comment": 0,
    "read_delta": null,
-   "ranks": null
+   "ranks": []
   },
   {
    "blog_id": "cnsou1088",
@@ -11469,10 +11680,10 @@
    "title": "피임약기미 3년째 윗입술 위가 거뭇해진 기록, 약은 그대로 두고 연말까지 바꾼 3가지",
    "keyword": "피임약기미",
    "thumb": "data/blog/thumbs/review_20261220_B232_1.jpg",
-   "read": 4,
+   "read": 5,
    "like": 1,
    "comment": 1,
-   "read_delta": 0,
+   "read_delta": 1,
    "ranks": null
   },
   {
@@ -11979,7 +12190,7 @@
    "title": "기미주근깨크림 코 주근깨·볼 기미 나눠서 비교, 송년회 단체사진 보고 하나로 줄인 것",
    "keyword": "기미주근깨크림",
    "thumb": "data/blog/thumbs/review_20261231_night_B294_1.jpg",
-   "read": 1,
+   "read": 3,
    "like": 0,
    "comment": 0,
    "read_delta": null,
@@ -12109,6 +12320,18 @@
    "ranks": null
   },
   {
+   "blog_id": "qxcoik9423",
+   "post": "D145.md",
+   "set": "review_20270101_night",
+   "publish_at": "2027-01-01T16:10",
+   "url": "https://blog.naver.com/qxcoik9423/224537946485",
+   "title": "아침 공복 올리브오일, 새해 첫날 숟가락 들었다가 기사 두 개 읽고 시간을 바꾼 이유",
+   "keyword": "아침공복올리브오일",
+   "thumb": "data/blog/thumbs/review_20270101_night_D145_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
    "blog_id": "cnsou1088",
    "post": "B305.md",
    "set": "review_20270101_night",
@@ -12117,6 +12340,18 @@
    "title": "눈밑기미 다크서클이랑 구분하는 법과 바꾼 습관 세 가지, 새해 첫날 조카 질문에 멈칫한 날",
    "keyword": "눈밑기미",
    "thumb": "data/blog/thumbs/review_20270101_night_B305_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "qxcoik9423",
+   "post": "D146.md",
+   "set": "review_20270101_night",
+   "publish_at": "2027-01-01T18:10",
+   "url": "https://blog.naver.com/qxcoik9423/224537949080",
+   "title": "올리브유 고르는 법 6가지, 새해 첫날 엄마가 받아 온 1.5L 두 병 보고 정리했어",
+   "keyword": "올리브유고르는법",
+   "thumb": "data/blog/thumbs/review_20270101_night_D146_1.jpg",
    "read": null,
    "ranks": null
   },
@@ -12257,7 +12492,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-31T12:33",
+  "updated_at": "2026-12-31T12:51",
   "prev_snap": "2026-12-30",
   "accounts": {
    "cnsou1088": {
@@ -12520,7 +12755,7 @@
      },
      {
       "date": "2026-12-31",
-      "cv": 26
+      "cv": 29
      }
     ],
     "posts": [
@@ -12539,7 +12774,7 @@
       "log": "224537150783",
       "blog_id": "cnsou1088",
       "title": "기미주근깨크림 코 주근깨·볼 기미 나눠서 비교, 송년회 단체사진 보고 하나로 줄인 것",
-      "read": 1,
+      "read": 3,
       "like": 0,
       "comment": 0,
       "added": "2026-12-31T09:00",
@@ -12638,11 +12873,11 @@
       "log": "224525562261",
       "blog_id": "cnsou1088",
       "title": "피임약기미 3년째 윗입술 위가 거뭇해진 기록, 약은 그대로 두고 연말까지 바꾼 3가지",
-      "read": 4,
+      "read": 5,
       "like": 1,
       "comment": 1,
       "added": "2026-12-22T18:00",
-      "delta": 0,
+      "delta": 1,
       "url": "https://blog.naver.com/cnsou1088/224525562261"
      },
      {
@@ -15047,7 +15282,7 @@
      },
      {
       "date": "2026-12-31",
-      "cv": 33
+      "cv": 34
      }
     ],
     "posts": [
@@ -15737,7 +15972,7 @@
       "log": "224497802604",
       "blog_id": "qxcoik9423",
       "title": "“굶는 게 답” 김명민다이어트 기사 보고 작년 2주 굶기가 떠올랐어",
-      "read": 118,
+      "read": 119,
       "like": 0,
       "comment": 0,
       "added": "2026-12-01T09:10",
@@ -25424,7 +25659,7 @@
     "224527692819": 105,
     "224525448650": 153,
     "224525571611": 1,
-    "224525562261": 4,
+    "224525562261": 5,
     "224525559618": 4,
     "224525557029": 0,
     "224525552446": 0,
@@ -25566,7 +25801,7 @@
     "224466986315": 4,
     "224465786496": 1,
     "224465593010": 0,
-    "224537150783": 1,
+    "224537150783": 3,
     "224537154211": 0,
     "224527682085": 7,
     "224527678425": 4,
@@ -25630,7 +25865,7 @@
     "224497813554": 18,
     "224497809631": 13,
     "224497805630": 1,
-    "224497802604": 118,
+    "224497802604": 119,
     "224497778152": 15,
     "224497775703": 15,
     "224497773366": 21,
@@ -25721,11 +25956,11 @@
    "2026-12-28": "2026-12-28T21:35",
    "2026-12-29": "2026-12-29T21:35",
    "2026-12-30": "2026-12-30T21:30",
-   "2026-12-31": "2026-12-31T12:33"
+   "2026-12-31": "2026-12-31T12:51"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-31T12:34",
+  "updated_at": "2026-12-31T12:54",
   "date": "2026-12-31"
  }
 }
