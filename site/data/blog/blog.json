@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:23",
+ "generated_at": "2026-12-31T12:28",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -12061,6 +12061,18 @@
    "ranks": null
   },
   {
+   "blog_id": "qxcoik9423",
+   "post": "D144.md",
+   "set": "review_20261231_night",
+   "publish_at": "2027-01-01T09:10",
+   "url": "https://blog.naver.com/qxcoik9423/224537931959",
+   "title": "올리브오일 다이어트 새해 결심 전에, 한 숟갈 120kcal부터 계산해 본 정리",
+   "keyword": "올리브오일다이어트",
+   "thumb": "data/blog/thumbs/review_20261231_night_D144_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
    "blog_id": "cnsou1088",
    "post": "B303.md",
    "set": "review_20270101_night",
@@ -12233,7 +12245,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-31T12:22",
+  "updated_at": "2026-12-31T12:27",
   "prev_snap": "2026-12-30",
   "accounts": {
    "cnsou1088": {
@@ -25697,11 +25709,11 @@
    "2026-12-28": "2026-12-28T21:35",
    "2026-12-29": "2026-12-29T21:35",
    "2026-12-30": "2026-12-30T21:30",
-   "2026-12-31": "2026-12-31T12:22"
+   "2026-12-31": "2026-12-31T12:27"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-31T12:23",
+  "updated_at": "2026-12-31T12:28",
   "date": "2026-12-31"
  }
 }
