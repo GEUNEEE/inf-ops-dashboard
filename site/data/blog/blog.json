@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:56",
+ "generated_at": "2026-12-31T13:06",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -13286,10 +13286,10 @@
    "title": "연말선물3만원 리스트 열 개 보고 다시 고른 다섯 가지",
    "keyword": "연말선물3만원",
    "thumb": "data/blog/thumbs/review_20261223_B251_1.jpg",
-   "read": 62,
+   "read": 63,
    "like": 1,
    "comment": 1,
-   "read_delta": 4,
+   "read_delta": 5,
    "ranks": null
   },
   {
@@ -13631,6 +13631,18 @@
    "ranks": null
   },
   {
+   "blog_id": "qxcoik9423",
+   "post": "D138.md",
+   "set": "review_20261230_night",
+   "publish_at": "2027-01-02T09:10",
+   "url": "https://blog.naver.com/qxcoik9423/224537970400",
+   "title": "다이어트도시락 일주일 구성표, 반찬통 네 칸부터 정하니 덜 질린 요일별 메뉴",
+   "keyword": "다이어트도시락",
+   "thumb": "data/blog/thumbs/review_20261230_night_D138_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
    "blog_id": "cnsou1088",
    "post": "B311.md",
    "set": "review_20270102_night",
@@ -13643,6 +13655,18 @@
    "ranks": null
   },
   {
+   "blog_id": "qxcoik9423",
+   "post": "D139.md",
+   "set": "review_20261230_night",
+   "publish_at": "2027-01-02T12:10",
+   "url": "https://blog.naver.com/qxcoik9423/224537973593",
+   "title": "연말다이어트, 서랍에서 나온 '올해는 5kg' 쪽지 보고 설까지 안 늘리기로 한 기준",
+   "keyword": "연말다이어트",
+   "thumb": "data/blog/thumbs/review_20261230_night_D139_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
    "blog_id": "cnsou1088",
    "post": "B312.md",
    "set": "review_20270102_night",
@@ -13651,6 +13675,18 @@
    "title": "겨울 각질제거 한 달에 한 번이면 될까, 새해 첫 목욕탕에서 얼굴까지 밀고 따끔했던 일주일",
    "keyword": "각질제거",
    "thumb": "data/blog/thumbs/review_20270102_night_B312_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "qxcoik9423",
+   "post": "D141.md",
+   "set": "review_20261230_night",
+   "publish_at": "2027-01-02T16:10",
+   "url": "https://blog.naver.com/qxcoik9423/224537976431",
+   "title": "홍진경다이어트 기사 속 '달걀 하나 먹고 가기', 연말 브런치 모임에서 해 본 날",
+   "keyword": "홍진경다이어트",
+   "thumb": "data/blog/thumbs/review_20261230_night_D141_1.jpg",
    "read": null,
    "ranks": null
   },
@@ -13755,7 +13791,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-31T12:51",
+  "updated_at": "2026-12-31T13:05",
   "prev_snap": "2026-12-30",
   "accounts": {
    "cnsou1088": {
@@ -14018,7 +14054,7 @@
      },
      {
       "date": "2026-12-31",
-      "cv": 29
+      "cv": 30
      }
     ],
     "posts": [
@@ -14059,11 +14095,11 @@
       "log": "224527719583",
       "blog_id": "cnsou1088",
       "title": "연말선물3만원 리스트 열 개 보고 다시 고른 다섯 가지",
-      "read": 62,
+      "read": 63,
       "like": 1,
       "comment": 1,
       "added": "2026-12-24T16:00",
-      "delta": 4,
+      "delta": 5,
       "url": "https://blog.naver.com/cnsou1088/224527719583"
      },
      {
@@ -26915,7 +26951,7 @@
    },
    "2026-12-31": {
     "224527723285": 4,
-    "224527719583": 62,
+    "224527719583": 63,
     "224527715252": 2,
     "224527710934": 63,
     "224527696377": 109,
@@ -27219,11 +27255,11 @@
    "2026-12-28": "2026-12-28T21:35",
    "2026-12-29": "2026-12-29T21:35",
    "2026-12-30": "2026-12-30T21:30",
-   "2026-12-31": "2026-12-31T12:51"
+   "2026-12-31": "2026-12-31T13:05"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-31T12:56",
+  "updated_at": "2026-12-31T13:06",
   "date": "2026-12-31"
  }
 }
