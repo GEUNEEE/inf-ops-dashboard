@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:03:10",
+  "generated_at": "2026-12-31T14:44:24",
   "current_month": "2026-12",
   "products": [
     {
@@ -2726,12 +2726,12 @@
     "warnings": [],
     "products": {
       "화장품": {
-        "vendor": "태림로지스",
+        "vendor": "산타할배",
         "base_date": "2026-10-31",
         "base_stock": 3021,
         "deductions": {
           "orders": 1856,
-          "other": 180,
+          "other": 185,
           "reserved": 0
         },
         "other_out": [
@@ -2779,10 +2779,15 @@
             "date": "2026-11-25",
             "qty": -3,
             "memo": "반품 입고(2026-12-09 대표님 확정): 신지혜 1(2026111834235751)·윤보원 1(2026111978305741)·김정희 1(2026112085000811) → 주문 차감 3개 되돌림"
+          },
+          {
+            "date": "2026-12-30",
+            "qty": 5,
+            "memo": "체험단 출고"
           }
         ],
         "reserved": [],
-        "stock": 6015,
+        "stock": 6010,
         "sold": {
           "count": 1476,
           "units": 1856
@@ -2800,7 +2805,7 @@
         ],
         "estimate": {
           "normal": 17.3,
-          "fast": 19.7,
+          "fast": 19.6,
           "slow": 15.3,
           "baseline": 11.8,
           "spike": 5.5,
@@ -2810,7 +2815,7 @@
         "estimate_reason": null,
         "stockout": {
           "normal": "2027-12-13",
-          "fast": "2027-11-01",
+          "fast": "2027-11-02",
           "slow": "2028-01-28"
         },
         "gap": null,
@@ -2845,8 +2850,8 @@
             "incoming": 5030,
             "sales": 280,
             "trial": 0,
-            "other": 0,
-            "closing": 6015,
+            "other": 5,
+            "closing": 6010,
             "current": true,
             "preorder_units": 0
           }
@@ -2859,7 +2864,7 @@
         "base_stock": 904,
         "deductions": {
           "orders": 41,
-          "other": 12,
+          "other": 16,
           "reserved": 0
         },
         "other_out": [
@@ -2872,10 +2877,15 @@
             "date": "2026-11-17",
             "qty": 10,
             "memo": "비에스님 시딩"
+          },
+          {
+            "date": "2026-12-30",
+            "qty": 4,
+            "memo": "체험단 출고"
           }
         ],
         "reserved": [],
-        "stock": 851,
+        "stock": 847,
         "sold": {
           "count": 29,
           "units": 41
@@ -2897,13 +2907,13 @@
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2030-04-29",
-          "fast": "2030-04-29",
-          "slow": "2050-04-19"
+          "normal": "2030-04-24",
+          "fast": "2030-04-24",
+          "slow": "2050-03-10"
         },
         "gap": null,
-        "post_incoming_stockout": "2030-04-29",
-        "reorder_by": "2030-03-18",
+        "post_incoming_stockout": "2030-04-24",
+        "reorder_by": "2030-03-13",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2923,8 +2933,8 @@
             "incoming": 0,
             "sales": 33,
             "trial": 0,
-            "other": 0,
-            "closing": 851,
+            "other": 4,
+            "closing": 847,
             "current": true,
             "preorder_units": 0
           }

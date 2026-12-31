@@ -1464,10 +1464,11 @@
     // 수동 보정 내역은 그 보정이 들어간 달을 골랐을 때만 표시 ('전체'·다른 달에는 재고 숫자만 — 2026-12-16 사용자 지시)
     const _oo = month ? (d.other_out || []).filter(o => inSel(String(o.date || '').slice(0, 7), month)) : [];
     const otherSum = _oo.reduce((s, o) => s + (o.qty || 0), 0);
-    const otherMemo = _oo.map(o => `${o.memo || '기타'} ${o.qty}`).join(', ');
+    // 날짜도 같이 (2026-12-31 대표님: 체험단 출고를 제품별·날짜별·수량으로)
+    const otherMemo = _oo.map(o => `${invMD(o.date)} ${o.memo || '기타'} ${o.qty}개`).join(', ');
     const resSum = (d.reserved || []).reduce((s, r) => s + (r.qty || 0), 0);
     const stockTxt = `재고 ${(d.stock || 0).toLocaleString()}개`
-      + (otherSum ? ` (${otherMemo} 출고 반영)` : '')
+      + (_oo.length ? ` (재고 특이사항: ${otherMemo} 반영)` : '')
       + (resSum ? ` · 예약 ${resSum.toLocaleString()}개 차감` : '');
     let head, sub1 = '', sub2 = '';
     if (!e) {
