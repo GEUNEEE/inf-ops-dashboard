@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:12",
+ "generated_at": "2026-12-31T13:22",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -340,10 +340,10 @@
    "title": "정가은 '안 하면 티 난다', 멜라닌크림 찾기 전에 챙긴 물 2L·숙면 루틴",
    "keyword": "멜라닌크림",
    "thumb": "data/blog/thumbs/review_20261106_B2_1.jpg",
-   "read": 4,
+   "read": 5,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 2,
    "ranks": null
   },
   {
@@ -9852,7 +9852,7 @@
    "title": "이마트올리브오일추천 받은 시댁 연말 선물세트, 큰 병 대신 작은 병 두 개 고른 이유",
    "keyword": "이마트올리브오일추천",
    "thumb": "data/blog/thumbs/review_20261212d_D97_1.jpg",
-   "read": 38,
+   "read": 39,
    "like": 0,
    "comment": 0,
    "read_delta": null,
@@ -13727,6 +13727,18 @@
    "ranks": null
   },
   {
+   "blog_id": "qxcoik9423",
+   "post": "D135.md",
+   "set": "review_20261229_night",
+   "publish_at": "2027-01-03T09:10",
+   "url": "https://blog.naver.com/qxcoik9423/224537990488",
+   "title": "부모님건강선물, 찬장에 그대로 있던 영양제 세트 보고 하루 한 알로 바꾼 이유",
+   "keyword": "부모님건강선물",
+   "thumb": "data/blog/thumbs/review_20261229_night_D135_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
    "blog_id": "cnsou1088",
    "post": "B319.md",
    "set": "review_20270103_night",
@@ -13739,6 +13751,18 @@
    "ranks": null
   },
   {
+   "blog_id": "qxcoik9423",
+   "post": "D136.md",
+   "set": "review_20261229_night",
+   "publish_at": "2027-01-03T12:10",
+   "url": "https://blog.naver.com/qxcoik9423/224537993352",
+   "title": "겨울다이어트, 많이 안 먹었는데 왜 찔까? 바지 단추 보고 다시 세운 기준 4가지",
+   "keyword": "겨울다이어트",
+   "thumb": "data/blog/thumbs/review_20261229_night_D136_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
    "blog_id": "cnsou1088",
    "post": "B320.md",
    "set": "review_20270103_night",
@@ -13747,6 +13771,18 @@
    "title": "직장인 선물 1만~3만 원대 가격대별 정리, 새해 첫 출근 전날 후배 넷과 팀장님 몫 나눈 방법",
    "keyword": "직장인 선물",
    "thumb": "data/blog/thumbs/review_20270103_night_B320_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "qxcoik9423",
+   "post": "D137.md",
+   "set": "review_20261229_night",
+   "publish_at": "2027-01-03T16:10",
+   "url": "https://blog.naver.com/qxcoik9423/224537996281",
+   "title": "조현아다이어트 기사 보고 따라 한 삶은 채소, 사흘 만에 무너지고 다시 세운 기준",
+   "keyword": "조현아다이어트",
+   "thumb": "data/blog/thumbs/review_20261229_night_D137_1.jpg",
    "read": null,
    "ranks": null
   },
@@ -13803,7 +13839,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-31T13:11",
+  "updated_at": "2026-12-31T13:21",
   "prev_snap": "2026-12-30",
   "accounts": {
    "cnsou1088": {
@@ -14066,7 +14102,7 @@
      },
      {
       "date": "2026-12-31",
-      "cv": 30
+      "cv": 31
      }
     ],
     "posts": [
@@ -15691,11 +15727,11 @@
       "log": "224467022061",
       "blog_id": "cnsou1088",
       "title": "정가은 '안 하면 티 난다', 멜라닌크림 찾기 전에 챙긴 물 2L·숙면 루틴",
-      "read": 4,
+      "read": 5,
       "like": 0,
       "comment": 0,
       "added": "2026-11-07T09:00",
-      "delta": 1,
+      "delta": 2,
       "url": "https://blog.naver.com/cnsou1088/224467022061"
      },
      {
@@ -16593,7 +16629,7 @@
      },
      {
       "date": "2026-12-31",
-      "cv": 35
+      "cv": 36
      }
     ],
     "posts": [
@@ -16865,7 +16901,7 @@
       "log": "224508739959",
       "blog_id": "qxcoik9423",
       "title": "이마트올리브오일추천 받은 시댁 연말 선물세트, 큰 병 대신 작은 병 두 개 고른 이유",
-      "read": 38,
+      "read": 39,
       "like": 0,
       "comment": 0,
       "added": "2026-12-13T18:10",
@@ -27107,7 +27143,7 @@
     "224470053274": 1,
     "224467250022": 19,
     "224467033120": 31,
-    "224467022061": 4,
+    "224467022061": 5,
     "224467012383": 65,
     "224466986315": 4,
     "224465786496": 1,
@@ -27138,7 +27174,7 @@
     "224522150782": 4,
     "224522146560": 18,
     "224522142297": 9,
-    "224508739959": 38,
+    "224508739959": 39,
     "224508736571": 77,
     "224508732304": 2,
     "224508875953": 8,
@@ -27267,11 +27303,11 @@
    "2026-12-28": "2026-12-28T21:35",
    "2026-12-29": "2026-12-29T21:35",
    "2026-12-30": "2026-12-30T21:30",
-   "2026-12-31": "2026-12-31T13:11"
+   "2026-12-31": "2026-12-31T13:21"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-31T13:12",
+  "updated_at": "2026-12-31T13:22",
   "date": "2026-12-31"
  }
 }
