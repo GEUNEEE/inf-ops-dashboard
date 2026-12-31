@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:02:20",
+  "generated_at": "2026-12-31T10:02:13",
   "current_month": "2026-12",
   "products": [
     {
@@ -1746,20 +1746,20 @@
       },
       "2026-12": {
         "화장품": {
-          "qty": 275,
-          "order_count": 211,
-          "gross_revenue": 10745150,
-          "net_profit": 8567949,
+          "qty": 278,
+          "order_count": 214,
+          "gross_revenue": 10868150,
+          "net_profit": 8664541,
           "repeat": {
-            "buyers": 13,
-            "orders": 14
+            "buyers": 14,
+            "orders": 15
           }
         },
         "수면영양제": {
-          "qty": 33,
-          "order_count": 24,
-          "gross_revenue": 1616700,
-          "net_profit": 1085528
+          "qty": 35,
+          "order_count": 25,
+          "gross_revenue": 1708700,
+          "net_profit": 1144377
         },
         "흑염소": {
           "qty": 4,
@@ -2316,8 +2316,8 @@
   "cosmetics_breakdown": {
     "by_option": {
       "단품": {
-        "orders": 1659,
-        "units": 1850
+        "orders": 1662,
+        "units": 1853
       },
       "1+1": {
         "orders": 192,
@@ -2334,14 +2334,14 @@
     },
     "by_channel": {
       "네이버": {
-        "orders": 1592,
-        "units": 2006,
-        "gross": 73475490
+        "orders": 1594,
+        "units": 2008,
+        "gross": 73554490
       },
       "쿠팡": {
-        "orders": 84,
-        "units": 96,
-        "gross": 4063000
+        "orders": 85,
+        "units": 97,
+        "gross": 4107000
       },
       "자사몰": {
         "orders": 215,
@@ -2615,8 +2615,8 @@
     "2026-12": {
       "by_option": {
         "단품": {
-          "orders": 198,
-          "units": 233
+          "orders": 201,
+          "units": 236
         },
         "1+1": {
           "orders": 9,
@@ -2629,14 +2629,14 @@
       },
       "by_channel": {
         "쿠팡": {
-          "orders": 31,
-          "units": 37,
-          "gross": 1628000
+          "orders": 32,
+          "units": 38,
+          "gross": 1672000
         },
         "네이버": {
-          "orders": 122,
-          "units": 145,
-          "gross": 5631150
+          "orders": 124,
+          "units": 147,
+          "gross": 5710150
         },
         "자사몰": {
           "orders": 55,
@@ -2718,8 +2718,8 @@
     }
   ],
   "inventory": {
-    "as_of": "2026-12-30",
-    "data_as_of": "2026-12-30T00:50",
+    "as_of": "2026-12-31",
+    "data_as_of": "2026-12-31T01:41",
     "lead_days": 35,
     "buffer_days": 7,
     "alert_days": 28,
@@ -2730,7 +2730,7 @@
         "base_date": "2026-10-31",
         "base_stock": 3021,
         "deductions": {
-          "orders": 1852,
+          "orders": 1855,
           "other": 180,
           "reserved": 0
         },
@@ -2782,10 +2782,10 @@
           }
         ],
         "reserved": [],
-        "stock": 6019,
+        "stock": 6016,
         "sold": {
-          "count": 1472,
-          "units": 1852
+          "count": 1475,
+          "units": 1855
         },
         "preorders": {
           "count": 0,
@@ -2799,23 +2799,23 @@
           }
         ],
         "estimate": {
-          "normal": 19.6,
-          "fast": 22.3,
-          "slow": 17.4,
-          "baseline": 14.0,
-          "spike": 5.7,
-          "days_of_data": 186,
-          "backtest_mae_week": 89
+          "normal": 17.3,
+          "fast": 19.7,
+          "slow": 15.3,
+          "baseline": 11.8,
+          "spike": 5.5,
+          "days_of_data": 187,
+          "backtest_mae_week": 83
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2027-11-02",
-          "fast": "2027-09-25",
-          "slow": "2027-12-10"
+          "normal": "2027-12-13",
+          "fast": "2027-11-01",
+          "slow": "2028-01-28"
         },
         "gap": null,
-        "post_incoming_stockout": "2027-11-02",
-        "reorder_by": "2027-09-21",
+        "post_incoming_stockout": "2027-12-13",
+        "reorder_by": "2027-11-01",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2843,22 +2843,22 @@
             "month": "2026-12",
             "opening": 1265,
             "incoming": 5030,
-            "sales": 276,
+            "sales": 279,
             "trial": 0,
             "other": 0,
-            "closing": 6019,
+            "closing": 6016,
             "current": true,
             "preorder_units": 0
           }
         ],
-        "remaining_today_share": 0.969
+        "remaining_today_share": 0.946
       },
       "수면영양제": {
         "vendor": "택배마스터",
         "base_date": "2026-11-03",
         "base_stock": 904,
         "deductions": {
-          "orders": 41,
+          "orders": 43,
           "other": 12,
           "reserved": 0
         },
@@ -2875,10 +2875,10 @@
           }
         ],
         "reserved": [],
-        "stock": 851,
+        "stock": 849,
         "sold": {
-          "count": 29,
-          "units": 41
+          "count": 30,
+          "units": 43
         },
         "preorders": {
           "count": 0,
@@ -2887,23 +2887,23 @@
         },
         "incoming": [],
         "estimate": {
-          "normal": 0.8,
-          "fast": 0.8,
+          "normal": 1.1,
+          "fast": 1.1,
           "slow": 0.1,
-          "baseline": 0.6,
+          "baseline": 0.9,
           "spike": 0.2,
-          "days_of_data": 61,
+          "days_of_data": 62,
           "backtest_mae_week": 7
         },
         "estimate_reason": null,
         "stockout": {
-          "normal": "2029-11-27",
-          "fast": "2029-11-27",
-          "slow": "2050-04-17"
+          "normal": "2029-02-09",
+          "fast": "2029-02-09",
+          "slow": "2050-03-29"
         },
         "gap": null,
-        "post_incoming_stockout": "2029-11-27",
-        "reorder_by": "2029-10-16",
+        "post_incoming_stockout": "2029-02-09",
+        "reorder_by": "2028-12-29",
         "signal": "green",
         "signal_label": "여유",
         "monthly": [
@@ -2921,10 +2921,10 @@
             "month": "2026-12",
             "opening": 884,
             "incoming": 0,
-            "sales": 33,
+            "sales": 35,
             "trial": 0,
             "other": 0,
-            "closing": 851,
+            "closing": 849,
             "current": true,
             "preorder_units": 0
           }
