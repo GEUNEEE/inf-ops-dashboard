@@ -1427,6 +1427,8 @@
   // 신호등 (라벨은 build_inventory.py signal_label 그대로): 🔴 품절중 / 품절 임박 / 발주 필요, 🟢 여유, ⚪ 추정 불가 — 노란색 없음
   const INV_SIG = { red: ['🔴', '발주 필요'], green: ['🟢', '여유'], none: ['⚪', '추정 불가'] };
   function invSig(d) { const s = INV_SIG[d.signal] || INV_SIG.none; return [s[0], d.signal_label || s[1]]; }
+  // 기타출고 메모 '내용 | 받는 분' → [내용, 받는 분] (2026-12-31 대표님: 누구한테 나갔는지 기록 아래에)
+  function invMemo(o) { const s = String(o.memo || '기타').split('|'); return [s[0].trim() || '기타', s.slice(1).join('|').trim()]; }
   function invMD(iso) { if (!iso) return '-'; const p = iso.split('-'); return (+p[1]) + '/' + (+p[2]); }
   function invRange(a, b) { return a === b ? String(a) : (a + '~' + b); }
   // 입고 참고 문구 (사용자 확정 문구 2026-10-26): "11월 중순 3,000개 입고 예정" — 초순 ≤10일, 중순 ≤20일, 하순 그 외
@@ -1465,7 +1467,7 @@
     const _oo = month ? (d.other_out || []).filter(o => inSel(String(o.date || '').slice(0, 7), month)) : [];
     const otherSum = _oo.reduce((s, o) => s + (o.qty || 0), 0);
     // 날짜도 같이 (2026-12-31 대표님: 체험단 출고를 제품별·날짜별·수량으로)
-    const otherMemo = _oo.map(o => `${invMD(o.date)} ${o.memo || '기타'} ${o.qty}개`).join(', ');
+    const otherMemo = _oo.map(o => { const [t1, who] = invMemo(o); return `<div>· ${invMD(o.date)} ${t1} ${o.qty}개${who ? `<div style="padding-left:10px">받는 분: ${who}</div>` : ''}</div>`; }).join('');
     const resSum = (d.reserved || []).reduce((s, r) => s + (r.qty || 0), 0);
     const stockTxt = `재고 ${(d.stock || 0).toLocaleString()}개`
             + (resSum ? ` · 예약 ${resSum.toLocaleString()}개 차감` : '');
@@ -1489,7 +1491,7 @@
     const pre = invPreorder(d);
     return `<div class="inv-row">
       <div class="inv-head"><span>${p.icon || '📦'}</span><span class="inv-name">${p.label}${d.vendor ? ' (' + d.vendor + ')' : ''}</span><span>${head}</span></div>
-      ${_oo.length ? `<div class="inv-sub"><b>재고 특이사항</b> · ${otherMemo}</div>` : ''}${pre ? `<div class="inv-sub">${pre}</div>` : ''}${sub1 ? `<div class="inv-sub">${sub1}</div>` : ''}${sub2 ? `<div class="inv-sub">${sub2}</div>` : ''}
+      ${_oo.length ? `<div class="inv-sub"><b>재고 특이사항</b>${otherMemo}</div>` : ''}${pre ? `<div class="inv-sub">${pre}</div>` : ''}${sub1 ? `<div class="inv-sub">${sub1}</div>` : ''}${sub2 ? `<div class="inv-sub">${sub2}</div>` : ''}
     </div>`;
   }
 
@@ -1531,7 +1533,7 @@
     const oo = (d.other_out || []).filter(o => { const m = String(o.date || '').slice(0, 7); return month ? inSel(m, month) : m === cur; })
       .sort((a, b) => String(a.date).localeCompare(String(b.date)));
     const notes = oo.length ? `<div class="inv-sub" style="margin-top:8px"><b>재고 특이사항</b>`
-      + oo.map(o => `<div>· ${invMD(o.date)} ${o.memo || '기타'} ${o.qty > 0 ? '-' : '+'}${n(Math.abs(o.qty))}개</div>`).join('') + `</div>` : '';
+      + oo.map(o => { const [t1, who] = invMemo(o); return `<div>· ${invMD(o.date)} ${t1} ${o.qty > 0 ? '-' : '+'}${n(Math.abs(o.qty))}개${who ? `<div style="padding-left:10px">받는 분: ${who}</div>` : ''}</div>`; }).join('') + `</div>` : '';
     host.innerHTML = `<div class="card mb12" style="width:100%"><div class="slbl">월별 재고</div>
       <div style="overflow-x:auto"><table class="inv-month"><thead><tr><th>월</th><th>월초</th><th>입고</th><th>판매</th><th>체험</th><th>기타(선물 등)</th><th>월말</th></tr></thead><tbody>`
       + rows.map(r => `<tr><td>${monthLabel(r.month)}${r.current ? ' ★' : ''}</td><td>${n(r.opening)}</td><td>${r.incoming ? '+' + n(r.incoming) : '-'}</td>`
