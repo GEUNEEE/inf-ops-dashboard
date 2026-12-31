@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:22",
+ "generated_at": "2026-12-31T13:29",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -13797,6 +13797,18 @@
    "thumb": "data/blog/thumbs/review_20270103_night_B321_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "qxcoik9423",
+   "post": "D130.md",
+   "set": "review_20261228_night",
+   "publish_at": "2027-01-03T18:10",
+   "url": "https://blog.naver.com/qxcoik9423/224538005039",
+   "title": "스페인올리브유 고를 때 본 4가지, 가계부 결산하다 기름값만 13만 원 나온 날",
+   "keyword": "스페인올리브유",
+   "thumb": "data/blog/thumbs/review_20261228_night_D130_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -13839,7 +13851,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-31T13:21",
+  "updated_at": "2026-12-31T13:28",
   "prev_snap": "2026-12-30",
   "accounts": {
    "cnsou1088": {
@@ -27303,11 +27315,11 @@
    "2026-12-28": "2026-12-28T21:35",
    "2026-12-29": "2026-12-29T21:35",
    "2026-12-30": "2026-12-30T21:30",
-   "2026-12-31": "2026-12-31T13:21"
+   "2026-12-31": "2026-12-31T13:28"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-31T13:22",
+  "updated_at": "2026-12-31T13:29",
   "date": "2026-12-31"
  }
 }
