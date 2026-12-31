@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:49",
+ "generated_at": "2026-12-31T18:01",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -13887,7 +13887,29 @@
    "keyword": "멜라닌",
    "thumb": "data/blog/thumbs/review_20261231_night_B297_1.jpg",
    "read": null,
-   "ranks": null
+   "ranks": [
+    {
+     "kw": "멜라닌",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "멜라닌 색소",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    },
+    {
+     "kw": "겨울 자외선",
+     "b": null,
+     "t": null,
+     "pb": "new",
+     "pt": "new"
+    }
+   ]
   },
   {
    "blog_id": "qxcoik9423",
@@ -14512,6 +14534,54 @@
    "thumb": "data/blog/thumbs/review_20261227_night_B265_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B254.md",
+   "set": "review_20261226_night",
+   "publish_at": "2027-01-08T09:00",
+   "url": "https://blog.naver.com/cnsou1088/224538352817",
+   "title": "착색크림 목·팔꿈치에 바르는 법, 터틀넥 세 벌 사고 바꾼 습관",
+   "keyword": "착색크림",
+   "thumb": "data/blog/thumbs/review_20261226_night_B254_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B255.md",
+   "set": "review_20261226_night",
+   "publish_at": "2027-01-08T12:00",
+   "url": "https://blog.naver.com/cnsou1088/224538356120",
+   "title": "멜라닌크림 성분별 비교, 세럼 세 병 버리고 크림 하나로 정착",
+   "keyword": "멜라닌크림",
+   "thumb": "data/blog/thumbs/review_20261226_night_B255_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B256.md",
+   "set": "review_20261226_night",
+   "publish_at": "2027-01-08T16:00",
+   "url": "https://blog.naver.com/cnsou1088/224538358714",
+   "title": "새해목표 피부는 왜 1월을 못 넘길까? 다섯 줄 대신 하나만 적은 이유",
+   "keyword": "새해목표",
+   "thumb": "data/blog/thumbs/review_20261226_night_B256_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B257.md",
+   "set": "review_20261226_night",
+   "publish_at": "2027-01-08T18:00",
+   "url": "https://blog.naver.com/cnsou1088/224538361340",
+   "title": "주근깨 기미 차이 총정리, 3년 헷갈리다 모양부터 나눠 본 후기",
+   "keyword": "주근깨",
+   "thumb": "data/blog/thumbs/review_20261226_night_B257_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -14554,7 +14624,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-31T17:49",
+  "updated_at": "2026-12-31T18:01",
   "prev_snap": "2026-12-30",
   "accounts": {
    "cnsou1088": {
@@ -28020,11 +28090,11 @@
    "2026-12-28": "2026-12-28T21:35",
    "2026-12-29": "2026-12-29T21:35",
    "2026-12-30": "2026-12-30T21:30",
-   "2026-12-31": "2026-12-31T17:49"
+   "2026-12-31": "2026-12-31T18:01"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-31T17:49",
+  "updated_at": "2026-12-31T18:01",
   "date": "2026-12-31"
  }
 }
