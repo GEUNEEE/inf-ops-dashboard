@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:40",
+ "generated_at": "2026-12-31T17:49",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -14394,6 +14394,18 @@
    "ranks": null
   },
   {
+   "blog_id": "qxcoik9423",
+   "post": "D123.md",
+   "set": "review_20261226_night",
+   "publish_at": "2027-01-06T09:10",
+   "url": "https://blog.naver.com/qxcoik9423/224538342601",
+   "title": "올리브오일캡슐효능 궁금했던 3가지, 꼭 빈속에 먹어야 할까?",
+   "keyword": "올리브오일캡슐효능",
+   "thumb": "data/blog/thumbs/review_20261226_night_D123_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
    "blog_id": "cnsou1088",
    "post": "B271.md",
    "set": "review_20261228_night",
@@ -14406,6 +14418,18 @@
    "ranks": null
   },
   {
+   "blog_id": "qxcoik9423",
+   "post": "D124.md",
+   "set": "review_20261226_night",
+   "publish_at": "2027-01-06T12:10",
+   "url": "https://blog.naver.com/qxcoik9423/224538345060",
+   "title": "설선물추천 부모님 생활별 4가지, 작년 과일 세트 반 버리고 바꾼 기준",
+   "keyword": "설선물추천",
+   "thumb": "data/blog/thumbs/review_20261226_night_D124_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
    "blog_id": "cnsou1088",
    "post": "B272.md",
    "set": "review_20261228_night",
@@ -14414,6 +14438,18 @@
    "title": "목주름크림 고른 기준 4가지, 엄마 칠순 가족사진에서 보정받은 목 가로 주름",
    "keyword": "목주름크림",
    "thumb": "data/blog/thumbs/review_20261228_night_B272_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "qxcoik9423",
+   "post": "D125.md",
+   "set": "review_20261226_night",
+   "publish_at": "2027-01-06T16:10",
+   "url": "https://blog.naver.com/qxcoik9423/224538347563",
+   "title": "올리브오일칼로리 한 숟갈 90~120kcal, 올레산까지 알고 바꾼 저녁 샐러드",
+   "keyword": "올리브오일칼로리",
+   "thumb": "data/blog/thumbs/review_20261226_night_D125_1.jpg",
    "read": null,
    "ranks": null
   },
@@ -14518,7 +14554,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-31T17:40",
+  "updated_at": "2026-12-31T17:49",
   "prev_snap": "2026-12-30",
   "accounts": {
    "cnsou1088": {
@@ -27984,11 +28020,11 @@
    "2026-12-28": "2026-12-28T21:35",
    "2026-12-29": "2026-12-29T21:35",
    "2026-12-30": "2026-12-30T21:30",
-   "2026-12-31": "2026-12-31T17:40"
+   "2026-12-31": "2026-12-31T17:49"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-31T17:40",
+  "updated_at": "2026-12-31T17:49",
   "date": "2026-12-31"
  }
 }
