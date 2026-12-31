@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:11",
+ "generated_at": "2026-12-31T14:23",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -7160,10 +7160,10 @@
    "title": "산본피부과 기미 점심시간에 상담받고 1회 받아 본 후기, 50분 안에 끝낸 순서",
    "keyword": "산본피부과 기미",
    "thumb": "data/blog/thumbs/review_20261209_B166_1.jpg",
-   "read": 30,
+   "read": 31,
    "like": 0,
    "comment": 0,
-   "read_delta": 1,
+   "read_delta": 2,
    "ranks": [
     {
      "kw": "산본피부과 기미",
@@ -12886,10 +12886,10 @@
    "title": "크리스마스여자선물 가격대별로 골라 봄, 30대 동생이 진짜 쓴 거",
    "keyword": "크리스마스여자선물",
    "thumb": "data/blog/thumbs/review_20261223_B247_1.jpg",
-   "read": 105,
+   "read": 106,
    "like": 0,
    "comment": 1,
-   "read_delta": 2,
+   "read_delta": 3,
    "ranks": [
     {
      "kw": "크리스마스여자선물",
@@ -14276,6 +14276,54 @@
    "thumb": "data/blog/thumbs/review_20261229_night_B281_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B270.md",
+   "set": "review_20261228_night",
+   "publish_at": "2027-01-06T09:00",
+   "url": "https://blog.naver.com/cnsou1088/224538066776",
+   "title": "약국화장품 vs 매장 vs 온라인, 석 달 사 보고 남긴 기준",
+   "keyword": "약국화장품",
+   "thumb": "data/blog/thumbs/review_20261228_night_B270_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B271.md",
+   "set": "review_20261228_night",
+   "publish_at": "2027-01-06T12:00",
+   "url": "https://blog.naver.com/cnsou1088/224538070591",
+   "title": "화이트닝크림 가격대별 4가지 써 보고 고른 기준, 스키장 고글 자국 잡티",
+   "keyword": "화이트닝크림",
+   "thumb": "data/blog/thumbs/review_20261228_night_B271_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B272.md",
+   "set": "review_20261228_night",
+   "publish_at": "2027-01-06T16:00",
+   "url": "https://blog.naver.com/cnsou1088/224538074572",
+   "title": "목주름크림 고른 기준 4가지, 엄마 칠순 가족사진에서 보정받은 목 가로 주름",
+   "keyword": "목주름크림",
+   "thumb": "data/blog/thumbs/review_20261228_night_B272_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B273.md",
+   "set": "review_20261228_night",
+   "publish_at": "2027-01-06T18:00",
+   "url": "https://blog.naver.com/cnsou1088/224538077655",
+   "title": "트라넥삼산효능 기사로 정리한 4가지, 화장대 크림 일곱 개 중 하나뿐이었던 성분",
+   "keyword": "트라넥삼산효능",
+   "thumb": "data/blog/thumbs/review_20261228_night_B273_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -14318,7 +14366,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-31T14:11",
+  "updated_at": "2026-12-31T14:23",
   "prev_snap": "2026-12-30",
   "accounts": {
    "cnsou1088": {
@@ -14581,7 +14629,7 @@
      },
      {
       "date": "2026-12-31",
-      "cv": 34
+      "cv": 36
      }
     ],
     "posts": [
@@ -14666,11 +14714,11 @@
       "log": "224527692819",
       "blog_id": "cnsou1088",
       "title": "크리스마스여자선물 가격대별로 골라 봄, 30대 동생이 진짜 쓴 거",
-      "read": 105,
+      "read": 106,
       "like": 0,
       "comment": 1,
       "added": "2026-12-23T16:00",
-      "delta": 2,
+      "delta": 3,
       "url": "https://blog.naver.com/cnsou1088/224527692819"
      },
      {
@@ -15117,11 +15165,11 @@
       "log": "224508182774",
       "blog_id": "cnsou1088",
       "title": "산본피부과 기미 점심시간에 상담받고 1회 받아 본 후기, 50분 안에 끝낸 순서",
-      "read": 30,
+      "read": 31,
       "like": 0,
       "comment": 0,
       "added": "2026-12-09T12:00",
-      "delta": 1,
+      "delta": 2,
       "url": "https://blog.naver.com/cnsou1088/224508182774"
      },
      {
@@ -27482,7 +27530,7 @@
     "224527715252": 2,
     "224527710934": 63,
     "224527696377": 109,
-    "224527692819": 105,
+    "224527692819": 106,
     "224525448650": 153,
     "224525571611": 1,
     "224525562261": 5,
@@ -27523,7 +27571,7 @@
     "224508194652": 0,
     "224508191026": 17,
     "224508186862": 34,
-    "224508182774": 30,
+    "224508182774": 31,
     "224508179494": 23,
     "224508176103": 61,
     "224508172312": 15,
@@ -27782,11 +27830,11 @@
    "2026-12-28": "2026-12-28T21:35",
    "2026-12-29": "2026-12-29T21:35",
    "2026-12-30": "2026-12-30T21:30",
-   "2026-12-31": "2026-12-31T14:11"
+   "2026-12-31": "2026-12-31T14:23"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-31T14:11",
+  "updated_at": "2026-12-31T14:23",
   "date": "2026-12-31"
  }
 }
