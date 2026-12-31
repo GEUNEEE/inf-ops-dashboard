@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:29",
+ "generated_at": "2026-12-31T13:44",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -9371,10 +9371,10 @@
    "title": "기미 잡티 레이저 가격 상담 받고 다시 계산한 것, 회당 말고 총액으로 본 후기",
    "keyword": "기미 잡티 레이저 가격",
    "thumb": "data/blog/thumbs/review_20261212_B186_1.jpg",
-   "read": 116,
+   "read": 117,
    "like": 2,
    "comment": 0,
-   "read_delta": 2,
+   "read_delta": 3,
    "ranks": [
     {
      "kw": "기미 잡티 레이저 가격",
@@ -13468,7 +13468,7 @@
    "title": "약국기미크림 의약품이랑 화장품 상자 뒷면 비교, 엄마 심부름 갔다가 고른 것",
    "keyword": "약국기미크림",
    "thumb": "data/blog/thumbs/review_20261231_night_B295_1.jpg",
-   "read": 0,
+   "read": 2,
    "like": 0,
    "comment": 0,
    "read_delta": null,
@@ -13809,6 +13809,54 @@
    "thumb": "data/blog/thumbs/review_20261228_night_D130_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B286.md",
+   "set": "review_20261230_night",
+   "publish_at": "2027-01-04T09:00",
+   "url": "https://blog.naver.com/cnsou1088/224538012763",
+   "title": "기미화장품 스틱·앰플·크림 써 보고 비교, 눈 온 날 놀이터 다녀와서 바꾼 것",
+   "keyword": "기미화장품",
+   "thumb": "data/blog/thumbs/review_20261230_night_B286_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B287.md",
+   "set": "review_20261230_night",
+   "publish_at": "2027-01-04T12:00",
+   "url": "https://blog.naver.com/cnsou1088/224538016649",
+   "title": "남자톤업크림 찾던 남편, 회색빛으로 뜬 일주일 뒤 바꾼 크림 한 달 후기",
+   "keyword": "남자톤업크림",
+   "thumb": "data/blog/thumbs/review_20261230_night_B287_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B288.md",
+   "set": "review_20261230_night",
+   "publish_at": "2027-01-04T16:00",
+   "url": "https://blog.naver.com/cnsou1088/224538020121",
+   "title": "50대여성선물 가격대별로 적어 보니, 시어머니·이모·선배 언니 셋 다 고른 건 크림",
+   "keyword": "50대여성선물",
+   "thumb": "data/blog/thumbs/review_20261230_night_B288_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B289.md",
+   "set": "review_20261230_night",
+   "publish_at": "2027-01-04T18:00",
+   "url": "https://blog.naver.com/cnsou1088/224538023645",
+   "title": "여드름자국 빨간 것과 갈색은 다를까? 보정 끄고 본 볼 자국, 크림 하나로 줄인 한 달",
+   "keyword": "여드름자국",
+   "thumb": "data/blog/thumbs/review_20261230_night_B289_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -13851,7 +13899,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-31T13:28",
+  "updated_at": "2026-12-31T13:42",
   "prev_snap": "2026-12-30",
   "accounts": {
    "cnsou1088": {
@@ -14114,7 +14162,7 @@
      },
      {
       "date": "2026-12-31",
-      "cv": 31
+      "cv": 34
      }
     ],
     "posts": [
@@ -14122,7 +14170,7 @@
       "log": "224537154211",
       "blog_id": "cnsou1088",
       "title": "약국기미크림 의약품이랑 화장품 상자 뒷면 비교, 엄마 심부름 갔다가 고른 것",
-      "read": 0,
+      "read": 2,
       "like": 0,
       "comment": 0,
       "added": "2026-12-31T12:00",
@@ -14518,11 +14566,11 @@
       "log": "224508889805",
       "blog_id": "cnsou1088",
       "title": "기미 잡티 레이저 가격 상담 받고 다시 계산한 것, 회당 말고 총액으로 본 후기",
-      "read": 116,
+      "read": 117,
       "like": 2,
       "comment": 0,
       "added": "2026-12-13T09:00",
-      "delta": 2,
+      "delta": 3,
       "url": "https://blog.naver.com/cnsou1088/224508889805"
      },
      {
@@ -27044,7 +27092,7 @@
     "224508897552": 30,
     "224508895287": 21,
     "224508892937": 66,
-    "224508889805": 116,
+    "224508889805": 117,
     "224508886920": 52,
     "224508883894": 51,
     "224508881490": 135,
@@ -27161,7 +27209,7 @@
     "224465786496": 1,
     "224465593010": 0,
     "224537150783": 3,
-    "224537154211": 0,
+    "224537154211": 2,
     "224527682085": 7,
     "224527678425": 4,
     "224527674166": 3,
@@ -27315,11 +27363,11 @@
    "2026-12-28": "2026-12-28T21:35",
    "2026-12-29": "2026-12-29T21:35",
    "2026-12-30": "2026-12-30T21:30",
-   "2026-12-31": "2026-12-31T13:28"
+   "2026-12-31": "2026-12-31T13:42"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-31T13:29",
+  "updated_at": "2026-12-31T13:44",
   "date": "2026-12-31"
  }
 }
