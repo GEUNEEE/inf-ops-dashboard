@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:44:24",
+  "generated_at": "2026-12-31T14:51:14",
   "current_month": "2026-12",
   "products": [
     {
@@ -2797,7 +2797,8 @@
           "units": 0,
           "revenue": 0
         },
-        "incoming": [
+        "incoming": [],
+        "arrived": [
           {
             "date": "2026-12-23",
             "qty": 5030
@@ -2896,6 +2897,7 @@
           "revenue": 0
         },
         "incoming": [],
+        "arrived": [],
         "estimate": {
           "normal": 0.7,
           "fast": 0.7,

@@ -1468,8 +1468,7 @@
     const otherMemo = _oo.map(o => `${invMD(o.date)} ${o.memo || '기타'} ${o.qty}개`).join(', ');
     const resSum = (d.reserved || []).reduce((s, r) => s + (r.qty || 0), 0);
     const stockTxt = `재고 ${(d.stock || 0).toLocaleString()}개`
-      + (_oo.length ? ` (재고 특이사항: ${otherMemo} 반영)` : '')
-      + (resSum ? ` · 예약 ${resSum.toLocaleString()}개 차감` : '');
+            + (resSum ? ` · 예약 ${resSum.toLocaleString()}개 차감` : '');
     let head, sub1 = '', sub2 = '';
     if (!e) {
       head = `${stockTxt} · ${d.estimate_reason || '추정 불가'} ${sig[0]} ${sig[1]}`;
@@ -1490,7 +1489,7 @@
     const pre = invPreorder(d);
     return `<div class="inv-row">
       <div class="inv-head"><span>${p.icon || '📦'}</span><span class="inv-name">${p.label}${d.vendor ? ' (' + d.vendor + ')' : ''}</span><span>${head}</span></div>
-      ${pre ? `<div class="inv-sub">${pre}</div>` : ''}${sub1 ? `<div class="inv-sub">${sub1}</div>` : ''}${sub2 ? `<div class="inv-sub">${sub2}</div>` : ''}
+      ${_oo.length ? `<div class="inv-sub"><b>재고 특이사항</b> · ${otherMemo}</div>` : ''}${pre ? `<div class="inv-sub">${pre}</div>` : ''}${sub1 ? `<div class="inv-sub">${sub1}</div>` : ''}${sub2 ? `<div class="inv-sub">${sub2}</div>` : ''}
     </div>`;
   }
 
@@ -1527,12 +1526,18 @@
     if (!rows.length) { host.innerHTML = ''; return; }
     const n = v => (v || 0).toLocaleString();
     const minus = v => v ? `<span style="color:#C62828">-${n(v)}</span>` : '-';
+    // 재고 특이사항(재고.md 기타출고): 고른 달 것만, '전체'면 이번 달(★) 것만 — 날짜·내용·수량 (2026-12-31 대표님)
+    const cur = (led.find(r => r.current) || {}).month;
+    const oo = (d.other_out || []).filter(o => { const m = String(o.date || '').slice(0, 7); return month ? inSel(m, month) : m === cur; })
+      .sort((a, b) => String(a.date).localeCompare(String(b.date)));
+    const notes = oo.length ? `<div class="inv-sub" style="margin-top:8px"><b>재고 특이사항</b>`
+      + oo.map(o => `<div>· ${invMD(o.date)} ${o.memo || '기타'} ${o.qty > 0 ? '-' : '+'}${n(Math.abs(o.qty))}개</div>`).join('') + `</div>` : '';
     host.innerHTML = `<div class="card mb12" style="width:100%"><div class="slbl">월별 재고</div>
       <div style="overflow-x:auto"><table class="inv-month"><thead><tr><th>월</th><th>월초</th><th>입고</th><th>판매</th><th>체험</th><th>기타(선물 등)</th><th>월말</th></tr></thead><tbody>`
       + rows.map(r => `<tr><td>${monthLabel(r.month)}${r.current ? ' ★' : ''}</td><td>${n(r.opening)}</td><td>${r.incoming ? '+' + n(r.incoming) : '-'}</td>`
         + `<td>${minus(r.sales)}</td><td>${minus(r.trial)}</td><td>${minus(r.other)}</td><td><b>${n(r.closing)}</b>`
         + `${r.preorder_units ? `<div class="inv-sub" style="color:#C62828">예약 대기 ${n(r.preorder_units)}개</div>` : ''}</td></tr>`).join('')
-      + `</tbody></table></div></div>`;
+      + `</tbody></table></div>${notes}</div>`;
   }
 
   // ── Summary 전체 월별 매출·수익·판매량 차트 ────────────────────────────────
