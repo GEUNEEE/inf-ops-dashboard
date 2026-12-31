@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-31T10:02:11",
+  "generated_at": "2026-12-31T14:03:08",
   "gross_revenue": 480000,
   "net_profit": 240000,
   "order_count": 2,
@@ -61,20 +61,20 @@
   },
   "by_product": {
     "화장품": {
-      "qty": 278,
-      "order_count": 214,
-      "gross_revenue": 10868150,
-      "net_profit": 8664541,
+      "qty": 279,
+      "order_count": 215,
+      "gross_revenue": 10903700,
+      "net_profit": 8694589,
       "repeat": {
         "buyers": 14,
         "orders": 15
       }
     },
     "수면영양제": {
-      "qty": 35,
-      "order_count": 25,
-      "gross_revenue": 1708700,
-      "net_profit": 1144377
+      "qty": 33,
+      "order_count": 24,
+      "gross_revenue": 1616700,
+      "net_profit": 1085528
     },
     "흑염소": {
       "qty": 4,
@@ -97,8 +97,8 @@
   "cosmetics_breakdown": {
     "by_option": {
       "단품": {
-        "orders": 201,
-        "units": 236
+        "orders": 202,
+        "units": 237
       },
       "1+1": {
         "orders": 9,
@@ -116,9 +116,9 @@
         "gross": 1672000
       },
       "네이버": {
-        "orders": 124,
-        "units": 147,
-        "gross": 5710150
+        "orders": 125,
+        "units": 148,
+        "gross": 5745700
       },
       "자사몰": {
         "orders": 55,
