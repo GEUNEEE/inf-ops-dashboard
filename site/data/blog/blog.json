@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:51",
+ "generated_at": "2026-12-31T12:07",
  "page_ver": "20261118a",
  "accounts": [
   {
@@ -11880,10 +11880,10 @@
    "title": "연말선물3만원 리스트 열 개 보고 다시 고른 다섯 가지",
    "keyword": "연말선물3만원",
    "thumb": "data/blog/thumbs/review_20261223_B251_1.jpg",
-   "read": 61,
+   "read": 62,
    "like": 1,
    "comment": 1,
-   "read_delta": 3,
+   "read_delta": 4,
    "ranks": null
   },
   {
@@ -12119,6 +12119,42 @@
    "thumb": "data/blog/thumbs/review_20270102_night_B313_1.jpg",
    "read": null,
    "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B318.md",
+   "set": "review_20270103_night",
+   "publish_at": "2027-01-03T09:00",
+   "url": "https://blog.naver.com/cnsou1088/224537894299",
+   "title": "미백크림 바르는 양과 순서 바꾼 6주, 여덟 달 아껴 바른 통이 반이나 남았던 이유",
+   "keyword": "미백크림",
+   "thumb": "data/blog/thumbs/review_20270103_night_B318_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B319.md",
+   "set": "review_20270103_night",
+   "publish_at": "2027-01-03T12:00",
+   "url": "https://blog.naver.com/cnsou1088/224537898074",
+   "title": "미백앰플 다음에 크림 꼭 발라야 할까? 앰플만 바르고 잔 다음 날 볼이 당겼던 이유",
+   "keyword": "미백앰플",
+   "thumb": "data/blog/thumbs/review_20270103_night_B319_1.jpg",
+   "read": null,
+   "ranks": null
+  },
+  {
+   "blog_id": "cnsou1088",
+   "post": "B320.md",
+   "set": "review_20270103_night",
+   "publish_at": "2027-01-03T16:00",
+   "url": "https://blog.naver.com/cnsou1088/224537901251",
+   "title": "직장인 선물 1만~3만 원대 가격대별 정리, 새해 첫 출근 전날 후배 넷과 팀장님 몫 나눈 방법",
+   "keyword": "직장인 선물",
+   "thumb": "data/blog/thumbs/review_20270103_night_B320_1.jpg",
+   "read": null,
+   "ranks": null
   }
  ],
  "login": {
@@ -12161,7 +12197,7 @@
   }
  ],
  "stats": {
-  "updated_at": "2026-12-31T11:31",
+  "updated_at": "2026-12-31T12:05",
   "prev_snap": "2026-12-30",
   "accounts": {
    "cnsou1088": {
@@ -12424,7 +12460,7 @@
      },
      {
       "date": "2026-12-31",
-      "cv": 24
+      "cv": 25
      }
     ],
     "posts": [
@@ -12454,11 +12490,11 @@
       "log": "224527719583",
       "blog_id": "cnsou1088",
       "title": "연말선물3만원 리스트 열 개 보고 다시 고른 다섯 가지",
-      "read": 61,
+      "read": 62,
       "like": 1,
       "comment": 1,
       "added": "2026-12-24T16:00",
-      "delta": 3,
+      "delta": 4,
       "url": "https://blog.naver.com/cnsou1088/224527719583"
      },
      {
@@ -25289,7 +25325,7 @@
    },
    "2026-12-31": {
     "224527723285": 4,
-    "224527719583": 61,
+    "224527719583": 62,
     "224527715252": 2,
     "224527710934": 63,
     "224527696377": 109,
@@ -25472,11 +25508,11 @@
    "2026-12-28": "2026-12-28T21:35",
    "2026-12-29": "2026-12-29T21:35",
    "2026-12-30": "2026-12-30T21:30",
-   "2026-12-31": "2026-12-31T11:31"
+   "2026-12-31": "2026-12-31T12:05"
   }
  },
  "kwrank": {
-  "updated_at": "2026-12-31T11:51",
+  "updated_at": "2026-12-31T12:07",
   "date": "2026-12-31"
  }
 }
