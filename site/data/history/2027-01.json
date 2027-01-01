@@ -1,6 +1,6 @@
 {
   "month": "2027-01",
-  "generated_at": "2027-01-01T10:06:13",
+  "generated_at": "2027-01-01T14:02:27",
   "gross_revenue": 0,
   "net_profit": 0,
   "order_count": 0,
@@ -43,38 +43,38 @@
   },
   "by_product": {
     "화장품": {
-      "qty": 15,
-      "order_count": 12,
-      "gross_revenue": 620000,
-      "net_profit": 505231
+      "qty": 22,
+      "order_count": 18,
+      "gross_revenue": 909000,
+      "net_profit": 742278
     }
   },
   "cosmetics_breakdown": {
     "by_option": {
       "단품": {
-        "orders": 11,
-        "units": 13
+        "orders": 16,
+        "units": 18
       },
       "1+1": {
-        "orders": 1,
-        "units": 2
+        "orders": 2,
+        "units": 4
       }
     },
     "by_channel": {
       "네이버": {
-        "orders": 3,
-        "units": 5,
-        "gross": 197500
+        "orders": 4,
+        "units": 6,
+        "gross": 237000
       },
       "쿠팡": {
-        "orders": 3,
-        "units": 3,
-        "gross": 132000
+        "orders": 4,
+        "units": 4,
+        "gross": 176000
       },
       "자사몰": {
-        "orders": 6,
-        "units": 7,
-        "gross": 290500
+        "orders": 10,
+        "units": 12,
+        "gross": 496000
       }
     },
     "trial": {
