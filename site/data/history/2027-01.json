@@ -1,15 +1,15 @@
 {
   "month": "2027-01",
-  "generated_at": "2027-01-01T14:02:27",
-  "gross_revenue": 0,
-  "net_profit": 0,
-  "order_count": 0,
-  "unit_count": 0,
-  "operating_profit": 0,
-  "operating_profit_rate": 0,
+  "generated_at": "2027-01-02T10:02:34",
+  "gross_revenue": 240000,
+  "net_profit": 120000,
+  "order_count": 1,
+  "unit_count": 2,
+  "operating_profit": 120000,
+  "operating_profit_rate": 0.5,
   "labor_cost": 0,
   "labor_qty": 0,
-  "labor_basis": "all",
+  "labor_basis": "store_A",
   "total_sent": 4234,
   "replied": 408,
   "meeting_total": 143,
@@ -31,6 +31,15 @@
     "기타": 39
   },
   "influencers": {
+    "차사랑캠프": {
+      "order_count": 1,
+      "qty": 2,
+      "cumulative_qty": 15,
+      "unit_price": 20000,
+      "amount": 40000,
+      "is_general": false,
+      "sponsor_cost_this_month": 0
+    },
     "기타/일반": {
       "order_count": 0,
       "qty": 0,
@@ -43,38 +52,59 @@
   },
   "by_product": {
     "화장품": {
-      "qty": 22,
-      "order_count": 18,
-      "gross_revenue": 909000,
-      "net_profit": 742278
+      "qty": 32,
+      "order_count": 25,
+      "gross_revenue": 1308000,
+      "net_profit": 1066113,
+      "repeat": {
+        "buyers": 1,
+        "orders": 1
+      }
+    },
+    "흑염소": {
+      "qty": 2,
+      "order_count": 1,
+      "gross_revenue": 240000,
+      "net_profit": 0,
+      "repeat": {
+        "buyers": 1,
+        "orders": 1
+      }
+    }
+  },
+  "by_store": {
+    "B": {
+      "qty": 2,
+      "order_count": 1,
+      "gross_revenue": 240000
     }
   },
   "cosmetics_breakdown": {
     "by_option": {
       "단품": {
-        "orders": 16,
-        "units": 18
+        "orders": 21,
+        "units": 24
       },
       "1+1": {
-        "orders": 2,
-        "units": 4
+        "orders": 4,
+        "units": 8
       }
     },
     "by_channel": {
       "네이버": {
-        "orders": 4,
-        "units": 6,
-        "gross": 237000
+        "orders": 7,
+        "units": 10,
+        "gross": 392000
       },
       "쿠팡": {
-        "orders": 4,
-        "units": 4,
-        "gross": 176000
+        "orders": 6,
+        "units": 6,
+        "gross": 264000
       },
       "자사몰": {
-        "orders": 10,
-        "units": 12,
-        "gross": 496000
+        "orders": 12,
+        "units": 16,
+        "gross": 652000
       }
     },
     "trial": {
