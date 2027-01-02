@@ -14,6 +14,13 @@
 
   let gData  = null;
   let _donut = null;
+  const _goatCharts = {};  // 흑염소 탭 추이·매출·영업이익 그래프 (연도 필터 시 다시 그림)
+  function goatChart(id, cfg) {
+    if (_goatCharts[id]) { _goatCharts[id].destroy(); _goatCharts[id] = null; }
+    const ctx = el(id);
+    if (!ctx) return;
+    _goatCharts[id] = new Chart(ctx, cfg);
+  }
   let _sumChart = null;
   const hCache = {};
 
@@ -88,6 +95,22 @@
   function selLabel(sel) {
     if (!sel) return '전체 기간';
     return isYearSel(sel) ? sel.slice(1) + '년' : monthLabel(sel);
+  }
+  // 그래프용 (2027-01-02 사용자 지시): 연도를 누르면 그래프도 그 해 월만.
+  // 월을 누르면 그 달이 속한 해, 전체면 전 기간.
+  function chartYear(sel) {
+    if (!sel) return '';
+    return isYearSel(sel) ? sel.slice(1) : String(sel).slice(0, 4);
+  }
+  function chartIdx(months, sel) {
+    const y = chartYear(sel);
+    return (months || []).map((m, i) => i).filter(i => !y || String(months[i]).startsWith(y + '-'));
+  }
+  // 여러 해가 섞인 그래프에서는 각 해 첫 달에 연도를 붙임 (26년 3월 … 27년 1월)
+  function chartLabels(ms) {
+    const multi = new Set(ms.map(m => String(m).slice(0, 4))).size > 1;
+    return ms.map((m, i) => (multi && (i === 0 || ms[i - 1].slice(0, 4) !== m.slice(0, 4)))
+      ? m.slice(2, 4) + '년 ' + monthLabel(m) : monthLabel(m));
   }
   function filterYears(months) {
     const ys = new Set((months || []).map(m => m.slice(0, 4)));
@@ -320,6 +343,10 @@
     const pa = (gData || {}).profit_analysis || null;
     const allM = ((gData || {}).trends || {}).months || [];
     let month = btn.dataset.month;
+    // 아래 그래프 3개도 선택한 연도만 (2027-01-02)
+    const t0 = (gData || {}).trends || {};
+    if (t0.months && t0.months.length) { renderTrendChart(t0, month); renderRevenueChart(t0, month); }
+    renderProfitChart(pa, month);
     if (selCoversAll(month, allM)) month = '';  // 그 해 = 전 기간이면 전체와 같은 값
 
     if (isYearSel(month)) { await renderGoatYear(month, pa); return; }
@@ -815,17 +842,17 @@
   }
 
   // ── 추세 차트 ─────────────────────────────────────────────────────────────
-  function renderTrendChart(t) {
-    const ctx = el('trend-chart');
-    if (!ctx) return;
-    new Chart(ctx, {
+  function renderTrendChart(t, sel) {
+    const ix = chartIdx(t.months || [], sel);
+    const pick = a => ix.map(i => +(((a || [])[i] || 0) * 100).toFixed(1));
+    goatChart('trend-chart', {
       type: 'line',
       data: {
-        labels: t.months.map(monthLabel),
+        labels: chartLabels(ix.map(i => t.months[i])),
         datasets: [
-          { label: '응답률',    data: t.reply_rate.map(v => +(v * 100).toFixed(1)), borderColor: '#85B7EB', tension: 0.4, fill: false, pointRadius: 3 },
-          { label: '체험전환율', data: t.exp_rate.map(v => +(v * 100).toFixed(1)),  borderColor: '#7F77DD', tension: 0.4, fill: false, pointRadius: 3 },
-          { label: '광고수락률', data: t.ad_rate.map(v => +(v * 100).toFixed(1)),   borderColor: '#97C459', tension: 0.4, fill: false, pointRadius: 3 },
+          { label: '응답률',    data: pick(t.reply_rate), borderColor: '#85B7EB', tension: 0.4, fill: false, pointRadius: 3 },
+          { label: '체험전환율', data: pick(t.exp_rate),   borderColor: '#7F77DD', tension: 0.4, fill: false, pointRadius: 3 },
+          { label: '광고수락률', data: pick(t.ad_rate),    borderColor: '#97C459', tension: 0.4, fill: false, pointRadius: 3 },
         ],
       },
       options: {
@@ -840,16 +867,15 @@
     });
   }
 
-  function renderRevenueChart(t) {
-    const ctx = el('revenue-chart');
-    if (!ctx) return;
-    new Chart(ctx, {
+  function renderRevenueChart(t, sel) {
+    const ix = chartIdx(t.months || [], sel);
+    goatChart('revenue-chart', {
       type: 'bar',
       data: {
-        labels: t.months.map(monthLabel),
+        labels: chartLabels(ix.map(i => t.months[i])),
         datasets: [
-          { type: 'bar',  label: '매출', data: t.gross_revenue, backgroundColor: 'rgba(127,119,221,0.5)' },
-          { type: 'line', label: '수익', data: t.net_profit,    borderColor: '#97C459', tension: 0.4, fill: false, yAxisID: 'y1', pointRadius: 3 },
+          { type: 'bar',  label: '매출', data: ix.map(i => (t.gross_revenue || [])[i] || 0), backgroundColor: 'rgba(127,119,221,0.5)' },
+          { type: 'line', label: '수익', data: ix.map(i => (t.net_profit || [])[i] || 0),    borderColor: '#97C459', tension: 0.4, fill: false, yAxisID: 'y1', pointRadius: 3 },
         ],
       },
       options: {
@@ -867,15 +893,15 @@
   }
 
   // ── 영업이익 차트 ─────────────────────────────────────────────────────────
-  function renderProfitChart(pa) {
-    const ctx = el('profit-chart');
-    if (!ctx || !pa || !pa.monthly) return;
-    const months    = Object.keys(pa.monthly).sort();
-    const labels    = months.map(monthLabel);
+  function renderProfitChart(pa, sel) {
+    if (!el('profit-chart') || !pa || !pa.monthly) return;
+    const allPm     = Object.keys(pa.monthly).sort();
+    const months    = chartIdx(allPm, sel).map(i => allPm[i]);
+    const labels    = chartLabels(months);
     const grossRevs = months.map(m => pa.monthly[m].gross_revenue     || 0);
     const opProfits = months.map(m => pa.monthly[m].operating_profit  || 0);
     const opRates   = months.map(m => +((pa.monthly[m].operating_profit_rate || 0) * 100).toFixed(1));
-    new Chart(ctx, {
+    goatChart('profit-chart', {
       type: 'bar',
       data: {
         labels,
@@ -1225,10 +1251,12 @@
       const ps = q('profit-sub'); if (ps) ps.textContent = scope;
     }
 
-    const body = (isY ? sel : months).map(m => {
+    const tMs = chartIdx(months, month).map(i => months[i]);
+    const tLb = chartLabels(tMs);
+    const body = tMs.map((m, j) => {
       const d = bpm[m][key] || {};
       const cur = (m === month) ? ' class="fmonth-cur"' : '';
-      return `<tr${cur}><td>${monthLabel(m)}${m === month ? ' ★' : ''}${repeatNote(d.repeat)}</td><td>${d.qty || 0}개</td><td>${d.order_count || 0}건</td><td>${d.gross_revenue ? money(d.gross_revenue) : '-'}</td><td style="color:#3B6D11">${d.net_profit ? money(d.net_profit) : '-'}</td></tr>`;
+      return `<tr${cur}><td>${tLb[j]}${m === month ? ' ★' : ''}${repeatNote(d.repeat)}</td><td>${d.qty || 0}개</td><td>${d.order_count || 0}건</td><td>${d.gross_revenue ? money(d.gross_revenue) : '-'}</td><td style="color:#3B6D11">${d.net_profit ? money(d.net_profit) : '-'}</td></tr>`;
     }).join('');
     q('table').innerHTML = `<table class="fmonth-table"><thead><tr><th>월</th><th>판매량</th><th>주문수</th><th>매출</th><th>수익</th></tr></thead><tbody>${body}</tbody></table>`;
 
@@ -1288,16 +1316,17 @@
     if (cw <= 0) return;  // 숨김 상태면 탭 표시 시점에 생성
     if (_prodCharts[key]) { _prodCharts[key].destroy(); _prodCharts[key] = null; }
     const bpm = ((gData || {}).trends || {}).by_product_by_month || {};
-    const months = productMonths(key);
+    const pm = productMonths(key);
+    const months = chartIdx(pm, _prodMonth[key]).map(i => pm[i]);
     if (!months.length) return;
     ctx.width = Math.max(cw - 28, 300);
     ctx.height = 220;
-    const labels = months.map(monthLabel);
+    const labels = chartLabels(months);
     const rev = months.map(m => (bpm[m][key] || {}).gross_revenue || 0);
     const qty = months.map(m => (bpm[m][key] || {}).qty || 0);
     _prodCharts[key] = new Chart(ctx, {
       data: { labels, datasets: [
-        { type: 'bar',  label: '매출',   data: rev, backgroundColor: 'rgba(127,119,221,0.5)', yAxisID: 'y',  order: 2 },
+        { type: 'bar',  label: '매출',   data: rev, backgroundColor: 'rgba(127,119,221,0.5)', yAxisID: 'y',  order: 2, maxBarThickness: 90 },
         { type: 'line', label: '판매량', data: qty, borderColor: '#EF9F27', backgroundColor: '#EF9F27', tension: 0.4, fill: false, yAxisID: 'y1', pointRadius: 3, order: 1 },
       ] },
       options: {
@@ -1377,7 +1406,8 @@
     set('sum-units-sub',   activeCnt + '개 제품' + ((month && !isYearSel(month)) ? ' 판매' : ' 판매중'));
     set('sum-profit-sub',  (totalProfit > 0 ? '흑자' : totalProfit < 0 ? '적자' : '') + ' · ' + scopeLabel);
     const pe = el('sum-profit'); if (pe) pe.style.color = totalProfit > 0 ? '#3B6D11' : totalProfit < 0 ? '#A32D2D' : '';
-    // 추이 차트는 Summary 탭이 보이는 시점(switchTab)에 전체 기간 기준으로 생성한다
+    // 추이 차트: 선택한 연도(월 선택 시 그 달의 연도)만 표시. 탭이 보일 때만 다시 그림
+    if (_activeTab === 'summary') renderSummaryChart();
 
     // 제품별 카드 (매출 있으면 매출 비중, 없으면 수량 비중)
     const useRev = totalRev > 0;
@@ -1400,8 +1430,10 @@
       }).join('');
     }
 
-    // 제품 · 월별 추이 테이블 (항상 전체 월 표시, 선택 월은 하이라이트)
-    const months = Object.keys(bpm).sort();
+    // 제품 · 월별 추이 테이블 (선택한 연도의 월만 표시, 선택 월은 하이라이트)
+    const allMs = Object.keys(bpm).sort();
+    const months = chartIdx(allMs, month).map(i => allMs[i]);
+    const tLabels = chartLabels(months);
     const tbl = el('summary-monthly-table');
     if (tbl) {
       if (!months.length) { tbl.innerHTML = '<div style="font-size:11px;color:var(--text3);padding:4px 0">데이터 없음</div>'; }
@@ -1411,12 +1443,12 @@
         months.forEach(m => Object.keys(bpm[m] || {}).forEach(k => { if (((bpm[m][k] || {}).qty || 0) > 0) colActive[k] = true; }));
         const cols = order.filter(k => colActive[k]);
         const head = `<tr><th>월</th>${cols.map(k => `<th>${(labelMap[k] || {}).label || k}</th>`).join('')}<th>합계</th></tr>`;
-        const rows = months.map(m => {
+        const rows = months.map((m, j) => {
           const md = bpm[m] || {};
           let rowTot = 0;
           const cells = cols.map(k => { const v = (md[k] || {}).qty || 0; rowTot += v; return `<td>${v ? v + '개' : '-'}${repeatNote((md[k] || {}).repeat)}</td>`; }).join('');
           const cur = (m === month) ? ' class="fmonth-cur"' : '';
-          return `<tr${cur}><td>${monthLabel(m)}${m === month ? ' ★' : ''}</td>${cells}<td class="fmonth-cnt">${rowTot}개</td></tr>`;
+          return `<tr${cur}><td>${tLabels[j]}${m === month ? ' ★' : ''}</td>${cells}<td class="fmonth-cnt">${rowTot}개</td></tr>`;
         }).join('');
         tbl.innerHTML = `<table class="fmonth-table"><thead>${head}</thead><tbody>${rows}</tbody></table>`;
       }
@@ -1549,18 +1581,20 @@
     if (_sumChart) { _sumChart.destroy(); _sumChart = null; }
     const t   = (gData || {}).trends || {};
     const bpm = t.by_product_by_month || {};
-    const months = (t.months || []).slice();
+    const allMonths = (t.months || []).slice();
+    const idx = chartIdx(allMonths, _sumMonth);
+    const months = idx.map(i => allMonths[i]);
     if (!months.length) return;
     // 캔버스 픽셀을 컨테이너 폭에 맞춰 직접 지정 (responsive 타이밍 이슈 회피)
     const card = ctx.closest('.card');
     const cw = card ? card.clientWidth : 900;
     ctx.width  = Math.max(cw - 28, 300);
     ctx.height = 240;
-    const labels = months.map(monthLabel);
+    const labels = chartLabels(months);
     // Summary 차트는 전 제품 합산 기준. 매출·판매량은 by_product 합, 수익은
     // 흑염소 순이익(trends.net_profit) + 비흑염소 제품 net_profit(by_product) 합.
     const rev   = months.map(m => Object.values(bpm[m] || {}).reduce((s, d) => s + (d.gross_revenue || 0), 0));
-    const prof  = months.map((m, i) => ((t.net_profit || [])[i] || 0)
+    const prof  = months.map((m, j) => ((t.net_profit || [])[idx[j]] || 0)
                     + Object.values(bpm[m] || {}).reduce((s, d) => s + (d.net_profit || 0), 0));
     const units = months.map(m => Object.values(bpm[m] || {}).reduce((s, d) => s + (d.qty || 0), 0));
 
@@ -1574,7 +1608,7 @@
       .map(x => ({
         type: 'bar', label: x.p.label, stack: 'rev', data: x.series,
         backgroundColor: PALETTE[x.p.key] || FALLBACK[ci++ % FALLBACK.length],
-        yAxisID: 'y', order: 5,
+        yAxisID: 'y', order: 5, maxBarThickness: 90,
       }));
     // 매출 집계된 카테고리가 없으면 총매출 단일 막대로 폴백
     if (!productBars.length) {
