@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:09:11",
+  "generated_at": "2027-01-02T14:16:57",
   "current_month": "2027-01",
   "products": [
     {
@@ -2823,7 +2823,7 @@
         "base_stock": 3021,
         "deductions": {
           "orders": 1900,
-          "other": 185,
+          "other": 186,
           "reserved": 0
         },
         "other_out": [
@@ -2858,6 +2858,11 @@
             "memo": "이한솔 11/17 주문 2건(2026111784679071·2026111785118601)은 실제 제품 5개 출고(2026-12-09 대표님 확인) → 주문 차감 2개에 3개 추가"
           },
           {
+            "date": "2026-11-19",
+            "qty": 1,
+            "memo": "권순민 훼손분 차감 유지(자사몰 20261119-0000162-01 취소 전환 대체, 2026-12-09 대표님 확정)"
+          },
+          {
             "date": "2026-11-23",
             "qty": -3,
             "memo": "반품 재입고(태림 오발송건 파일에 \"입고\" 기록, 2026-12-09 대표님 확정): 김주현 1(자사몰 20261115-0000044-01)·유진 1(2026111572927081)·박수빈 1(2026111979458051) → 주문 차감 3개 되돌림"
@@ -2879,7 +2884,7 @@
           }
         ],
         "reserved": [],
-        "stock": 5966,
+        "stock": 5965,
         "sold": {
           "count": 1507,
           "units": 1900
@@ -2933,28 +2938,28 @@
             "incoming": 0,
             "sales": 1547,
             "trial": 0,
-            "other": 180,
-            "closing": 1269,
+            "other": 181,
+            "closing": 1268,
             "current": false
           },
           {
             "month": "2026-12",
-            "opening": 1269,
+            "opening": 1268,
             "incoming": 5030,
             "sales": 289,
             "trial": 0,
             "other": 5,
-            "closing": 6005,
+            "closing": 6004,
             "current": false
           },
           {
             "month": "2027-01",
-            "opening": 6005,
+            "opening": 6004,
             "incoming": 0,
             "sales": 39,
             "trial": 0,
             "other": 0,
-            "closing": 5966,
+            "closing": 5965,
             "current": true,
             "preorder_units": 0
           }
